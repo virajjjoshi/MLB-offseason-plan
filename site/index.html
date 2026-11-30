@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Realistic and All-In offseason plans for all 30 MLB teams, tested in 40,000 simulated seasons, with a live report card.">
+<title>Winter Title Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, for baseball fans
+   IDEA a hand-operated ballpark scoreboard: number plates hung on a green wall
+   PICTURE all 30 clubs posted by division, title odds sliding from today to each plan
+   COLOUR scoreboard green, white paint; blue today, ochre Realistic, rose All-In (validated)
+   TYPE Big Shoulders Display + Barlow
+   LAYOUT modest title over the full-width board; three divisions across, one on a phone */
+:root{color-scheme:dark;--bg:#12352a;--deep:#0c271f;--plate:#0a1f19;--line:#3b6455;--ink:#f3f7f1;--soft:#bfd2c7;--now:#5b8def;--real:#c98a00;--all:#d55181}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,44px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band>*{max-width:1240px;margin-inline:auto}
+.deep{background:var(--deep)}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}
+h2{font-size:28px;margin-bottom:12px}
+h3{font-size:22px}
+p{margin:8px 0;max-width:70ch}
+a{color:var(--ink)}
+.soft{color:var(--soft)}
+.small{font-size:14px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-block:14px}
+.key{display:inline-flex;gap:7px;align-items:center;font-size:14px}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+select{font:16px Barlow,sans-serif;min-height:44px;padding:0 12px;background:var(--plate);color:var(--ink);border:1px solid var(--soft);border-radius:4px;max-width:100%}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 26px}
+.board h2{font-size:22px;margin-bottom:4px}
+.row{display:grid;grid-template-columns:48px minmax(0,1fr) 46px 46px 46px;gap:6px;align-items:center;min-height:46px;border-top:1px solid var(--line);text-decoration:none}
+.row:hover{background:var(--deep)}
+.row b{font:800 22px "Big Shoulders Display",sans-serif}
+.hd{min-height:0;font-size:13px;color:var(--soft);border:0}
+.hd span{text-align:center}
+.n{background:var(--plate);text-align:center;padding:4px 0;font-weight:600;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap;border-radius:2px}
+.track{position:relative;height:24px;margin-inline:7px}
+.track::before{content:"";position:absolute;left:0;right:0;top:11.5px;height:1px;background:var(--line)}
+.track i{position:absolute;top:6px;width:12px;height:12px;margin-left:-6px;border-radius:50%;box-shadow:0 0 0 2px var(--bg)}
+.track u{position:absolute;top:11px;height:2px;background:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.notes{columns:2;column-gap:40px}
+.notes li{break-inside:avoid}
+.plan{background:var(--deep);border:1px solid var(--line);border-radius:6px;padding:20px}
+.plan h2{display:flex;gap:10px;align-items:center;margin:0}
+.move{border-top:1px solid var(--line);padding-block:12px}
+.move:first-of-type{margin-top:12px}
+.move p{margin:3px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:right;padding:8px 10px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+thead th{border:0;font-size:14px;color:var(--soft);font-weight:500}
+.big td{font:800 28px "Big Shoulders Display",sans-serif}
+.big td:first-child{font:600 16px Barlow,sans-serif}
+.upd{background:var(--ink);color:#0c271f;padding:8px 12px;border-radius:4px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-block:16px}
+.tile{background:var(--plate);border-radius:4px;padding:14px;display:flex;flex-direction:column;gap:4px}
+.tile b{font:800 28px "Big Shoulders Display",sans-serif}
+.tile small{font-size:14px}
+#report-card td,#report-card th{text-align:left;white-space:normal}
+.gap{margin-top:18px}
+.newslist{columns:1}
+.newslist a{overflow-wrap:anywhere}
+.mix input:disabled{opacity:.5}
+.mix{border:1px solid var(--soft);border-radius:4px;margin:14px 0 0;padding:8px 14px 14px}
+.mix legend{font:800 22px "Big Shoulders Display",sans-serif;padding-inline:6px}
+.mix label{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+.mix input{width:20px;height:20px;flex:none;accent-color:var(--real)}
+.mix output{display:block;border-top:1px solid var(--line);padding-top:10px}
+.season td{white-space:normal}
+.season td:last-child{white-space:nowrap}
+.season{background:var(--plate);border-radius:4px;padding:14px;margin-top:14px}
+.season td,.season th{padding:6px 8px}
+summary{cursor:pointer;padding-block:11px;font-weight:600}
+summary:hover{text-decoration:underline}
+.short{display:none}
+ul{padding-left:20px;margin:8px 0}
+li{margin-block:4px;max-width:75ch}
+#tip{position:fixed;z-index:9;background:var(--ink);color:#0c271f;padding:8px 12px;border-radius:4px;font-size:14px;pointer-events:none;max-width:240px}
+@media(max-width:1000px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:minmax(0,1fr)}.notes{columns:1}}
+@media(max-width:700px){.board{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.tiles{grid-template-columns:minmax(0,1fr)}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td,.stack td:first-child{display:flex;justify-content:space-between;gap:12px;border:0;text-align:right!important}.stack td::before{content:attr(data-l);color:var(--soft);text-align:left;flex:none}table{font-size:14px}#how thead th,#scorecard thead th{white-space:normal;vertical-align:bottom}#scorecard td:first-child{overflow-wrap:anywhere}#how td:first-child{overflow-wrap:anywhere}th,td{padding:6px 5px}.big td{font-size:20px}.big td:first-child{font-size:14px}.big th,.big td{padding:6px 3px}.big .key{gap:4px;font-size:13px}.long{display:none}.short{display:inline}.plan{padding:16px}}
+</style>
+</head>
+<body>
+<main id="app"><div class="band"><h1>Winter Title Board</h1><p>Loading all 30 teams.</p></div></main>
+<div id="tip" hidden></div>
+<script>
+{
+const app=document.getElementById('app'),tip=document.getElementById('tip');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pc=x=>x<.0005?'<0.1%':(100*x).toFixed(1)+'%', p0=x=>Math.round(100*x)+'%', m=x=>'$'+(+x).toFixed(x<10?1:0)+'M';
+const DIV=['American League East','American League Central','American League West','National League East','National League Central','National League West'];
+const K=[['now','Do nothing more','Now'],['real','Realistic plan','Real.'],['all','All-In plan','All-In']];
+const O=t=>[t.base,t.plans.realistic.odds,t.plans.allin.odds];
+const AUTO=location.hostname.endsWith('.github.io');
+let D=[],S=null,C=null;
+const nick=a=>(D.find(t=>t.team===a)||{}).name||a;
+const when=t=>{const d=new Date(t);return isNaN(d)?'':d.toLocaleString('en-US',{timeZone:'America/New_York',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})+' ET'};
+const picker=cur=>`<label>Team <select id="team-picker"><option value="">Choose a team</option>${[...D].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>`<option value="${esc(t.team)}"${t.team===cur?' selected':''}>${esc(t.name)}</option>`).join('')}</select></label>`;
+const legend=()=>K.map(([k,l])=>`<span class="key"><span class="dot" style="background:var(--${k})"></span>${l}</span>`).join('');
+
+function home(){
+  const max=Math.ceil(Math.max(...D.flatMap(t=>O(t).map(o=>o.title)))*100/5)*5/100;
+  const gain=[...D].sort((a,b)=>(b.plans.allin.odds.title-b.base.title)-(a.plans.allin.odds.title-a.base.title))[0];
+  const fav=[...D].sort((a,b)=>b.base.title-a.base.title)[0];
+  const x=v=>100*v/max;
+  const row=t=>{const o=O(t).map(v=>v.title);const lo=Math.min(...o),hi=Math.max(...o);
+    return `<a class="row" href="#team-${esc(t.team)}" data-tip="${esc(t.name)}: ${pc(o[0])} if they do nothing more, ${pc(o[1])} Realistic, ${pc(o[2])} All-In" aria-label="${esc(t.name)}, World Series odds ${pc(o[0])} if they do nothing more, ${pc(o[1])} with the Realistic plan, ${pc(o[2])} with the All-In plan"><b>${esc(t.team)}</b><span class="track"><u style="left:${x(lo)}%;width:${x(hi-lo)}%"></u>${o.map((v,i)=>`<i style="left:${x(v)}%;background:var(--${K[i][0]})"></i>`).join('')}</span>${o.map(v=>`<span class="n">${pc(v)}</span>`).join('')}</a>`};
+  app.innerHTML=`<section class="band"><h1>What each team should do to win the 2027 World Series</h1>
+  <p>Two plans per team, using public payroll estimates and the players still available on November 30, 2026 (last news check about 5:30 p.m. ET). Each was played out over 40,000 simulated seasons. The ${esc(fav.name)} have the best odds before any plan (${pc(fav.base.title)}). The ${esc(gain.name)} gain the most by going All-In: ${pc(gain.base.title)} to ${pc(gain.plans.allin.odds.title)}.</p>
+  <div class="bar">${picker('')}${legend()}</div>
+  <div class="board">${DIV.map(d=>`<section><h2>${d.replace('American League','AL').replace('National League','NL')}</h2><div class="row hd"><span></span><span>0 to ${p0(max)}</span><span>Now</span><span>Real.</span><span>All-In</span></div>${D.filter(t=>t.div===d).sort((a,b)=>b.base.title-a.base.title).map(row).join('')}</section>`).join('')}</div>
+  <p class="small soft">World Series odds. “Now” means that team makes no more moves. In every column, the other 29 clubs get equal shares of the talent the remaining free agents would add. All 30 plans could not happen together. Pick a team to see its moves.</p></section>${reportcard()}${scorecard()}${how()}`;
+}
+
+function how(){return `<section class="band deep" id="how"><h2>How the odds are made, and how well they hold up</h2><div class="cols"><div>
+<h3>From roster to odds</h3><ul>
+<li>Each 2027 WAR projection uses three seasons of results, playing time, age, skill stats like strikeouts and walks, Statcast, and time on the injured list. It averages two models. Known long injuries cut a player's season short.</li><li>Unranked 40-man hitters with no other projection get a small average (0.16 WAR). The same idea failed its test for pitchers, so they get 0. Some Top 100 prospects get rough estimates by rank, and big signings from Japan get estimates from their contracts.</li>
+<li>Catcher, shortstop and center field need a player's listed position or at least 30 games there over two seasons.</li><li>Nine lineup spots are filled by position, so extra players at one spot add little. A catcher used at DH loses most of his value.</li>
+<li>Last year's run difference and the roster before this winter's free-agent signings set each team's starting point. Free agents signed this winter, and the moves in each plan, then count as added talent. Each simulation also adds the size of error past November forecasts really had.</li>
+<li>Every season plays all 2,430 scheduled games, then the 12-team bracket.</li>
+<li>Plans are chosen on one set of simulations. The odds shown come from new ones, so a lucky run can't pick the numbers.</li></ul></div><div>
+<h3>Tested from past Novembers</h3><div class="scroll"><table><thead><tr><th>Test</th><th>This model</th><th>Last year only</th><th>Same for all</th></tr></thead><tbody>
+<tr><td>Typical miss in wins, 2016 to 2026 except 2020</td><td>10.1</td><td>10.4</td><td>12.9</td></tr>
+<tr><td>Same, only 2022 to 2026 (not used to choose the projections)</td><td>9.7</td><td>9.9</td><td></td></tr>
+<tr><td>Playoff forecast error (Brier), 2022 to 2026</td><td>0.193</td><td>0.199</td><td>0.240</td></tr>
+<tr><td>Title forecast error (log loss), only 5 titles</td><td>2.98</td><td>2.77</td><td>3.40</td></tr>
+<tr><td>Wins inside the 80% range</td><td>83%</td><td>85%</td><td></td></tr></tbody></table></div>
+<p class="small soft">Lower is better, except in the last row, where 80% is ideal. “Last year only” uses only each team's run difference from the season before. <strong>For wins, this model did modestly better: in 7 of 10 seasons, with a 98% chance the gain is real.</strong> Seasons through 2021 helped choose the player projections, so the 2022 to 2026 row is the fairer one, and its gap is smaller. <strong>For titles, last year only did better,</strong> though five titles can't settle that. Last year's results also can't show this winter's signings.</p>
+<p class="small soft">The past tests use rosters from each November 29. The other 29 clubs get equal shares of the talent left, so that step doesn't favor any of them.</p></div></div>
+<h3 style="margin-top:20px">Would the plans work? What we could and couldn't test</h3><ul class="notes">
+<li>The player projections had one final test on 2022 to 2026, seasons we hadn't used to choose them. The typical error fell 2.4% for hitters and 4.0% for pitchers, and both improved in all five seasons. Free-agent price estimates got closer too. Betting odds from past Novembers didn't clearly help, so we don't use them.</li>
+<li>Adding talent counts as 1 win per projected WAR. Using Opening Day rosters, that beat treating added players like the rest of the roster in 8 of 10 seasons, with a 96% chance it's really better. Teams that added talent won more, but that doesn't prove the moves caused it.</li>
+<li>Free agents who signed after November 29 and projected for 1.5 or more WAR finished 0.1 WAR short on average, which could be chance (margin 0.3). Those projected for 0.5 to 1.5 fell 0.2 short, so smaller signings may look a little too good.</li>
+<li>We tested which free agents the planner would like most each November, ignoring budgets and using the free agents in MLB's data feed. That feed may miss some players. All 63 together finished almost exactly at their projections (0.03 WAR above), with a margin of 0.6 either way. That's no clear sign it picks overrated players, but it can't rule out a modest problem.</li>
+<li>We tested changing how much team strength, home field and top pitchers matter in the playoffs, using games from 2000 to 2021. Every change made game predictions worse, so we made none.</li>
+<li><strong>The full plans have not been tested on past winters.</strong> The archived contract and prospect pages we checked were mostly saved after November, so they could include later moves. No test can show what would have happened with different moves, or whether a club or player would have said yes.</li></ul>
+<h3 style="margin-top:20px">What to keep in mind</h3><ul class="notes">
+<li>The labor deal expires December 1, 2026. Rules for 2027 aren't set. Payrolls here assume the 2026 tax levels of $244M, $264M, $284M and $304M continue.</li>
+<li>Budgets are estimates from each club's past tax payrolls, not team announcements. A Realistic plan can reach the club's 2026 tax payroll. A club under the tax line can also add $10M to what it already owes, close to the typical yearly rise since 2022 ($10.7M), but that allowance can't take it over the line. All-In can go higher. If a club is under $244M and has no recent history of tax-level spending, its plans keep it there.</li>
+<li>We checked the trade rules against 152 real winter trades of players projected for 1.5 or more WAR. Good teams sell too: a quarter of sellers projected for more than 85 wins. Only 5% of the trades were between division rivals. So partners must be outside the division, projected for 85 wins or fewer (80 for Realistic plans), and adding less than $25M a year in free agents. The last rule is our own, not tested. Clubs near those win limits only trade players in their last year of control. Every package must be worth more than the player, at least $24M in estimated value, and include a Top 100 prospect or a player projected for 1.5 or more WAR. Players with full or partial no-trade clauses that we found, 10-year veterans, new signings, players extended or traded this winter, and a club's top players are off limits. Players many teams want cost more, up to 15% extra for free agents. No more than four clubs' plans can use the same player. If more want him, the four he helps most keep him.</li>
+<li>Projections lean toward the average, so a star coming off a down year, like Logan Webb, can still look too cheap. Prospect values are rough estimates by MLB Pipeline rank. Other prospects on a team's Top 30 list have small, rough values. They can round out a trade but can't be its main piece. We couldn't test Top 100 prospect values. Only 25 of the 352 past trades we could use included a Top 100 prospect, and our rule required 40. Real clubs may say no, and free agents choose where they play.</li>
+<li>Free-agent prices come from 124 deals over two winters. On deals left out of the fit, the typical miss was $2.7M a year, and larger for stars. For players projected at 1.5 or more WAR, the average miss was about $6M a year, based on only 16 deals. For example, Seiya Suzuki got $22M a year, and the formula said about $30M. Contract lengths come from a separate model, tested once on 658 deals from the 2022 to 2026 seasons. It missed by 0.42 years on average, compared with 0.46 for the typical length. Long deals often run longer than it predicts. This winter's first 37 deals averaged 2.2 years, and it predicted 1.5.</li>
+<li>Managers and coaches add no wins. Across 79 past manager changes, the effect was too uncertain to count.</li>
+<li>Hiromi Itoh and Kona Takahashi are counted as signed but have no usable projection, so they add no wins here. Some reported deals have no public terms, so their salaries are estimates.</li></ul>
+<p class="small soft">Data: MLB Stats API, Baseball-Reference WAR, Cot's Baseball Contracts, MLB Trade Rumors arbitration projections (Matt Swartz), MLB Pipeline, ESPN and MLB.com. A fan project, not affiliated with MLB or any club.</p></section>`}
+
+// What has happened to a player in a plan since the picks were locked
+const find=x=>C&&(x.type==='sign'?C.free_agents:C.trades).find(q=>q.pid===String(x.pid));
+// true when a move can't happen any more: he went elsewhere, was extended, or is out of reach
+const gone=(x,team)=>{const r=find(x);return !!r&&!['Available','Waiting'].includes(r.status)&&!(r.team===team&&r.status!=='Minor-league deal')};
+function news(x,team){const r=find(x);
+  if(!r||['Available','Waiting'].includes(r.status))return '';
+  const src=r.source==='reported'?' (reported)':'';
+  let s;
+  if(r.status==='Signed')s=r.team===team?`signed with this team${src}, as the plan suggested`:`signed with the ${nick(r.team)}${src}, so this move is no longer possible`;
+  else if(r.team&&x.type!=='sign')s=r.team===team?`traded to this team${src}, as the plan suggested`:`traded to the ${nick(r.team)}${src}, so this trade is no longer possible`;
+  else if(r.status==='Extended')s='signed an extension with his current team (reported), so this trade is unlikely';
+  else if(r.status==='Minor-league deal')s=`signed a minor-league deal${r.team?` with the ${nick(r.team)}`:''}${src}`;
+  else if(r.status==='Before lock')s=r.team===team?'a deal with this team was reported just before we saved our picks, so it isn\'t graded':`a deal${r.team?` with the ${nick(r.team)}`:''} was reported just before we saved our picks, so this move is no longer possible and isn\'t graded`;
+  else if(r.status==='Left MLB')s='no longer available to MLB teams (reported)';
+  else s=r.status.toLowerCase()+' as of Opening Day';
+  return `<p class="upd"><strong>Update:</strong> ${esc(s)}.</p>`}
+
+function reportcard(){if(!C)return '';
+  const s=C.summary,F=C.free_agents,T=C.trades;
+  const done=F.filter(r=>!['Available'].includes(r.status)),moved=T.filter(r=>r.status!=='Waiting');
+  const deal=r=>r.total&&r.years?`${r.years} yr, ${m(r.total)}`:r.years?`${r.years} yr, dollars not public`:'Terms not public';
+  const tile=(big,label,sub)=>`<div class="tile"><b>${big}</b><span>${label}</span><small class="soft">${sub}</small></div>`;
+  const none='No results yet';
+  const left=F.filter(r=>r.status==='Available'&&Object.keys(r.picks).length),wait=T.filter(r=>r.status==='Waiting');
+  const who=r=>Object.keys(r.picks).map(esc).join(', ');
+  return `<section class="band deep" id="report-card"><h2>Report card: hits and misses as players sign</h2>
+  <p><strong>This report card keeps updating. Only our picks are locked.</strong> We saved them ${esc(when(C.locked_at))}, like filling out a bracket before the games start, so we can't change our answers later. Last checked <span id="rc-checked">${esc(when(C.updated))}</span>. Plans say what a team <strong>should</strong> do, not what we think it will do. So team matches are compared with random guessing, and prices and contract lengths are graded on their own.</p>
+  <div class="tiles">
+  ${tile(s.team.n?`${s.team.matches} of ${s.team.n}`:'–','Free agents who signed with a team we picked',s.team.n?`Random guessing: about ${s.team.chance}. ${s.team.waiting} still available.`:`${none}. ${s.team.waiting} picks still available.`)}
+  ${tile(s.price.n?`${s.price.hits} of ${s.price.n}`:'–','Price hits (within $3M a year or 20%, whichever is more)',s.price.n?`Average miss: ${m(s.price.miss)}. Guessing ${m(C.typical_price)} for everyone: ${m(s.price.baseline)}.`:none)}
+  ${tile(s.years.n?`${s.years.hits} of ${s.years.n}`:'–','Exact contract lengths',s.years.n?`${s.years.close} more within a year. Average miss: ${s.years.miss} years. Guessing 1 year every time: ${s.years.baseline}.`:none)}
+  ${tile(s.trades.n?`${s.trades.matches} of ${s.trades.n}`:'–','Trade targets who went to a team we picked',s.trades.n?`Random guessing: about ${s.trades.chance}. ${s.trades.extended} signed ${s.trades.extended===1?'an extension':'extensions'}.`:`${none}. ${s.trades.waiting} still waiting, ${s.trades.extended} signed ${s.trades.extended===1?'an extension':'extensions'}.`)}
+  </div>
+  ${done.length||moved.length?`<div class="scroll"><table class="stack"><thead><tr><th>Player</th><th>What happened</th><th>Our pick</th><th>Team</th><th>Price a year: ours / real</th><th>Years: ours / real</th></tr></thead><tbody>
+  ${done.map(r=>`<tr><td data-l="Player">${esc(r.name)}</td><td data-l="What happened">${esc(r.status)}${r.team?` ${esc(r.team)}`:''}${r.source==='reported'?' (reported)':''}${r.status==='Signed'?`, ${deal(r)}`:''}</td><td data-l="Our pick">${who(r)||'None'}</td><td data-l="Team">${esc(r.team_grade||'–')}</td><td data-l="Price: ours / real">${r.real_price!=null?`${m(r.our_price)} / ${m(r.real_price)}: ${esc(r.price_grade)}`:'–'}</td><td data-l="Years: ours / real">${r.years_grade?`${r.our_years} / ${r.years}: ${esc(r.years_grade)}`:'–'}</td></tr>`).join('')}
+  ${moved.map(r=>`<tr><td data-l="Player">${esc(r.name)} (trade)</td><td data-l="What happened">${esc(r.team?`Traded to ${r.team}`:r.status)}${r.source==='reported'?' (reported)':''}</td><td data-l="Our pick">${who(r)}</td><td data-l="Team">${esc(r.team_grade||'–')}</td><td data-l="Price: ours / real">–</td><td data-l="Years: ours / real">–</td></tr>`).join('')}</tbody></table></div>`:'<p><strong>None of these players has signed, been traded or been extended since we saved our picks.</strong> Results will show up here after each update.</p>'}
+  ${newsList()}<details><summary>All picks still waiting (${left.length} free agents, ${wait.length} trade targets)</summary><div class="scroll"><table class="stack"><thead><tr><th>Player</th><th>Teams whose plans want him</th><th>Our price and length</th></tr></thead><tbody>${left.map(r=>`<tr><td data-l="Player">${esc(r.name)}</td><td data-l="Teams">${who(r)}</td><td data-l="Price and length">${m(r.our_price)} a year, ${r.our_years||'?'} yr</td></tr>`).join('')}${wait.map(r=>`<tr><td data-l="Player">${esc(r.name)} (trade, ${esc(r.frm)})</td><td data-l="Teams">${who(r)}</td><td data-l="Price and length">–</td></tr>`).join('')}</tbody></table></div></details>
+  <p class="small soft">A team match doesn't prove a plan was good, and a miss doesn't prove it was bad. A pick counts as a match for any team whose plan wants him. Prices and lengths are graded for all ${F.length} free agents we locked, even if no plan picks them, once their terms are public. Prices are before plan markups of up to 15%. Just before we saved our picks, five free agents agreed to deals. None of them is graded. The Phillies' deal with Gleyber Torres, which our Phillies All-In plan also had, was posted 71 seconds before we saved our picks, so it doesn't count as a hit. For the others, we said $20M a year for Daulton Varsho (he got $12M), $13M for Clay Holmes ($17M), $8M for Paul Blackburn ($6M) and $14M for Matthew Boyd ($13M). Minor-league deals aren't graded. Reported deals count and are labeled until they're official. ${AUTO?'GitHub checks for new moves about every 30 minutes, though checks can run late.':'This page updates only when a new version is published.'}</p></section>`}
+
+function newsList(){if(!C||!C.news||!C.news.length)return '';
+  const k={signed:'Reported deal',minor:'Reported minor-league deal',traded:'Reported trade',extended:'Reported extension',mention:'News only, not graded'};
+  return `<h3 class="gap">In the news</h3><ul class="newslist">${C.news.filter(h=>/^https:\/\/www\.mlbtraderumors\.com\//.test(h.link)).map(h=>`<li><a href="${esc(h.link)}">${esc(h.title)}</a> <span class="soft small">${esc(k[h.kind]||'')}, ${esc(when(h.time))}</span></li>`).join('')}</ul><p class="small soft">Headlines from <a href="https://www.mlbtraderumors.com/">MLB Trade Rumors</a> about players in our report card. Only clear deal headlines can be graded. Rumors never are.</p>`}
+
+function scorecard(){if(!S)return '';
+  const f=S.forecasts,L=f.model,Y=f.last_year_only,Q=f['kalshi_2026-11-30'];
+  const rows=Object.keys(L).sort((a,b)=>L[b].title-L[a].title);
+  const nm=a=>(D.find(t=>t.team===a)||{}).name||a;
+  return `<section class="band" id="scorecard"><h2>Scorecard: how will these forecasts do in 2027?</h2>
+  <div class="cols"><div><p>We saved these forecasts before the season so nobody can change them later. We'll score wins and playoff odds after the regular season, and title odds after the World Series.</p>
+  <p><strong>2027 hasn't started, so there are no scores yet.</strong> We'll compare our model with last year's results, Kalshi's title odds, and giving every team the same chance.</p>
+  <p class="small soft">These title odds are for all 30 teams together. Each gets an equal share of the talent left, so they don't match the “Now” column above and add up to about 100%. Last year only uses each team's 2026 run difference. Kalshi uses the midpoint of its November 30 prices, scaled to 100%. Five earlier versions were saved too. One season can't prove which forecast is best, especially for title odds.</p></div>
+  <div><div class="scroll"><table><thead><tr><th>Title odds</th><th>Our model</th><th>Last year only</th><th>Kalshi</th></tr></thead><tbody>${rows.slice(0,8).map(r=>`<tr><td>${esc(nm(r))}</td><td>${pc(L[r].title)}</td><td>${pc(Y[r].title)}</td><td>${pc(Q[r].title)}</td></tr>`).join('')}</tbody></table></div>
+  <details><summary>All 30 teams, with projected wins</summary><div class="scroll"><table><thead><tr><th>Team</th><th>Wins</th><th>Our model</th><th>Last year</th><th>Kalshi</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r)}</td><td>${Math.round(L[r].wins)}</td><td>${pc(L[r].title)}</td><td>${pc(Y[r].title)}</td><td>${pc(Q[r].title)}</td></tr>`).join('')}</tbody></table></div></details></div></div></section>`}
+
+function verdict(t){const r=t.plans.realistic.odds,a=t.plans.allin.odds,b=t.base;
+  const best=Math.max(b.title,r.title,a.title);
+  const s=best>=.02&&best-b.title<.005?'These plans barely change the odds. There was little we could add within the estimated budget and trade rules.':best<.02?'One winter is not enough. Even the best plan here leaves a title very unlikely, so building over several years makes more sense.':best<.05?'A title would take a lot going right. These moves are mostly about reaching the playoffs.':best<.1?'The right moves make this a real contender, though the field is still the favorite.':'This can be one of the strongest teams in baseball, and even so it wins the title in a minority of seasons.';
+  return `${s} World Series odds: ${pc(b.title)} with no more moves, ${pc(r.title)} Realistic, ${pc(a.title)} All-In.`}
+
+function caution(t,k){const p=t.plans[k];
+  if(p.odds.title>=.02||!p.moves.some(x=>x.type==='trade'))return '';
+  return `<p><strong>We wouldn't do this one.</strong> It's the best ${k==='allin'?'All-In':'Realistic'} plan we found, but it trades young talent and still leaves title odds at ${pc(p.odds.title)}. Keeping that talent makes more sense.</p>`}
+
+function move(x,team){
+  const fa=x.type==='sign';
+  const out=x.out.map(a=>esc(a.name)+(a.rank?` (No. ${a.rank} prospect)`:a.trank?` (No. ${a.trank} prospect in their system)`:` (${esc(a.pos)})`)).join(', ');
+  return `<div class="move"><h3>${fa?'Sign':'Trade for'} ${esc(x.name)}</h3>${news(x,team)}<p class="soft">${esc(x.pos)}, age ${x.age}${fa?'':`, from ${esc(x.frm)}`}. Role: ${esc(x.role)}.</p>
+  <p>${fa?`About ${m(x.aav)} a year${x.years?` for about ${x.years} ${x.years===1?'year':'years'}${x.years>1?` (${m(x.aav*x.years)} in all)`:''}`:''}.${x.war>=1.5?' For players projected at 1.5 or more WAR, our yearly price is off by about $6M on average.':''}`:`${m(x.aav)} toward the 2027 tax payroll, ${x.years} ${x.years===1?'year':'years'} of control.`} Projects for ${x.war.toFixed(1)} WAR and adds ${x.adds.toFixed(1)} to this roster.</p>
+  ${fa?'':`<p>Send: ${out}.</p><p class="small soft">Estimated value: ${m(x.out.reduce((s,a)=>s+a.value,0))} sent, against an asking price of ${m(x.value)}.</p>`}${x.qo?'<p class="small soft">He turned down a qualifying offer, so under the 2026 rules a new team would give up draft picks. That cost is not in the odds.</p>':''}</div>`}
+
+const open=(t,p)=>p.moves.reduce((s,x,i)=>gone(x,t.team)?s:s|1<<i,0);
+function stale(t,k){const p=t.plans[k],n=p.moves.filter(x=>gone(x,t.team)).length;if(!n||!p.mix)return '';
+  const v=p.mix[open(t,p)],left=p.moves.length-n;
+  return `<p class="upd"><strong>${n} of ${p.moves.length} ${p.moves.length===1?'move':'moves'} can't happen any more.</strong> ${left?`With the ${left===1?'other move':`other ${left} moves`}, title odds are about`:'Without any moves, title odds are about'} ${pc(v[0])} (${pc(p.odds.title)} for the original plan). This doesn't count how the other teams changed.</p>`}
+function mixer(t,k){const p=t.plans[k];if(!p.mix||p.moves.length<2)return '';
+  const all=open(t,p);
+  return `<fieldset class="mix" data-team="${esc(t.team)}" data-plan="${k}"><legend>What if they skip a move?</legend>${p.moves.map((x,i)=>`<label><input type="checkbox" id="mix-${k}-${i}" data-bit="${i}" ${gone(x,t.team)?'disabled':'checked'}> ${x.type==='sign'?'Sign':'Trade for'} ${esc(x.name)}${gone(x,t.team)?' (no longer possible)':''}</label>`).join('')}<output id="mix-${k}-out" aria-live="polite">${mixText(t,p,all)}</output></fieldset>`}
+function mixText(t,p,mask){const v=p.mix[mask];
+  return `<strong>${pc(v[0])}</strong> to win the World Series, <strong>${p0(v[1])}</strong> to make the playoffs, about <strong>${Math.round(v[2])}</strong> wins. <span class="soft small">${mask===p.mix.length-1?'This is the full plan.':mask===0?'This is the same as doing nothing more.':`Full plan: ${pc(p.odds.title)} to win the World Series.`}</span>`}
+
+function season(t,p){const s=p.season;if(!s)return '<div class="season">This plan never won the title in these simulations.</div>';
+  return `<div class="season"><h3>A season where they win it all</h3><p>${s.wins}-${s.losses}. One of ${s.n_titles.toLocaleString()} title seasons in ${p.sims.toLocaleString()} tries, picked because its win total is typical of them.</p><div class="scroll"><table><thead><tr><th>Round</th><th>Opponent</th><th>Series</th></tr></thead><tbody>${s.path.map(g=>`<tr><td>${esc(g.round)}</td><td>${esc(g.opp)}</td><td>${g.won}-${g.lost}</td></tr>`).join('')}</tbody></table></div>${s.path.some(g=>g.round==='Wild Card')?'':'<p class="small soft">First-round bye.</p>'}</div>`}
+
+function plan(t,k){const p=t.plans[k],l=k==='realistic'?1:2;
+  if(!p.moves.length)return `<section class="plan"><h2><span class="dot" style="background:var(--${K[l][0]})"></span>${K[l][1]}</h2><p>No available move both fits the estimated budget and improves the team under these rules, so this plan stands pat.</p><p class="soft">Payroll limit used: ${m(p.cap)}.</p></section>`;
+  return `<section class="plan"><h2><span class="dot" style="background:var(--${K[l][0]})"></span>${K[l][1]}</h2>${stale(t,k)}${caution(t,k)}${k==='allin'&&t.plans.realistic.moves.length===p.moves.length&&p.moves.every(x=>t.plans.realistic.moves.some(y=>y.pid===x.pid))?'<p><strong>Same players as the Realistic plan.</strong> Even with a higher budget, our search found no better set of players.</p>':''}${p.moves.map(x=>move(x,t.team)).join('')}
+  <div class="move"><p><strong>Tax payroll:</strong> ${m(p.payroll)} of the ${m(p.cap)} limit, up from ${m(t.commit)}.</p><p><strong>Luxury tax:</strong> ${p.tax>0?`about ${m(p.tax)}`:'none'}${p.tax_before>0?` (about ${m(p.tax_before)} already due before the plan)`:''}.</p>
+  ${p.n40>40?`<p><strong>40-man roster:</strong> needs ${p.n40-40} more open ${p.n40-40===1?'spot':'spots'}. We don't suggest who to remove, because the model can't value most prospects.</p>`:''}</div>${mixer(t,k)}${p.range?`<div class="move"><p><strong>Title odds range:</strong> ${pc(p.range[0])} to ${pc(p.range[1])}, around our estimate of ${pc(p.odds.title)}.</p><p class="small soft">The low end is if the added players fall short or added talent brings fewer wins. The high end is if both go better. It runs from the 10th to the 90th percentile and leaves out other unknowns, such as whether the moves would happen.</p></div>`:''}${season(t,p)}
+  <details><summary>Projected lineup and pitching</summary><div class="scroll"><table><thead><tr><th>Player</th><th>Spot</th><th>WAR</th></tr></thead><tbody>${[...p.roster,...['C','1B','2B','3B','SS','LF','CF','RF','DH'].filter(q=>!p.roster.some(x=>x.slot===q)).map(q=>({name:'Open: replacement-level player',slot:q,war:0,injury:'No one left on this roster projects to do better here'}))].map(x=>`<tr><td>${esc(x.name)}${x.injury?`<br><span class="small soft">${esc(x.injury)}</span>`:''}</td><td>${esc(x.slot)}</td><td>${x.war.toFixed(1)}</td></tr>`).join('')}</tbody></table></div></details></section>`}
+
+function team(t){const o=O(t);
+  const r=(l,f)=>`<tr><td>${l}</td>${o.map(v=>`<td>${f(v)}</td>`).join('')}</tr>`;
+  const laa=t.team==='LAA';
+  app.innerHTML=`<section class="band"><p><a href="#board">All 30 teams</a></p><h1>${esc(t.name)}</h1><p>${esc(verdict(t))}</p><div class="bar">${picker(t.team)}<span class="soft">2026 record: ${esc(t.rec26)}</span></div>
+  <div class="scroll"><table class="big"><thead><tr><th></th>${K.map(([k,l,sh])=>`<th><span class="key"><span class="dot" style="background:var(--${k})"></span><span class="long">${l}</span><span class="short">${sh}</span></span></th>`).join('')}</tr></thead><tbody>${r('Win the World Series',v=>pc(v.title))}${r('Make the playoffs',v=>p0(v.playoffs))}${r('Average wins',v=>Math.round(v.wins))}</tbody><tbody>${r('80% range of wins',v=>`${Math.round(v.p10)}–${Math.round(v.p90)}`)}${r('Win the division',v=>p0(v.division))}${r('Win the pennant',v=>p0(v.pennant))}</tbody></table></div></section>
+  <section class="band deep"><h2>The two plans</h2><div class="cols">${plan(t,'realistic')}${plan(t,'allin')}</div></section>
+  <section class="band"><div class="cols"><div><h2>Already done this winter</h2>${t.done.length?`<ul>${t.done.map(x=>`<li>${esc(x.kind)} <strong>${esc(x.name)}</strong>${x.kind==='Signed'?(x.aav?`${x.years?`, ${x.years} ${x.years===1?'year':'years'}`:''}, about ${m(x.aav)} a year for tax`:', terms not public'):''}${x.note?` (${esc(x.note)})`:''}</li>`).join('')}</ul><p class="small soft">Major additions found in our sources, up to 12. They are already in every number above.</p>`:'<p>No major-league signing or trade pickup found in our sources.</p>'}</div>
+  <div><h2>Hires</h2>${laa?`<p><strong>The Angels still need a manager.</strong> They declined Kurt Suzuki's option. Reports also say they have no general manager and a sale to Kroenke is pending. Filling the top baseball job first would let that person help choose the manager.</p><p>Opinion pieces have suggested <a href="https://clutchpoints.com/mlb/los-angeles-angels/angels-albert-pujols-manager-candidates-replace-kurt-suzuki">Albert Pujols and others</a>. We found no confirmed finalists.</p>`:`<p>${t.manager?`MLB lists <strong>${esc(t.manager)}</strong> as the manager for 2027, so the plans don't include a managerial hire.`:'MLB lists no 2027 manager.'}</p>`}<p class="small soft">No hire changes the odds. Past manager changes showed no effect clear enough to count. Other coaching and front-office jobs weren't reviewed.</p></div></div></section>${how()}`;
+}
+
+function route(){const h=decodeURIComponent(location.hash.slice(1));tip.hidden=true;
+  const t=h.startsWith('team-')&&D.find(x=>x.team===h.slice(5));
+  if(t)team(t);else home();
+  scrollTo(0,0);
+  document.getElementById('team-picker').onchange=e=>{location.hash=e.target.value?'team-'+e.target.value:'board'}}
+const show=(el,x,y)=>{tip.textContent=el.dataset.tip;tip.hidden=false;tip.style.left=Math.max(8,Math.min(x+14,innerWidth-tip.offsetWidth-8))+'px';tip.style.top=Math.min(y+16,innerHeight-tip.offsetHeight-8)+'px'};
+app.addEventListener('change',e=>{const f=e.target.closest('.mix');if(!f)return;
+  const t=D.find(x=>x.team===f.dataset.team),p=t.plans[f.dataset.plan];
+  let mask=0;f.querySelectorAll('input').forEach(c=>{if(c.checked)mask|=1<<+c.dataset.bit});
+  f.querySelector('output').innerHTML=mixText(t,p,mask)});
+app.addEventListener('pointermove',e=>{const el=e.pointerType==='mouse'&&e.target.closest('[data-tip]');if(el)show(el,e.clientX,e.clientY);else tip.hidden=true});
+app.addEventListener('pointerleave',()=>{tip.hidden=true});
+app.addEventListener('focusin',e=>{const el=e.target.closest('[data-tip]');if(el&&el.matches(':focus-visible')){const b=el.getBoundingClientRect();show(el,b.left+50,b.bottom-8)}});
+app.addEventListener('focusout',()=>{tip.hidden=true});
+const card=fetch('scorecard.json').then(r=>r.ok?r.json():null).catch(()=>null);
+const rc=fetch('reportcard.json').then(r=>r.ok?r.json():null).catch(()=>null);
+fetch('plans.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{D=d;S=await card;C=await rc;addEventListener('hashchange',route);route();
+  if(AUTO)setInterval(async()=>{if(document.hidden)return;
+    try{const r=await fetch('reportcard.json',{cache:'no-store'});if(!r.ok)return;const n=await r.json();if(C&&n.updated===C.updated)return;
+      const changed=!C||JSON.stringify([n.free_agents,n.trades,n.news])!==JSON.stringify([C.free_agents,C.trades,C.news]);C=n;
+      if(!changed){const c=document.getElementById('rc-checked');if(c)c.textContent=when(C.updated);return}
+      const y=scrollY,o=[...document.querySelectorAll('details')].map(d=>d.open);route();document.querySelectorAll('details').forEach((d,i)=>{d.open=!!o[i]});scrollTo(0,y)}catch(e){}},600000)}).catch(()=>{app.innerHTML='<div class="band"><h1>Winter Title Board</h1><p>The team data did not load. Reload the page. On your own computer, open it through a local web server.</p></div>'});
+}
+</script>
+
+</body>
+</html>

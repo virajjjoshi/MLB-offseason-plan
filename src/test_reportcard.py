@@ -1,0 +1,136 @@
+"""Check the report card's grading on made-up results (no network, real files untouched). Usage: test_reportcard.py"""
+import contextlib
+import hashlib
+import io
+import json
+import tempfile
+from pathlib import Path
+
+import reportcard as R
+
+tmp = Path(tempfile.mkdtemp())
+(tmp / "data/reportcard").mkdir(parents=True)
+(tmp / "site").mkdir()
+R.ROOT, R.OUT = tmp, tmp / "data/reportcard"
+(tmp / "data/reported_moves.csv").write_text(
+    "player,team,years,total,note,source\nReported Guy,BOS,3,60,agreed,x\nOverseas Guy,OFF,,,signed in NPB,x\n"
+    "Camp Guy,OFF,,,reported minor-league deal (SEA),x\nNo Terms,NYM,,,reported,x\nMixed Guy,BOS,2,20,agreed,x\n")
+(tmp / "data/reported_extensions.csv").write_text("player,team,terms,source\nStay Put,SEA,5 years,x\n")
+(tmp / "data/reportcard_prelock.csv").write_text("player,team,source\nEarly Guy,NYY,x\nEarly Trade,CHC,x\n")
+p = lambda n, price, yrs, picks: dict(name=n, war=2.0, price=price, years=yrs, picks=picks)
+R.headlines = lambda L_: ([], True)
+L = dict(name="t", locked_at="2026-11-30T17:39:37-05:00", lock_date="2026-11-30", typical_price=7.0, free_agents={
+    "1": p("Match Guy", 20, 2, {"NYY": ["allin"], "BOS": ["realistic"]}), "2": p("Wrong Team", 10, 1, {"LAD": ["allin"]}),
+    "3": p("Reported Guy", 30, 1, {"BOS": ["allin"]}), "4": p("Minor Guy", 5, 1, {"SEA": ["allin"]}), "5": p("Overseas Guy", 5, 1, {}),
+    "6": p("No Pick", 8, 4, {}), "7": p("Still Free", 9, 1, {"SD": ["allin"]}), "8": p("No Terms", 9, 1, {"NYM": ["allin"]}),
+    "9": p("Camp Guy", 5, 1, {}), "10": p("Mixed Guy", 10, 2, {"BOS": ["allin"]}), "11": p("Early Guy", 10, 1, {"NYY": ["allin"]})},
+    trades={"21": dict(name="Moved Right", war=2, frm="SEA", picks={"CHC": ["allin"]}),
+            "22": dict(name="Moved Wrong", war=2, frm="SEA", picks={"CHC": ["allin"]}),
+            "23": dict(name="Stay Put", war=2, frm="SEA", picks={"CHC": ["allin"]}),
+            "25": dict(name="Early Trade", war=2, frm="SEA", picks={"CHC": ["allin"]}),
+            "24": dict(name="Waiting Guy", war=2, frm="SEA", picks={"CHC": ["allin"]})})
+AB = {1: "NYY", 2: "BOS", 3: "SEA", 4: "CHC", 5: "TEX"}
+tx = lambda i, code, to, d="signed free agent X.": dict(person={"id": i}, typeCode=code, toTeam={"id": to}, date="2026-12-01", description=d)
+TX = [tx(1, "SFA", 1), tx(2, "SFA", 5), tx(4, "SFA", 3, "signed free agent to a minor league contract."), tx(6, "SFA", 4),
+      tx(10, "SFA", 1), tx(11, "SFA", 1), tx(25, "TR", 4), tx(21, "TR", 4), tx(22, "TR", 5)]
+feed = lambda i, t, note: dict(player={"id": i}, newTeam={"id": t}, notes=note)
+FEED = [feed(1, 1, "Two-Year Contract"), feed(2, 5, "One-year contract"), feed(6, 4, "Two-year contract"), feed(10, 1, "One-Year Contract")]
+COTS = {("NYY", "Match Guy"): (2, 44.0), ("TEX", "Wrong Team"): (1, 16.0), ("CHC", "No Pick"): (2, 16.0)}
+R.feeds = lambda L_: (AB, TX, FEED)
+R.cots_terms = lambda t, n, c: COTS.get((t, n))
+F, T = R.grade(L, {})
+f, t = {r["name"]: r for r in F}, {r["name"]: r for r in T}
+want = {"Match Guy": ("Signed", "Match", "Hit", "Hit"), "Wrong Team": ("Signed", "Different team", "Too low", "Hit"),
+        "Reported Guy": ("Signed", "Match", "Too high", "Too short"), "Minor Guy": ("Minor-league deal", None, None, None),
+        "Overseas Guy": ("Left MLB", None, None, None), "No Pick": ("Signed", None, "Hit", "Too long"),
+        "Still Free": ("Available", None, None, None), "No Terms": ("Signed", "Match", None, None),
+        "Camp Guy": ("Minor-league deal", None, None, None),
+        "Early Guy": ("Before lock", None, None, None),
+        "Mixed Guy": ("Signed", "Different team", None, "Close")}      # official NYY beats reported BOS; the reported $ is ignored
+bad = [(n, w, got) for n, w in want.items()
+       for got in [(f[n]["status"],) + tuple(f[n].get(k) for k in ("team_grade", "price_grade", "years_grade"))] if got != w]
+tw = {"Moved Right": "Match", "Moved Wrong": "Traded elsewhere", "Stay Put": "Extended", "Waiting Guy": "Waiting", "Early Trade": "Before lock"}
+bad += [(n, w, t[n]["status"]) for n, w in tw.items() if t[n]["status"] != w]
+s = R.summary(L, F, T)
+if (s["team"]["n"], s["team"]["matches"], s["team"]["chance"], s["team"]["waiting"]) != (5, 3, .2, 1):
+    bad.append(("team summary", s["team"]))
+if (s["price"]["n"], s["price"]["hits"]) != (4, 2) or (s["years"]["n"], s["years"]["hits"], s["years"]["close"]) != (5, 2, 1):
+    bad.append(("price/length summary", s["price"], s["years"]))
+if (s["trades"]["n"], s["trades"]["matches"], s["trades"]["extended"], s["trades"]["waiting"]) != (2, 1, 1, 1):
+    bad.append(("trade summary", s["trades"]))
+
+# files: first update, a later change is logged, a failed feed keeps the card, an edited lock is refused
+lf = R.OUT / "t.locked.json"
+lf.write_text(json.dumps(L))
+(R.OUT / "t.sha256").write_text(hashlib.sha256(lf.read_bytes()).hexdigest())
+card = lambda: (R.OUT / "t.card.json").read_text()
+with contextlib.redirect_stdout(io.StringIO()):
+    first = R.update("t")
+    if first:
+        bad.append(("the first update should not report news", first))
+    TX.append(tx(7, "SFA", 2))
+    news = R.update("t")
+if [(n["name"], n["after"]) for n in news] != [("Still Free", "Signed BOS")]:
+    bad.append(("news", news))
+if json.loads((tmp / "site/reportcard.json").read_text()) != json.loads(card()):
+    bad.append(("site copy differs from the card",))
+before = card()
+
+
+def broken(_):
+    raise RuntimeError("incomplete MLB data")
+
+
+def stops(label, text):
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            R.update("t")
+        bad.append((label, "did not stop"))
+    except SystemExit as e:
+        if text not in str(e):
+            bad.append((label, str(e)))
+    if card() != before:
+        bad.append((label, "the card changed"))
+
+
+R.feeds = broken
+stops("failed feed", "last good card was kept")
+lf.write_text(json.dumps(dict(L, typical_price=99)))
+stops("edited lock", "changed after it was locked")
+
+# news headlines
+R.feeds = lambda L_: (AB, TX, FEED)                # undo the pretend outage above
+names = {R.norm(n) for n in ("Gleyber Torres", "Steven Okert", "Zack Littell", "Jeremy Peña", "Luis Robert Jr.", "J.P. Crawford")}
+for title, w in {"Phillies To Sign Gleyber Torres": ("signed", "PHI"), "Red Sox Re-Sign J.P. Crawford": ("signed", "BOS"),
+                 "Twins, Steven Okert Agree To Deal": ("signed", "MIN"), "Rays Sign Zack Littell To Minors Contract": ("minor", "TB"),
+                 "Reds To Sign Zack Littell To Minor League Deal": ("minor", "CIN"), "Orioles Sign Luis Robert": ("signed", "BAL"),
+                 "Astros, Jeremy Peña Agree To Seven-Year Extension": ("extended", "HOU"), "Astros Extend Jeremy Peña": ("extended", "HOU"),
+                 "White Sox Acquire Jeremy Peña": ("traded", "CWS"), "Cubs Acquire Jeremy Peña From Astros": ("traded", "CHC"),
+                 "Phillies Interested In Gleyber Torres": ("mention", None), "Phillies Have Discussed Jeremy Peña Trade": ("mention", None),
+                 "Phillies Sign Gleyber Torres, Steven Okert": ("mention", None), "Mets Close To Deal With Gleyber Torres": ("mention", None),
+                 "Yankees Not Likely To Sign Gleyber Torres": ("mention", None), "Dodgers Sign Someone Else": None}.items():
+    c = R.classify(title, names)
+    if (c and c[:2]) != w:
+        bad.append(("headline", title, "wanted", w, "got", c))
+h = lambda p_, kind, team, t, link: dict(player=R.norm(p_), kind=kind, team=team, time=t, link=link, title="x")
+late, soon = "2026-12-01T10:00:00+00:00", "2026-11-30T22:38:26+00:00"      # soon = 71 seconds before the lock
+TX[:] = [x for x in TX if x["person"]["id"] != 7]
+HL = [h("Still Free", "signed", "SD", late, "a"), h("Waiting Guy", "traded", "CHC", late, "b"), h("No Pick", "mention", None, late, "c")]
+F2, T2 = R.grade(L, {}, HL)
+g = {r["name"]: r for r in F2 + T2}
+if (g["Still Free"]["status"], g["Still Free"].get("team_grade"), g["Still Free"]["source"]) != ("Signed", "Match", "reported") \
+        or g["Waiting Guy"]["status"] != "Match" or g["No Pick"]["source"] != "official":
+    bad.append(("headline grading", g["Still Free"], g["Waiting Guy"]["status"]))
+g = {r["name"]: r for r in R.grade(L, {}, [h("Still Free", "signed", "SD", soon, "a"), h("Reported Guy", "signed", "NYY", late, "d")])[0]}
+if (g["Still Free"]["status"], g["Still Free"]["team"], g["Still Free"].get("team_grade")) != ("Before lock", "SD", None):
+    bad.append(("a headline from before the lock must not be graded", g["Still Free"]))
+if g["Reported Guy"]["team"] != "BOS":
+    bad.append(("reported_moves.csv must beat a headline", g["Reported Guy"]))
+(tmp / "data/headline_ignore.txt").write_text("a\n")
+g = {r["name"]: r for r in R.grade(L, {}, [h("Still Free", "signed", "SD", late, "a")])[0]}
+if g["Still Free"]["status"] != "Available":
+    bad.append(("an ignored headline must do nothing", g["Still Free"]))
+print("report card test problems:", len(bad))
+for b in bad:
+    print("  ", b)
+raise SystemExit(bool(bad))

@@ -1,0 +1,1204 @@
+{
+ "name": "2026-11-30_v9",
+ "locked_at": "2026-11-30T17:39:37-05:00",
+ "updated": "2026-11-30T18:07:49-05:00",
+ "typical_price": 10.0,
+ "summary": {
+  "team": {
+   "n": 0,
+   "matches": 0,
+   "chance": 0,
+   "waiting": 21
+  },
+  "price": {
+   "n": 0,
+   "hits": 0,
+   "miss": null,
+   "baseline": null
+  },
+  "years": {
+   "n": 0,
+   "hits": 0,
+   "close": 0,
+   "miss": null,
+   "baseline": null
+  },
+  "trades": {
+   "n": 0,
+   "matches": 0,
+   "chance": 0,
+   "extended": 0,
+   "waiting": 21
+  }
+ },
+ "free_agents": [
+  {
+   "pid": "605135",
+   "name": "Chris Bassitt",
+   "war": 0.7,
+   "our_price": 12.7,
+   "our_years": 1,
+   "picks": {
+    "NYY": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "621111",
+   "name": "Walker Buehler",
+   "war": 0.5,
+   "our_price": 10.7,
+   "our_years": 1,
+   "picks": {},
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "650644",
+   "name": "Aaron Civale",
+   "war": 0.5,
+   "our_price": 8.3,
+   "our_years": 1,
+   "picks": {
+    "AZ": [
+     "realistic"
+    ],
+    "KC": [
+     "allin"
+    ],
+    "LAA": [
+     "allin"
+    ],
+    "WSH": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "641487",
+   "name": "J.P. Crawford",
+   "war": 1.2,
+   "our_price": 13.6,
+   "our_years": 1,
+   "picks": {
+    "BOS": [
+     "allin"
+    ],
+    "PHI": [
+     "realistic"
+    ],
+    "STL": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "656427",
+   "name": "Jack Flaherty",
+   "war": 1.1,
+   "our_price": 17.8,
+   "our_years": 2,
+   "picks": {
+    "STL": [
+     "allin"
+    ],
+    "WSH": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "607536",
+   "name": "Kyle Freeland",
+   "war": 0.6,
+   "our_price": 11.9,
+   "our_years": 1,
+   "picks": {},
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "663757",
+   "name": "Trent Grisham",
+   "war": 1.4,
+   "our_price": 16.1,
+   "our_years": 1,
+   "picks": {
+    "CIN": [
+     "allin"
+    ],
+    "CWS": [
+     "allin"
+    ],
+    "KC": [
+     "realistic",
+     "allin"
+    ],
+    "STL": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "628452",
+   "name": "Raisel Iglesias",
+   "war": 0.6,
+   "our_price": 9.1,
+   "our_years": 1,
+   "picks": {
+    "AZ": [
+     "realistic",
+     "allin"
+    ],
+    "CWS": [
+     "allin"
+    ],
+    "NYY": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "608348",
+   "name": "Carson Kelly",
+   "war": 1.0,
+   "our_price": 11.3,
+   "our_years": 2,
+   "picks": {
+    "LAA": [
+     "realistic"
+    ],
+    "SF": [
+     "realistic"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "663616",
+   "name": "Trevor Larnach",
+   "war": 0.7,
+   "our_price": 6.6,
+   "our_years": 1,
+   "picks": {
+    "CHC": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "657656",
+   "name": "Ramón Laureano",
+   "war": 0.6,
+   "our_price": 5.4,
+   "our_years": 1,
+   "picks": {},
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "664040",
+   "name": "Brandon Lowe",
+   "war": 2.0,
+   "our_price": 23.6,
+   "our_years": 3,
+   "picks": {
+    "HOU": [
+     "allin"
+    ],
+    "LAA": [
+     "allin"
+    ],
+    "SF": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "643446",
+   "name": "Jeff McNeil",
+   "war": 0.6,
+   "our_price": 5.7,
+   "our_years": 1,
+   "picks": {
+    "COL": [
+     "realistic"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "663554",
+   "name": "Casey Mize",
+   "war": 0.8,
+   "our_price": 14.4,
+   "our_years": 1,
+   "picks": {
+    "ATH": [
+     "allin"
+    ],
+    "BAL": [
+     "realistic"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "656794",
+   "name": "Sean Newcomb",
+   "war": 0.6,
+   "our_price": 9.9,
+   "our_years": 2,
+   "picks": {
+    "CWS": [
+     "allin"
+    ],
+    "NYY": [
+     "allin"
+    ],
+    "STL": [
+     "allin"
+    ],
+    "TEX": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "641927",
+   "name": "Bailey Ober",
+   "war": 0.6,
+   "our_price": 12.1,
+   "our_years": 1,
+   "picks": {},
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "592626",
+   "name": "Joc Pederson",
+   "war": 0.5,
+   "our_price": 4.5,
+   "our_years": 1,
+   "picks": {},
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "601713",
+   "name": "Nick Pivetta",
+   "war": 1.2,
+   "our_price": 18.4,
+   "our_years": 1,
+   "picks": {
+    "AZ": [
+     "realistic"
+    ],
+    "DET": [
+     "allin"
+    ],
+    "SEA": [
+     "realistic"
+    ],
+    "SF": [
+     "realistic"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "592662",
+   "name": "Robbie Ray",
+   "war": 0.6,
+   "our_price": 12.1,
+   "our_years": 1,
+   "picks": {},
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "650859",
+   "name": "Luis Rengifo",
+   "war": 0.5,
+   "our_price": 4.7,
+   "our_years": 1,
+   "picks": {},
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "663903",
+   "name": "Brady Singer",
+   "war": 0.6,
+   "our_price": 11.4,
+   "our_years": 1,
+   "picks": {},
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "642397",
+   "name": "Gregory Soto",
+   "war": 0.7,
+   "our_price": 10.9,
+   "our_years": 2,
+   "picks": {
+    "AZ": [
+     "allin"
+    ],
+    "CHC": [
+     "allin"
+    ],
+    "MIA": [
+     "allin"
+    ],
+    "STL": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "543807",
+   "name": "George Springer",
+   "war": 0.8,
+   "our_price": 7.9,
+   "our_years": 1,
+   "picks": {
+    "BAL": [
+     "realistic"
+    ],
+    "COL": [
+     "allin"
+    ],
+    "HOU": [
+     "realistic"
+    ],
+    "TB": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "664702",
+   "name": "Myles Straw",
+   "war": 0.5,
+   "our_price": 4.6,
+   "our_years": 1,
+   "picks": {},
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "553993",
+   "name": "Eugenio Suárez",
+   "war": 0.6,
+   "our_price": 5.4,
+   "our_years": 1,
+   "picks": {},
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "650402",
+   "name": "Gleyber Torres",
+   "war": 1.7,
+   "our_price": 19.3,
+   "our_years": 2,
+   "picks": {
+    "CIN": [
+     "realistic"
+    ],
+    "CWS": [
+     "allin"
+    ],
+    "PHI": [
+     "allin"
+    ],
+    "TEX": [
+     "allin"
+    ]
+   },
+   "status": "Before lock",
+   "team": "PHI",
+   "years": null,
+   "total": null,
+   "source": "reported",
+   "date": null
+  },
+  {
+   "pid": "621493",
+   "name": "Taylor Ward",
+   "war": 1.3,
+   "our_price": 13.9,
+   "our_years": 2,
+   "picks": {
+    "ATH": [
+     "realistic"
+    ],
+    "AZ": [
+     "allin"
+    ],
+    "CIN": [
+     "allin"
+    ],
+    "TOR": [
+     "realistic",
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "592866",
+   "name": "Trevor Williams",
+   "war": 0.5,
+   "our_price": 8.8,
+   "our_years": 1,
+   "picks": {
+    "HOU": [
+     "allin"
+    ],
+    "KC": [
+     "allin"
+    ],
+    "LAA": [
+     "realistic"
+    ],
+    "WSH": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "605540",
+   "name": "Brandon Woodruff",
+   "war": 0.8,
+   "our_price": 13.5,
+   "our_years": 1,
+   "picks": {
+    "NYM": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "664023",
+   "name": "Ian Happ",
+   "war": 2.0,
+   "our_price": 22.7,
+   "our_years": 2,
+   "picks": {
+    "COL": [
+     "allin"
+    ],
+    "LAA": [
+     "allin"
+    ],
+    "PHI": [
+     "allin"
+    ],
+    "TOR": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "668227",
+   "name": "Randy Arozarena",
+   "war": 2.9,
+   "our_price": 34.1,
+   "our_years": 4,
+   "picks": {
+    "BAL": [
+     "allin"
+    ],
+    "CHC": [
+     "realistic",
+     "allin"
+    ],
+    "LAA": [
+     "realistic",
+     "allin"
+    ],
+    "SEA": [
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "647336",
+   "name": "Michael Soroka",
+   "war": 1.2,
+   "our_price": 19.3,
+   "our_years": 2,
+   "picks": {
+    "SF": [
+     "allin"
+    ],
+    "WSH": [
+     "realistic",
+     "allin"
+    ]
+   },
+   "status": "Available",
+   "team": null,
+   "years": null,
+   "total": null,
+   "source": null,
+   "date": null
+  }
+ ],
+ "trades": [
+  {
+   "pid": "676917",
+   "name": "Cade Cavalli",
+   "war": 2.5,
+   "frm": "WSH",
+   "picks": {
+    "ATH": [
+     "allin"
+    ],
+    "MIL": [
+     "allin"
+    ],
+    "STL": [
+     "allin"
+    ],
+    "TOR": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "670764",
+   "name": "Taylor Walls",
+   "war": 2.1,
+   "frm": "TB",
+   "picks": {
+    "ATH": [
+     "allin"
+    ],
+    "COL": [
+     "allin"
+    ],
+    "HOU": [
+     "allin"
+    ],
+    "LAA": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "665161",
+   "name": "Jeremy Peña",
+   "war": 3.0,
+   "frm": "HOU",
+   "picks": {
+    "ATL": [
+     "allin"
+    ],
+    "DET": [
+     "realistic",
+     "allin"
+    ],
+    "KC": [
+     "realistic",
+     "allin"
+    ],
+    "MIN": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "691023",
+   "name": "Jordan Walker",
+   "war": 1.9,
+   "frm": "STL",
+   "picks": {
+    "ATL": [
+     "allin"
+    ],
+    "LAD": [
+     "allin"
+    ],
+    "NYY": [
+     "allin"
+    ],
+    "SEA": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "669302",
+   "name": "Logan Gilbert",
+   "war": 2.7,
+   "frm": "SEA",
+   "picks": {
+    "AZ": [
+     "allin"
+    ],
+    "BOS": [
+     "allin"
+    ],
+    "CHC": [
+     "allin"
+    ],
+    "PIT": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "680869",
+   "name": "Zack Gelof",
+   "war": 2.1,
+   "frm": "ATH",
+   "picks": {
+    "BAL": [
+     "realistic",
+     "allin"
+    ],
+    "COL": [
+     "realistic"
+    ],
+    "MIN": [
+     "realistic"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "683003",
+   "name": "Jared Jones",
+   "war": 2.3,
+   "frm": "PIT",
+   "picks": {
+    "BAL": [
+     "allin"
+    ],
+    "KC": [
+     "allin"
+    ],
+    "WSH": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "669127",
+   "name": "Shea Langeliers",
+   "war": 2.8,
+   "frm": "ATH",
+   "picks": {
+    "CHC": [
+     "realistic"
+    ],
+    "CLE": [
+     "realistic"
+    ],
+    "PHI": [
+     "realistic"
+    ],
+    "SF": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "693433",
+   "name": "Bryan Woo",
+   "war": 2.3,
+   "frm": "SEA",
+   "picks": {
+    "CHC": [
+     "allin"
+    ],
+    "MIA": [
+     "allin"
+    ],
+    "TB": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "672282",
+   "name": "Reid Detmers",
+   "war": 2.7,
+   "frm": "LAA",
+   "picks": {
+    "CIN": [
+     "allin"
+    ],
+    "SD": [
+     "allin"
+    ],
+    "SF": [
+     "realistic",
+     "allin"
+    ],
+    "TB": [
+     "realistic",
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "672515",
+   "name": "Gabriel Moreno",
+   "war": 3.5,
+   "frm": "AZ",
+   "picks": {
+    "CLE": [
+     "allin"
+    ],
+    "CWS": [
+     "allin"
+    ],
+    "PIT": [
+     "allin"
+    ],
+    "TEX": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "686613",
+   "name": "Hunter Brown",
+   "war": 2.0,
+   "frm": "HOU",
+   "picks": {
+    "CLE": [
+     "allin"
+    ],
+    "PHI": [
+     "allin"
+    ],
+    "TOR": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "669364",
+   "name": "Xavier Edwards",
+   "war": 2.5,
+   "frm": "MIA",
+   "picks": {
+    "COL": [
+     "allin"
+    ],
+    "DET": [
+     "allin"
+    ],
+    "MIN": [
+     "allin"
+    ],
+    "SEA": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "669022",
+   "name": "MacKenzie Gore",
+   "war": 1.6,
+   "frm": "TEX",
+   "picks": {
+    "CWS": [
+     "realistic"
+    ],
+    "LAD": [
+     "realistic"
+    ],
+    "PIT": [
+     "realistic"
+    ],
+    "STL": [
+     "realistic"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "691587",
+   "name": "Eury Pérez",
+   "war": 1.8,
+   "frm": "MIA",
+   "picks": {
+    "CWS": [
+     "allin"
+    ],
+    "HOU": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "686469",
+   "name": "Vinnie Pasquantino",
+   "war": 1.8,
+   "frm": "KC",
+   "picks": {
+    "HOU": [
+     "realistic"
+    ],
+    "LAA": [
+     "realistic"
+    ],
+    "SEA": [
+     "realistic"
+    ],
+    "TEX": [
+     "realistic"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "671056",
+   "name": "Iván Herrera",
+   "war": 2.6,
+   "frm": "STL",
+   "picks": {
+    "LAA": [
+     "allin"
+    ],
+    "NYM": [
+     "allin"
+    ],
+    "PHI": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "677649",
+   "name": "Ezequiel Duran",
+   "war": 1.8,
+   "frm": "TEX",
+   "picks": {
+    "LAD": [
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "694384",
+   "name": "Nolan Schanuel",
+   "war": 1.7,
+   "frm": "LAA",
+   "picks": {
+    "MIA": [
+     "realistic"
+    ],
+    "MIL": [
+     "realistic"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "670623",
+   "name": "Isaac Paredes",
+   "war": 2.5,
+   "frm": "HOU",
+   "picks": {
+    "MIA": [
+     "allin"
+    ],
+    "MIL": [
+     "allin"
+    ],
+    "STL": [
+     "allin"
+    ],
+    "WSH": [
+     "realistic",
+     "allin"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  },
+  {
+   "pid": "657277",
+   "name": "Logan Webb",
+   "war": 1.9,
+   "frm": "SF",
+   "picks": {
+    "TEX": [
+     "allin"
+    ],
+    "TOR": [
+     "realistic"
+    ]
+   },
+   "status": "Waiting",
+   "team": null,
+   "source": null,
+   "date": null
+  }
+ ],
+ "log": [
+  {
+   "time": "2026-11-30T18:02:20-05:00",
+   "name": "Gleyber Torres",
+   "before": "Before lock",
+   "after": "Before lock PHI",
+   "source": "reported"
+  },
+  {
+   "time": "2026-11-30T18:01:36-05:00",
+   "name": "Gleyber Torres",
+   "before": "Available",
+   "after": "Before lock",
+   "source": null
+  }
+ ],
+ "news_checked": "2026-11-30T18:07:49-05:00",
+ "news": [
+  {
+   "link": "https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html",
+   "title": "Phillies To Sign Gleyber Torres",
+   "time": "2026-11-30T22:38:26+00:00",
+   "kind": "signed",
+   "team": "PHI",
+   "player": "gleybertorres"
+  }
+ ]
+}

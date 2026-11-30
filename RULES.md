@@ -1,0 +1,39 @@
+# Free agency report card: rules written 2026-11-30 about 4:15 p.m. ET, before any locked player has signed
+1. The final pre-deadline plans (v9) are locked with a SHA-256 checksum. Later plans never replace them. Newer versions get their own lock.
+2. Plans say what a club SHOULD do. They do not predict what it WILL do. A team match is not proof a plan was good, and a miss is not proof it was bad.
+3. TEAM (free agents in at least one plan):
+   - "Match" = a major-league deal with a club whose Realistic or All-In plan picked him. "Different team" = any other MLB club.
+   - Minor-league deal, overseas or retired = not graded. Unsigned on Opening Day 2027 = "Unsigned", not graded.
+   - Always shown next to the number expected from random guessing: for each decided player, clubs that picked him / 30.
+4. PRICE (every free agent in the locked pool, picked or not): yearly value vs the locked formula price, before any plan markup (up to 15%).
+   "Hit" = within $3M or 20% of the real price, whichever is larger. Also shown: average miss, vs guessing the locked typical price for all.
+5. LENGTH (same players): "Hit" = exact, "Close" = off by 1 year. Average miss is shown next to guessing 1 year for everyone.
+   Options do not count as years. Only guaranteed years do.
+6. TRADES: "Match" = traded to a club whose plan targeted him. "Traded elsewhere" = any other club. "Extended" = his club extended him.
+   "Not traded" is set only on Opening Day 2027. Only the target's move is graded, not the package. Chance baseline as in rule 3.
+7. Only moves after the lock count. Reported deals count but are labelled "reported". Official data replaces them if it differs, and every
+   change is logged. Deals with no public dollars are not price-graded until a source lists them.
+8. If a data feed fails or looks incomplete, the last good card is kept. The card always shows the time of its last successful update.
+9. How added players PERFORM is checked after the 2027 season (projected vs actual WAR, no matter who signs them).
+
+## Added 2026-11-30 about 4:35 p.m. ET, still before the lock
+10. Deals were being reported minutes apart. If a deal, trade or extension is later found to have been reported BEFORE the lock, the player
+    goes in `data/reportcard_prelock.csv` with a source and time, and is shown as "Before lock" and never graded, good or bad.
+    Missed before the lock, not graded, listed here so they are not hidden (our yearly price before markup, then the real deal):
+    Daulton Varsho: $20.4M for 2 years vs $12M for 1 (Phillies). Too high. Clay Holmes: $12.6M for 1 year vs $17M for 2 (Dodgers). Too low.
+    Paul Blackburn: $7.7M for 2 years vs $6M for 2 (Yankees). A hit, also not graded.
+    Matthew Boyd: $13.5M for 1 year(s) vs $13M for 1 (Rays). A hit. Not graded.
+    (Corrected at 4:36 p.m., before the lock. An earlier draft had prices from older runs. Predicted lengths come from the saved v8 forecast.)
+
+11. Added 2026-11-30 about 4:55 p.m., before the lock: the full-bidding run started now is the last one. If it passes every check, its picks are
+    locked after one more news check. Deals reported while it runs go in `reportcard_prelock.csv` (rule 10), not another rerun. A real
+    rule or data error still means a fix and a new run.
+
+## Added 2026-11-30 about 6:05 p.m. ET, after the lock and before any grade existed
+12. Gleyber Torres (Phillies): MLB Trade Rumors posted it at 5:38:26 p.m. ET, 71 seconds before the 5:39:37 p.m. lock. Our Phillies All-In
+    plan picked him, so it would have been a team match. Rule 10 applies: "Before lock", not graded.
+13. MLB Trade Rumors' public RSS feed is now checked automatically. Only exact deal headlines count ("<Team> To Sign <Player>",
+    "<Team>, <Player> Agree To Deal" or "... Extension", "<Team> Extend <Player>", "<Team> Acquire <Player>"). They count as "reported" (rule 7).
+    Any other headline naming a player is listed as news and never graded. Posts from before the lock trigger rule 10 automatically.
+    Official MLB data always wins, then `reported_moves.csv`, then headlines. A wrong headline or a deal that falls through goes in
+    `data/headline_ignore.txt`. This adds a source. It does not change how anything is graded.

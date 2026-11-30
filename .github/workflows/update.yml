@@ -1,0 +1,48 @@
+name: Update report card and publish site
+
+on:
+  schedule:
+    - cron: "11,41 * * * *"      # about every 30 minutes (GitHub can start it late)
+  workflow_dispatch:             # the "Run workflow" button
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test the grading code
+        run: cd src && python3 test_reportcard.py
+      - name: Check MLB data and the news feed
+        id: check
+        continue-on-error: true  # on a failure, the last good card is published again
+        run: python3 src/reportcard.py update
+      - name: Save the card if a result changed (or once a week)
+        if: steps.check.outcome == 'success'
+        continue-on-error: true  # still publish; the next check tries to save again
+        run: python3 src/save_if_changed.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Flag a failed check
+        if: steps.check.outcome == 'failure'
+        run: echo "::warning::The update failed, so the last good report card was published." && exit 1
