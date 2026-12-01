@@ -306,5 +306,61 @@
   "name": "Nick Robertson",
   "years": null,
   "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/red-sox-to-sign-aaron-civale.html",
+  "title": "Red Sox To Sign Aaron Civale",
+  "time": "2026-12-01T14:03:01+00:00",
+  "updated": "2026-12-01T14:03:01+00:00",
+  "noted": "2026-12-01T14:48:41+00:00",
+  "kind": "signed",
+  "team": "BOS",
+  "frm": null,
+  "name": "Aaron Civale",
+  "years": 1,
+  "total": 4.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/marlins-sign-randal-grichuk.html",
+  "title": "Marlins To Sign Randal Grichuk",
+  "time": "2026-12-01T14:34:59+00:00",
+  "updated": "2026-12-01T14:34:59+00:00",
+  "noted": "2026-12-01T14:48:41+00:00",
+  "kind": "signed",
+  "team": "MIA",
+  "frm": null,
+  "name": "Randal Grichuk",
+  "years": 1,
+  "total": 5.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/phillies-talks-sign-ramon-laureano.html",
+  "title": "Phillies To Sign Ramón Laureano",
+  "time": "2026-12-01T14:57:24+00:00",
+  "updated": "2026-12-01T15:40:24+00:00",
+  "noted": "2026-12-01T15:42:36+00:00",
+  "kind": "signed",
+  "team": "PHI",
+  "frm": null,
+  "name": "Ramón Laureano",
+  "years": null,
+  "total": null,
+  "not_terms": [
+   1,
+   12.0
+  ]
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html",
+  "title": "Padres, Mason Miller Agree To Extension",
+  "time": "2026-12-01T15:13:16+00:00",
+  "updated": "2026-12-01T15:13:16+00:00",
+  "noted": "2026-12-01T15:30:25+00:00",
+  "kind": "extended",
+  "team": "SD",
+  "frm": null,
+  "name": "Mason Miller",
+  "years": 6,
+  "total": 83.0
  }
 ]

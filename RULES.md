@@ -60,3 +60,10 @@
     "Backed out of" and "nixes" also mean a deal is off (rule 17). (c) The opening of a trade story can add players now on one of the two clubs.
     Once ESPN lists the trade, its names replace those. Official MLB data still always wins. At this point the only grades are Myles Straw's two
     hits, and these sources didn't change them.
+
+## Added 2026-12-01 at 10:30 AM ET, after Ramón Laureano's deal was posted
+19. Fixes a mistake in rule 14. Terms now come only from sentences that name no other player and aren't about an earlier deal. Laureano's post
+    gave only Daulton Varsho's price (1 year, $12M), and the report card wrongly used it: the price was graded a miss and the length a hit.
+    Both grades are removed until his own terms are found. Our pick was $5.4M for 1 year, so removing the price miss helps us and removing the
+    length hit hurts us. **This rule was written after seeing that grade.** On 30 single-player deals in saved posts, it changed only his terms.
+    Terms found to belong to someone else are also dropped where they were saved. No picks or grading ranges changed.

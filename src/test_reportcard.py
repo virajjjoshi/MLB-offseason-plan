@@ -127,6 +127,19 @@ for text, w in {"signed right-hander X to a two-year, $7MM contract, reports": (
                 "a one-year, $900MM contract": (None, None), "": (None, None), None: (None, None)}.items():
     if R.terms_in(text) != w:
         bad.append(("terms", text, R.terms_in(text)))
+# rule 19: terms must be this player's. The Laureano post really gave only Varsho's price
+br = lambda n: f'<strong><a href="https://www.baseball-reference.com/x">{n}</a></strong>'
+lau = ("<p>Dec. 1: The Phillies and Laureano have now agreed to terms.</p><p>Nov. 30: The Phillies added one outfielder when they agreed to a "
+       f"one-year, $12MM contract with {br('Daulton Varsho')}. They are in talks with {br('Ramón Laureano')}.</p>")
+for text, body, who, known_, w in [
+        (lau, lau, "Ramón Laureano", {}, (None, None)), (R.plain(lau), "", "Ramón Laureano", {"daultonvarsho": ["PHI"]}, (None, None)),
+        ("It is a one-year, $6MM deal for Laureano. " + R.plain(lau), lau, "Ramón Laureano", {}, (1, 6.0)),
+        ("Varsho got a one-year, $12MM deal.", lau, "Ramón Laureano", {}, (None, None)),
+        ("He signed a two-year, $20MM deal with the Cubs last winter.", "", "A Guy", {}, (None, None)),
+        ("Luis Robert Jr. agreed to a two-year, $20MM deal.", f"{br('Luis Robert Jr.')}", "Luis Robert Jr.", {"luisrobertjr": ["BAL"]}, (2, 20.0)),
+        ("It's a six-year, $83MM agreement, per Jon Heyman of the New York Post.", br("Mason Miller"), "Mason Miller", {"masonmiller": ["SD"]}, (6, 83.0))]:
+    if R.own_terms(text, body, who, known_) != w:
+        bad.append(("own terms", text, R.own_terms(text, body, who, known_)))
 angels = "<p>signed Will Benson, Bailey Falter and Zack Short. Like Falter, he left Cincinnati. Benson ran. Falter, Short</p>"
 for title, body, w in [
         ("Yankees Trade José Caballero To Mariners", "", [("traded", "SEA", "José Caballero", "NYY")]),
@@ -185,6 +198,12 @@ for q in ([v1], [v2]), ([v2], [v1]):                                  # a correc
         bad.append(("a corrected post", z))
 if [x["total"] for x in R.merge_deals([dl("x", "1", "signed", "SD", noted="n1")], [dl("x", "1", "signed", "SD", total=9.0)])] != [9.0]:
     bad.append(("terms found later must be kept",))
+w1, w2 = (lambda: dl("x", "1", "signed", "SD", noted="n1", total=12.0)), (lambda: dl("x", "1", "signed", "SD", noted="n2", not_terms=[2, 12.0]))
+w3 = lambda: dl("x", "1", "signed", "SD", noted="n3", total=6.0, not_terms=[2, 12.0])
+for q, w in [((w1(), w2()), None), ((w2(), w1()), None), ((w1(), w2(), w2()), None), ((w1(), w2(), w3()), 6.0)]:
+    z = R.merge_deals(*[[x] for x in q])
+    if [x["total"] for x in z] != [w]:
+        bad.append(("another player's terms must be dropped for good", z))
 same = R.merge_deals([v1], [dict(v1)])
 if same != [v1]:
     bad.append(("an unchanged post must not change", same))

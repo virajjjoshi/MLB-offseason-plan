@@ -291,6 +291,25 @@ def terms_in(text):
     return (y, t) if 1 <= y <= 15 and .7 <= t / y <= 80 else (None, None)
 
 
+# a contract from the past, not this deal
+PAST = re.compile(r"\b(?:last (?:winter|offseason|year|season|spring|summer|november|december|january|february)|previous(?:ly)?|prior|originally|ago|"
+                  r"back in|(?:in|after|before|during|since) (?:the )?20[012]\d|20[012]\d-\d\d|earlier|had (?:signed|agreed|inked))\b", re.I)
+
+
+def own_terms(text, body, who, teams):
+    """terms_in(), using only sentences that name no other player and aren't about an earlier deal (rule 19).
+    The Laureano post gave only Varsho's price, and it was saved as Laureano's."""
+    me, last = norm(who), lambda n: re.sub(r" (?:Jr\.|Sr\.|II|III)$", "", n).split()[-1]
+    linked = [plain(x).strip() for x in re.findall(r"<strong>\s*<a [^>]*baseball-reference[^>]*>(.*?)</a>", body or "", re.S)]
+    surnames, keep = {last(n) for n in linked if n and norm(n) != me} - {last(who)}, []
+    for x in re.split(r"(?<!Jr\.)(?<!St\.)(?<=[\w)%]\.)\s+(?=[A-Z])|\n+", plain(text)):
+        n = norm(x)
+        if not (PAST.search(x) or any(re.search(rf"\b{re.escape(w)}\b", x) for w in surnames)
+                or any(len(k) > 7 and k in n and k not in me and me not in k for k in teams)):
+            keep.append(x)
+    return terms_in("\n".join(keep))
+
+
 def merge_deals(*lists):
     """Newest version of each post wins, so a corrected headline replaces the old one. The first post time is kept (rule 10)."""
     posts = {}
@@ -303,6 +322,11 @@ def merge_deals(*lists):
             if o is None:
                 posts[link] = g
                 continue
+            for x in [x for x in o + g if x.get("not_terms")]:        # terms found to be another player's are dropped from older copies too
+                for y in o + g:
+                    if norm(y.get("name") or "") == norm(x["name"]) and [y.get("years"), y.get("total")] == x["not_terms"] \
+                            and y.get("noted", "") <= x.get("noted", ""):
+                        y.update(years=None, total=None)
             core = lambda z: sorted((x.get("kind") or "", x.get("team") or "", norm(x.get("name") or "")) for x in z)
             first, same = min(x["time"] for x in o + g), core(o) == core(g)
             keep, other = (o, g) if max(x.get("noted", "") for x in o) >= max(x.get("noted", "") for x in g) and not (
@@ -414,10 +438,13 @@ def headlines(L):
             fresh += [dict(x, updated=when) for x in prev]      # rosters may have changed since, so keep who went where
             continue
         for kind, club, who, frm in found:
-            y, tot = terms_in(i.findtext("description")) if kind in ("signed", "extended") and len(found) == 1 else (None, None)
+            text = i.findtext("description") if kind in ("signed", "extended") and len(found) == 1 else ""
+            y, tot = own_terms(text, body, who, teams)
+            loose = list(terms_in(text))                        # what the old rule would have saved
             at = teams.get(norm(who), [])
             frm = frm or (at[0] if kind == "traded" and len(at) == 1 and at[0] not in (club, "FA") else None)
-            fresh.append(dict(base, kind=kind, team=club, frm=frm, name=who, years=y, total=tot))
+            fresh.append(dict(base, kind=kind, team=club, frm=frm, name=who, years=y, total=tot,
+                              **(dict(not_terms=loose) if loose[1] and loose != [y, tot] else {})))
         sides = {(x[1], x[3] or (teams.get(norm(x[2])) or [None])[0]) for x in found if x[0] == "traded"}
         clubs = {c for p_ in sides for c in p_}
         if found and len(clubs) == 2 and None not in clubs and "FA" not in clubs:
@@ -446,7 +473,7 @@ def headlines(L):
     last = {(d["link"], d["kind"], d["team"], norm(d["name"])): d for d in old_deals}
     for d in fresh:                                  # unchanged posts keep the time we first saw this version
         o = last.get((d["link"], d["kind"], d["team"], norm(d["name"])))
-        if o and (o["title"], o.get("updated")) == (d["title"], d["updated"]) and (not d["total"] or (o["years"], o["total"]) == (d["years"], d["total"])):
+        if o and (o["title"], o.get("updated"), o.get("not_terms")) == (d["title"], d["updated"], d.get("not_terms")) and (not d["total"] or (o["years"], o["total"]) == (d["years"], d["total"])):
             d["noted"] = o.get("noted", "")
     keep = espn(old_deals, teams)
     deals = merge_deals([d for d in old_deals if d.get("src") != "ESPN"], fresh, keep)
@@ -569,7 +596,8 @@ def grade(L, old, H=(), prelock=True):
         elif kind == "extended":
             ext.setdefault(p, dict(team=h["team"]))
         else:                                       # reported_moves.csv wins over a headline
-            moves.setdefault(p, dict(team=h["team"], years=str(h.get("years") or ""), total=str(h.get("total") or ""), note=kind if kind != "signed" else "", minor=kind == "minor"))
+            moves.setdefault(p, dict(team=h["team"], years=str(h.get("years") or ""), total=str(h.get("total") or ""), note=kind if kind != "signed" else "", minor=kind == "minor",
+                                     not_terms=h.get("not_terms")))
     by, cache, over = {}, {}, dt.date.today().isoformat() >= OPENING_DAY
     for t in tx:
         if "person" in t and t.get("typeCode") in ("SFA", "TR"):
@@ -602,7 +630,8 @@ def grade(L, old, H=(), prelock=True):
                 r["years"] = r["years"] or (int(float(rep["years"])) if rep["years"] else None)
                 r["total"] = float(rep["total"]) if rep["total"] else None
             was = old.get(pid, {})
-            if r["total"] is None and was.get("team") == r["team"] and was.get("total"):
+            wrong = rep and rep.get("not_terms") and [was.get("years"), was.get("total")] == rep["not_terms"]      # rule 19
+            if r["total"] is None and was.get("team") == r["team"] and was.get("total") and not wrong:
                 r["years"], r["total"] = was["years"], was["total"]
             if r["total"] is None and r["source"] == "official":
                 c = cots_terms(r["team"], v["name"], cache)
