@@ -52,3 +52,11 @@
     post time is always kept, so a correction can't get around rule 10. If a headline plainly says one known deal fell through or was called off,
     that report no longer counts and the player goes back to "Available" or "Waiting" (guesses like "could fall through" never count).
     Reports added by hand to `reported_trades.csv` count like the ones in `reported_moves.csv`. Official MLB data still always wins.
+
+## Added 2026-12-01 at 12:18 AM ET
+18. More sources. (a) ESPN's transaction list counts as "reported". Signings count only for players we list as free agents, trades only if the player was
+    with the club he left. It gives only dates, so entries dated on or before lock day are never used for grading. (b) More headline wording,
+    including both sides of "Trade X To B For Y" and "Swap X For Y", qualifying offers, and deals in Japan or Korea ("Left MLB").
+    "Backed out of" and "nixes" also mean a deal is off (rule 17). (c) The opening of a trade story can add players now on one of the two clubs.
+    Once ESPN lists the trade, its names replace those. Official MLB data still always wins. At this point the only grades are Myles Straw's two
+    hits, and these sources didn't change them.

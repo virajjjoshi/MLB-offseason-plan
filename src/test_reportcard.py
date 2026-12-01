@@ -146,6 +146,37 @@ for title, w in {"Padres' Deal With Shane Bieber Falls Through": ("signed", "sha
                  "After Padres Deal Falls Through, Shane Bieber Seeks Team": None, "Somebody Else's Deal Falls Through": None}.items():
     if R.called_off(title, {"shanebieber", "tyfrance"}) != w:
         bad.append(("called off", title, R.called_off(title, {"shanebieber", "tyfrance"})))
+for title, w in [("Pirates, Mitch Keller Agree To Minor League Deal", [("minor", "PIT", "Mitch Keller", None)]),
+                 ("A's Agree To Minor League Deals With Joey Wiemer, Luke Little", [("minor", "ATH", "Joey Wiemer", None), ("minor", "ATH", "Luke Little", None)]),
+                 ("Reds To Sign Cole Sulser To Major League Contract", [("signed", "CIN", "Cole Sulser", None)]),
+                 ("Reds, Jimmy Herget Agree To Major League Deal", [("signed", "CIN", "Jimmy Herget", None)]),
+                 ("David Bednar To Accept Qualifying Offer From Yankees", [("signed", "NYY", "David Bednar", None)]),
+                 ("Tanner Rainey Signs With NPB\u2019s Hokkaido Nippon-Ham Fighters", [("abroad", "OFF", "Tanner Rainey", None)]),
+                 ("KBO\u2019s SSG Landers Sign Lyon Richardson", [("abroad", "OFF", "Lyon Richardson", None)]),
+                 ("Red Sox To Trade Connelly Early To Nationals For Curtis Mead", [("traded", "WSH", "Connelly Early", "BOS"), ("traded", "BOS", "Curtis Mead", "WSH")]),
+                 ("Cubs Acquire Clay Holmes, Tyrone Taylor From Mets For Jefferson Rojas",
+                  [("traded", "CHC", "Clay Holmes", "NYM"), ("traded", "CHC", "Tyrone Taylor", "NYM"), ("traded", "NYM", "Jefferson Rojas", "CHC")])]:
+    if R.deals_in(title) != w:
+        bad.append(("more headline wording", title, R.deals_in(title)))
+at = dict(maikelgarcia=["KC"], brycemiller=["SEA"], loganevans=["SEA"], coltemerson=["SEA"], joshsmith=["TEX"], adammacko=["TOR"], other=["SEA"])
+sw = "Royals, Mariners Swap Maikel Garcia For Bryce Miller In Six-Player Deal"
+if R.deals_in(sw, "", at) != [("traded", "SEA", "Maikel Garcia", "KC"), ("traded", "KC", "Bryce Miller", "SEA")] or R.deals_in(sw) \
+        or R.deals_in(sw, "", dict(at, brycemiller=["KC"])) or len(R.deals_in("Rangers, Blue Jays To Swap Josh Smith, Adam Macko", "", at)) != 2:
+    bad.append(("swaps", R.deals_in(sw, "", at)))
+story = ("<p>The <a>Mariners</a> announced Wednesday that Maikel Garcia is going to Seattle in exchange for Bryce Miller and Logan Evans. "
+         "Seattle gets a partner for Colt Emerson.</p>")                    # a real mistake in testing: Emerson was never traded
+if set(R.others_in_trade(story, {"KC", "SEA"}, at)) != {"maikelgarcia", "brycemiller", "loganevans"}:
+    bad.append(("players in a trade story", R.others_in_trade(story, {"KC", "SEA"}, at)))
+for text, w in [("Acquired RHPs Luis Castillo and Davis Martin from the Chicago White Sox in exchange for LHP Sean Sullivan and C Douglas Veliz.",
+                 {("Luis Castillo", "COL"), ("Davis Martin", "COL"), ("Sean Sullivan", "CWS"), ("Douglas Veliz", "CWS")}),
+                ("Acquired 3B Jace Jung from Detroit for cash. Sent RHP Brett Kerry outright to Salt Lake (PCL).", {("Jace Jung", "COL")}),
+                ("Acquired LHP Henry Lalane from the New York Yankees in exchange for LF Heliot Ramos. Recallled RHPs Tristan Beck and Carson Seymour.",
+                 {("Henry Lalane", "COL"), ("Heliot Ramos", "NYY")}),      # a real ESPN typo
+                ("Agreed to terms with SP Bailey Falter on a minor league contract. Released 1B Tyler Locklear.", {("Bailey Falter", "COL")})]:
+    if {(x[2], x[1]) for x in R.espn_deals("COL", text)} != w:
+        bad.append(("ESPN entry", text, R.espn_deals("COL", text)))
+if R.called_off("Mets Backed Out Of Trade Sending Clay Holmes To Diamondbacks", {"clayholmes"}) != ("traded", "clayholmes"):
+    bad.append(("backed out",))
 dl = lambda link, t, kind, team, name="A B", noted="", total=None, **k: dict(dict(link=link, time=t, updated=t, noted=noted, kind=kind, team=team, name=name, years=2 if total else None, total=total), **k)
 v1, v2 = dl("x", "1", "signed", "SD", noted="n1", total=9.0), dl("x", "5", "signed", "SF", noted="n2")
 for q in ([v1], [v2]), ([v2], [v1]):                                  # a corrected post wins in either order, and keeps its first time
@@ -164,6 +195,15 @@ for got, w in [(now_(v1, dl("y", "2", "signed", "LAD")), [("LAD", "1")]), (now_(
                (now_(v1, dict(off, group="traded")), [("SD", "1")])]:
     if got != w:
         bad.append(("what headlines say now", got, w))
+es = lambda t, kind, team, name="A B", **k: dl("espn:" + name + team, t, kind, team, name, src="ESPN", date="2026-12-02", **k)
+mn = dl("x", "1", "minor", "SD")
+if [(x["kind"], x.get("src")) for x in R.active([mn, es("2", "signed", "SD")], set())] != [("minor", None)]:
+    bad.append(("ESPN must not turn a minor-league deal into a major-league one",))
+T1 = [dl("t", "1", "traded", "SEA", "Main Guy", frm="NYY"), dl("t", "1", "traded", "NYY", "Real Guy", frm="SEA", lead=True),
+      dl("t", "1", "traded", "NYY", "Wrong Guy", frm="SEA", lead=True)]
+E1 = [es("2", "traded", "SEA", "Main Guy", frm="NYY"), es("2", "traded", "NYY", "Real Guy", frm="SEA")]
+if {x["name"] for x in R.active(T1 + E1, set())} != {"Main Guy", "Real Guy"} or len(R.active(T1, set())) != 3:
+    bad.append(("ESPN must correct the players named in a story", [x["name"] for x in R.active(T1 + E1, set())]))
 m = R.merge_deals([dict(link="a", time="1", years=None, total=None)], [dict(link="a", time="1", years=2, total=9.0), dict(link="b", time="0")])
 if [(x["link"], x.get("total")) for x in m] != [("b", None), ("a", 9.0)]:
     bad.append(("merging deals", m))

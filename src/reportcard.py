@@ -66,37 +66,82 @@ CLUB = {"Diamondbacks": "AZ", "D-backs": "AZ", "D-Backs": "AZ", "Athletics": "AT
         "Rays": "TB", "Rangers": "TEX", "Blue Jays": "TOR", "Nationals": "WSH"}
 _T = "(" + "|".join(re.escape(c) for c in sorted(CLUB, key=len, reverse=True)) + ")"
 END = r"(?:To|On) (?:A )?Minors?(?:[ -]League)? (?:Contract|Deal)s?"
-PATTERNS = [("minor", rf"{_T} (?:To )?(?:(?:Re-)?Sign|Add) (?P<who>.+?) {END}"),
-            ("extended", rf"{_T} (?:To )?Sign (?P<who>.+?) To (?:[\w-]+ )?(?:Contract )?Extension"),
-            ("signed", rf"{_T} (?:To )?(?:Re-)?Sign (?P<who>.+?)(?: To (?:[\w-]+ )?(?:Deal|Contract))?"),
-            ("extended", rf"{_T}, (?P<who>.+?) Agree To (?:[\w-]+ )?Extension"), ("extended", rf"{_T} (?:To )?Extend (?P<who>.+)"),
-            ("signed", rf"{_T}, (?P<who>.+?) Agree To (?:[\w-]+ )?(?:Deal|Contract)"),
-            ("traded", rf"{_T} (?:To )?Trade (?P<who>.+?) To (?:The )?{_T.replace('(', '(?P<to>', 1)}"),
-            ("traded", rf"{_T} (?:To )?(?:Re-?)?[Aa]cquire (?P<who>.+?)(?: From (?:The )?{_T.replace('(', '(?P<frm>', 1)})?")]
+_C, _TO, _FRM = (f"(?P<{g}>{_T[1:]}" for g in ("club", "to", "frm"))
+PATTERNS = [("minor", rf"{_C} (?:To )?(?:(?:Re-)?Sign|Add) (?P<who>.+?) {END}"),
+            ("minor", rf"{_C}, (?P<who>.+?) (?:Agree To|Sign) (?:A )?Minor[ -]League (?:Deal|Contract)s?"),
+            ("minor", rf"{_C} Agree To (?:A )?Minor[ -]League Deals? With (?P<who>.+)"),
+            ("extended", rf"{_C} (?:To )?Sign (?P<who>.+?) To (?:[\w-]+ )?(?:Contract )?Extension"),
+            ("extended", rf"{_C}, (?P<who>.+?) Agree To (?:[\w-]+ )?Extension"), ("extended", rf"{_C} (?:To )?Extend (?P<who>.+)"),
+            ("signed", rf"{_C} (?:To )?(?:Re-)?Sign (?P<who>.+?)(?: To (?:[\w-]+ ){{0,2}}(?:Deal|Contract))?"),
+            ("signed", rf"{_C}, (?P<who>.+?) (?:Agree To|Sign) (?:[\w-]+ ){{0,2}}(?:Deal|Contract)"),
+            ("signed", rf"(?P<who>.+?) (?:To )?Accepts? Qualifying Offer From (?:The )?{_C}"),
+            ("abroad", r"(?P<who>.+?) (?:Re-)?Signs? With (?:KBO|NPB)'s .+"), ("abroad", r"(?:KBO|NPB)'s .+? (?:Re-)?Sign (?P<who>.+)"),
+            ("swap", rf"{_C}, {_TO} (?:To )?Swap (?P<who>.+?)(?: For |, )(?P<back>.+?)(?: In .+)?"),
+            ("traded", rf"{_FRM} (?:To )?Trade (?P<who>.+?) To (?:The )?{_TO}(?: For (?P<back>.+))?"),
+            ("traded", rf"{_C} (?:To )?(?:Re-?)?[Aa]cquire (?P<who>.+?)(?: From (?:The )?{_FRM}(?: For (?P<back>.+))?)?")]
 NAME = re.compile(r"[^\W\d_][\w.'-]*(?: [^\W\d_][\w.'-]*){1,3}")
 NOT_NAME = re.compile(r"(?:To|For|From|After|As|On|In|With|Two|Three|Four|Five|Several|Others?|Reliever|Pitcher|Catcher|Designate|DFA|Release|Place|Option|"
                       r"Outright|Claim|Trade|Sign|Select|Recall|Add|Activate|Move|Transfer|Waive|Non-Tender|Announce|Acquire|Extend|Promote|Hire|Finalize)", re.I)
 # a deal that did not happen: present-tense headline, no hedging, and it must name exactly one player with a reported deal
-OFF = re.compile(r"\b(?:falls? (?:through|apart)|called off|nixed|voided|will not be completed|won't be completed)\b", re.I)
+OFF = re.compile(r"\b(?:falls? (?:through|apart)|called off|nix(?:ed|es)|backed out of|voided|will not be completed|won't be completed)\b", re.I)
 HEDGE = re.compile(r"\b(?:could|may|might|if|after|following|nearly|almost|unlikely|not|fears?|risk)\b|\?", re.I)
 
 
-def deals_in(title, body=""):
-    """Every (kind, club, player, old club or None) in an exact deal headline. One unclear name drops only that name; other wording drops all."""
+# Labor news that could change the rules the plans use. It alerts someone and adds a note to the site; it never changes a rule.
+LABOR = re.compile(r"\b(?:CBA|Collective Bargaining|Lockout|Luxury Tax|Competitive Balance Tax|Salary Cap|Lock(?:s|ed)? Out)\b", re.I)
+HAPPENED = re.compile(r"\b(?:agree(?:s|d|ment)?|reach(?:es|ed)?|ratif\w+|announce\w*|begins?|begun|institut\w+|implement\w*|lift(?:s|ed)?|ends?|ended|"
+                      r"approve\w*|tentative|locks out|locked out)\b", re.I)
+GUESS = re.compile(r"\b(?:could|may|might|if|possib\w+|potential|likely|unlikely|expected|prepar\w+|propos\w+|rejects?|until|before|pre-lockout|"
+                   r"when|how|what|poll|opener|podcast|notes|latest|talks|closer|not|no|without|far|hopes?|fears?)\b|\?", re.I)
+
+
+def labor_news(title):
+    return bool(LABOR.search(title) and HAPPENED.search(title) and not GUESS.search(title))
+
+
+# Looks like a deal but the rules above can't read it: someone is told, and nothing is changed
+DEALISH = re.compile(r"\b(?:Re-?Signs?|Signs?|Signing|Acquires?|Acquiring|Trades?|Traded|Trading|Extends?|Extension|Agrees?|Agreement|Deals?|Contract|"
+                     r"Lands?|Swaps?|Sends?|Reunite|Retires?|Retirement|Qualifying Offer|Voided|Falls? Through|Called Off)\b")
+NOISE = re.compile(r"\b(?:Interest(?:ed)?|Rumors|Notes|Expected|Could|Discuss\w*|Outright|Designate|Talks|Chat|Poll|Open To|Candidates?|Seeking|Looking|Fits?|"
+                   r"Prefer|Unlikely|Willing|Explor\w+|Offered|Opener|Podcast|Coaching|Option|Plan\w*|Finalist|Wins?|Won't|Not|May|Might|Review|Latest|"
+                   r"Offer(?:ed)?|Declined?|Close To|Nearing|Considering|Hoping|Reportedly Only|Market|Landing Spots|Grades?|Arbitration|Remaining|Top)\b|\?", re.I)
+
+
+def plain(body):
+    return html.unescape(re.sub(r"<[^>]+>", "", re.sub(r"</(?:p|h\d|li)>|<br ?/?>", "\n", body or ""))).replace("\u2019", "'").replace("\xa0", " ")
+
+
+def grp(kind):
+    return "signed" if kind in ("minor", "abroad") else kind
+
+
+def deals_in(title, body="", teams=None):
+    """Every (kind, club, player, old club or None) in an exact deal headline. One unclear name drops only that name; other wording drops all.
+    "A, B Swap X For Y" does not say who went where, so it needs teams ({player key: [clubs]}, from before the trade)."""
     t = title.replace("\u2019", "'").strip()
     for kind, pat in PATTERNS:
         m = re.fullmatch(pat, t)
         if not m:
             continue
         g, out = m.groupdict(), []
-        to, frm = (CLUB[g["to"]], CLUB[m[1]]) if g.get("to") else (CLUB[m[1]], CLUB[g["frm"]] if g.get("frm") else None)
+        club, to, frm = (CLUB.get(g.get(k)) for k in ("club", "to", "frm"))
+        if kind == "swap":
+            for side in (g["who"], g["back"]):
+                at = (teams or {}).get(norm(side), [])
+                if len(at) == 1 and at[0] in (club, to):
+                    out.append(("traded", to if at[0] == club else club, side.strip(), at[0]))
+            return out if len({d[1] for d in out}) == 2 else []
+        to = "OFF" if kind == "abroad" else to or club
         parts = [x.strip() for x in re.split(r",\s*(?:and |& )?| [Aa]nd | & ", g["who"]) if x.strip()]
         if to == frm or any(NOT_NAME.fullmatch(w) for x in parts for w in x.split()):
             return []
-        for x in parts:
+        sides = [(x, to, frm) for x in parts]
+        if kind == "traded" and g.get("back") and frm:
+            back = [x.strip() for x in re.split(r",\s*(?:and |& )?| [Aa]nd | & ", g["back"]) if x.strip()]
+            sides += [(x, frm, to) for x in back if not any(NOT_NAME.fullmatch(w) for w in x.split())]
+        for x, to, frm in sides:
             if " " not in x:                                  # a last name only: the post's first mention gives the full name
-                text = html.unescape(re.sub(r"<[^>]+>", " ", body or "")).replace("\u2019", "'")
-                full = re.search(rf"\b((?:[A-Z]\.[A-Z]\.|[A-Z][\w'-]+) {re.escape(x)}(?: Jr\.)?)(?!\w)", text)
+                full = re.search(rf"\b((?:[A-Z]\.[A-Z]\.|[A-Z][\w'-]+) {re.escape(x)}(?: Jr\.)?)(?!\w)", plain(body))
                 if not full:
                     continue
                 x = full[1]
@@ -104,6 +149,109 @@ def deals_in(title, body=""):
                 out.append((kind, to, x, frm))
         return out
     return []
+
+
+# The opening of a trade story names everyone in the deal. Only players now on one of the two clubs count (rule 18).
+GO = re.compile(r"\b(?:acquir\w+|acquisition|trad(?:e|es|ed|ing)|swap|exchange|sen(?:t|d|ds|ding)|head(?:s|ed|ing)|going|receives?|gets?|in return|adds)\b", re.I)
+NO = re.compile(r"\b(?:designat\w+|claim\w*|sign(?:s|ed|ing)?|select\w*|outright\w*|releas\w+|free agen\w+|originally|previously|"
+                r"last (?:year|season|winter)|brother|joins?|optioned|roster|talks|discuss\w+|interest\w*)\b", re.I)
+
+
+# after the first sentence, only wording that plainly says what came back
+BACK = re.compile(r"\b(?:in return|as the return|in exchange|head(?:s|ed|ing)? (?:back )?to|(?:will )?receives?|also (?:adds?|gets?|acquires?))\b", re.I)
+
+
+def others_in_trade(body, clubs, teams):
+    t = re.sub(r"\b\d{1,2}:\d\d ?[ap]m(?: CT| CDT| CST)?:", " ", plain(body)).strip()
+    out = {}
+    for i_, x in enumerate([x for x in re.split(r"(?<=[\w)]\.)\s+(?=[A-Z])|\n+", t) if x and x.strip()][:2]):
+        if not (GO if i_ == 0 else BACK).search(x) or NO.search(x):
+            continue
+        x = re.split(r"\b(?:as a|who|which|while|behind|alongside|to pair with|backup to)\b", x)[0]      # what follows is background, not the deal
+        for n in re.findall(r"(?:[A-Z]\.[A-Z]\.|[A-Z][\w'-]+)(?: (?:[A-Z]\.|[A-Z][\w'-]+)){1,2}", x):
+            w = n.split()
+            for i in range(len(w)):
+                for j in range(i + 2, len(w) + 1):
+                    at = teams.get(norm(" ".join(w[i:j])), [])
+                    if len(at) == 1 and at[0] in clubs:
+                        out[norm(" ".join(w[i:j]))] = (" ".join(w[i:j]), at[0])
+    return out
+
+
+# ---------------------------------------------------------------- ESPN's transaction list (rule 18)
+ESPN = "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/transactions?limit=100"
+PLACE = {"Arizona": "AZ", "Atlanta": "ATL", "Baltimore": "BAL", "Boston": "BOS", "Cincinnati": "CIN", "Cleveland": "CLE", "Colorado": "COL",
+         "Detroit": "DET", "Houston": "HOU", "Kansas City": "KC", "Miami": "MIA", "Milwaukee": "MIL", "Minnesota": "MIN", "Philadelphia": "PHI",
+         "Pittsburgh": "PIT", "San Diego": "SD", "San Francisco": "SF", "Seattle": "SEA", "St. Louis": "STL", "Tampa Bay": "TB", "Texas": "TEX",
+         "Toronto": "TOR", "Washington": "WSH"}
+_POS = r"(?:RHP|LHP|SP|RP|P|C|1B|2B|3B|SS|INF|IF|OF|LF|CF|RF|DH|UT|UTL|UTIL)s?"
+_VERB = (r"(?:Agreed|Acquired|Traded|Signed|Designated|Claimed|Claimer|Released|Reinstated|Sent|Selected|Placed|Named|Assigned|Waived|Outrighted|"
+         r"Non-tendered|Recalled|Optioned|Re-signed|Activated|Declined|Exercised|Purchased|Transferred|Announced)")
+
+
+def espn_names(s):
+    out = []
+    for x in re.split(r",\s*(?:and )?| and ", s):
+        if re.search(r"(?<![A-Z])(?<!\bJr)(?<!\bSr)\. ", x):              # two sentences ran together
+            return out
+        x = re.sub(rf"^(?:{_POS} )+", "", x.strip().rstrip("."))
+        x += "." if re.search(r" (?:Jr|Sr)$", x) else ""
+        if NAME.fullmatch(x) and x[0].isupper() and not re.search(r"cash|player to be|consideration", x, re.I):
+            out.append(x)
+    return out
+
+
+def espn_deals(team, text):
+    """(kind, club, player, old club) for each signing and for both sides of each trade in one ESPN entry."""
+    out = []
+    for s in re.split(rf"\.\s+(?={_VERB}\b|[A-Z][a-z]+ed\b)", text.strip()):      # ESPN has typos such as "Recallled"
+        m = re.fullmatch(r"(?:Agreed to terms with|Signed|Re-signed) (.+?)(?: (?:on|to) (.+?))?\.?", s.strip())
+        if m:
+            q = m[2] or ""
+            out += [("minor" if "minor" in q else "extended" if "extension" in q else "signed", team, n, None) for n in espn_names(m[1])]
+            continue
+        m = re.fullmatch(r"(Acquired|Traded) (.+?) (?:from|to) (?:the )?([A-Z][\w. ]+?) (?:in exchange )?for (.+?)\.?", s.strip())
+        if m:
+            o = next((c for n, c in CLUB.items() if m[3].endswith(n)), PLACE.get(m[3].strip()))
+            if o and o != team:
+                a, b = espn_names(m[2]), espn_names(m[4])
+                a, b = (b, a) if m[1] == "Traded" else (a, b)
+                out += [("traded", team, n, o) for n in a] + [("traded", o, n, team) for n in b]
+    return out
+
+
+def espn(old, teams):
+    """ESPN entries about players in our data. One try. An entry ESPN removed is dropped; if ESPN fails, the saved ones stay."""
+    mine = [d for d in old if d.get("src") == "ESPN"]
+    if not teams:
+        return mine
+    try:
+        tx = json.loads(urllib.request.urlopen(ESPN, timeout=30).read())["transactions"]
+        if len(tx) < 20:
+            raise RuntimeError(f"only {len(tx)} entries")
+        days = sorted(t["date"][:10] for t in tx)
+        now, have, seen, out = dt.datetime.now(dt.timezone.utc), {d["link"]: d for d in mine}, set(), []
+        for t in tx:
+            day, club = t["date"][:10], {"ARI": "AZ", "CHW": "CWS"}.get(t["team"]["abbreviation"], t["team"]["abbreviation"])
+            if day < "2026-11-27" or club not in CLUB.values():
+                continue
+            for kind, to, name, frm in espn_deals(club, t["description"]):
+                k, link = norm(name), f"espn:{day}:{kind}:{to}:{norm(name)}"
+                if link in seen:
+                    continue
+                seen.add(link)
+                at = teams.get(k, [])
+                # plain "agreed to terms" can be an arbitration deal, so a signing must be about a free agent; a trade must match his club
+                fits = "FA" in at if grp(kind) == "signed" else at == [frm] if kind == "traded" else at == [to]
+                if link in have or fits:
+                    late = dt.datetime.fromisoformat(day + "T23:59:59").replace(tzinfo=ZoneInfo("America/New_York"))      # only a date is given
+                    when = min(now, late).isoformat(timespec="seconds")
+                    out.append(have.get(link) or dict(link=link, title=f"ESPN: {t['description'][:140]}", time=when, updated=when, noted=when, date=day, src="ESPN",
+                                                      kind=kind, team=to, frm=frm, name=name, years=None, total=None))
+        return out + [d for d in mine if d["date"] <= days[0] and d["link"] not in seen]      # older than this page: keep
+    except Exception as e:
+        print("   ESPN's list unavailable this time:", type(e).__name__, e)
+        return mine
 
 
 def deal_in(title):
@@ -176,14 +324,23 @@ def active(deals, ign=None):
     if ign is None:
         f = ROOT / "data/headline_ignore.txt"
         ign = set(f.read_text().split()) if f.exists() else set()
-    out = {}
-    for d in sorted((d for d in deals if d["link"] not in ign), key=lambda d: d.get("updated") or d["time"]):
+    out, deals = {}, [d for d in deals if d["link"] not in ign]
+    # Once ESPN lists a trade, its names replace the ones read from the story
+    trades = [d for d in deals if d["kind"] == "traded" and d.get("src") == "ESPN"]
+    for d in [d for d in deals if d.get("lead")]:
+        main = {norm(x["name"]) for x in deals if x["link"] == d["link"] and not x.get("lead")}
+        same = {norm(x["name"]) for x in trades if {x["team"], x["frm"]} == {d["team"], d["frm"]}}
+        if main & same and norm(d["name"]) not in same:
+            deals.remove(d)
+    for d in sorted(deals, key=lambda d: d.get("updated") or d["time"]):
         k = norm(d["name"])
         if d["kind"] == "off":
             out.pop((k, d["group"]), None)
         else:
-            g = (k, "signed" if d["kind"] == "minor" else d["kind"])
+            g = (k, grp(d["kind"]))
             o = out.get(g)
+            if o and d.get("src") == "ESPN" and o["team"] == d["team"] or o and o["kind"] == "minor" and d.get("src") == "ESPN":
+                continue                                             # ESPN adds missing deals; the post has more detail
             d = dict(d, time=min(d["time"], o["time"])) if o else dict(d)      # still the same story: keep its first time (rule 10)
             if o and o["team"] == d["team"] and o["kind"] == d["kind"] and o.get("total") and not d.get("total"):
                 d.update(years=o["years"], total=o["total"])
@@ -199,7 +356,9 @@ def load(name):
 def tracked(L, deals):
     """Deals about players in L, in the shape grade() expects."""
     names = {norm(v["name"]) for v in [*L["free_agents"].values(), *L["trades"].values()]}
-    return [dict(d, player=norm(d["name"])) for d in active(deals) if norm(d["name"]) in names]
+    # ESPN gives only a date, so an entry from lock day could be from before the lock: never used for grading
+    return [dict(d, player=norm(d["name"])) for d in active([d for d in deals if L["name"] == "current" or d.get("src") != "ESPN"
+                                                              or d["date"] > L["lock_date"]]) if norm(d["name"]) in names]
 
 
 def headlines(L):
@@ -207,16 +366,41 @@ def headlines(L):
     f = OUT / "headlines.json"
     H = json.loads(f.read_text()) if f.exists() else []
     names, seen = {norm(v["name"]) for v in [*L["free_agents"].values(), *L["trades"].values()]}, {h["link"] for h in H}
+    fs = OUT / "feed_state.json"
+    last = json.loads(fs.read_text())["newest"] if fs.exists() else ""
+    stamp = lambda i: parsedate_to_datetime(i.findtext("pubDate")).astimezone(dt.timezone.utc).isoformat()
     try:
         items = ET.fromstring(urllib.request.urlopen(FEED, timeout=30).read()).findall(".//item")
         if not items:
             raise RuntimeError("empty feed")
+        newest, caught = max(map(stamp, items)), not last or min(map(stamp, items)) <= last
+        for page in range(2, 4 if os.environ.get("GITHUB_ACTIONS") else 13):      # we were off for a while: read the older pages we missed
+            if caught:
+                break
+            time.sleep(2)
+            try:
+                more = ET.fromstring(urllib.request.urlopen(f"{FEED}?paged={page}", timeout=30).read()).findall(".//item")
+            except Exception as e:
+                print("   older news page unavailable:", page, type(e).__name__)
+                newest = last                                         # try again from the same place next time
+                break
+            items += more
+            caught = not more or min(map(stamp, more)) <= last
+        else:
+            if not caught:
+                print("   more news was missed than the pages we can read; MLB and ESPN still cover official moves")
+        write(fs, dict(newest=newest))
     except Exception as e:
         print("   news feed unavailable this time:", type(e).__name__, e)      # one try per run: no retries, no workaround
-        return H, False
+        items = []                                       # ESPN is still checked below
     fresh, now = [], dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     known = {norm(d["name"]): d["name"] for d in load("deals.json") if d["kind"] != "off"}
     known.update({norm(r["player"]): r["player"] for f_ in ("reported_moves.csv", "reported_extensions.csv", "reported_trades.csv") for r in rows(f_)})
+    W = OUT / "current.watch.json"
+    teams = json.loads(W.read_text()).get("teams", {}) if W.exists() else {}
+    stored, unread = {}, load("unread.json")
+    for d in load("deals.json"):
+        stored.setdefault(d["link"], []).append(d)
     for i in items:
         title, link = (i.findtext("title") or "").strip(), (i.findtext("link") or "").strip()
         if not link.startswith("https://www.mlbtraderumors.com/"):
@@ -224,11 +408,33 @@ def headlines(L):
         body = i.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or i.findtext("description") or ""
         when = parsedate_to_datetime(i.findtext("pubDate")).isoformat()
         base = dict(link=link, title=title, time=when, updated=when, noted=now)
-        found = deals_in(title, body)
+        found = deals_in(title, body, teams)
+        prev = stored.get(link, [])
+        if any(x["kind"] == "traded" for x in prev) and all(x["title"] == title for x in prev):
+            fresh += [dict(x, updated=when) for x in prev]      # rosters may have changed since, so keep who went where
+            continue
         for kind, club, who, frm in found:
             y, tot = terms_in(i.findtext("description")) if kind in ("signed", "extended") and len(found) == 1 else (None, None)
+            at = teams.get(norm(who), [])
+            frm = frm or (at[0] if kind == "traded" and len(at) == 1 and at[0] not in (club, "FA") else None)
             fresh.append(dict(base, kind=kind, team=club, frm=frm, name=who, years=y, total=tot))
+        sides = {(x[1], x[3] or (teams.get(norm(x[2])) or [None])[0]) for x in found if x[0] == "traded"}
+        clubs = {c for p_ in sides for c in p_}
+        if found and len(clubs) == 2 and None not in clubs and "FA" not in clubs:
+            kept = [x for x in prev if x.get("lead")]
+            if not kept and all(teams.get(norm(x[2])) in (None, [x[3] or (clubs - {x[1]}).pop()]) for x in found):      # nobody has moved yet
+                named = {norm(x[2]) for x in found}
+                kept = [dict(kind="traded", team=(clubs - {at}).pop(), frm=at, name=n, years=None, total=None, lead=True)
+                        for k, (n, at) in others_in_trade(body, clubs, teams).items() if k not in named]
+            fresh += [dict(base, **{k: x[k] for k in ("kind", "team", "frm", "name", "years", "total", "lead")}) for x in kept[:8]]
+        who = [k for k in teams if len(k) > 7 and k in norm(title)]
+        if not found and who and DEALISH.search(title) and not NOISE.search(title) and link not in {u["link"] for u in unread}:
+            unread.append(dict(link=link, title=title, time=when, players=who))
+        if labor_news(title) and link not in {u["link"] for u in unread}:
+            unread.append(dict(link=link, title=title, time=when, players=[], labor=True))
         off = None if found else called_off(title, known)
+        if off:
+            unread = [u for u in unread if u["link"] != link]
         if off:
             fresh.append(dict(base, kind="off", group=off[0], team=None, name=known[off[1]], years=None, total=None))
         c = classify(title, names)
@@ -242,11 +448,15 @@ def headlines(L):
         o = last.get((d["link"], d["kind"], d["team"], norm(d["name"])))
         if o and (o["title"], o.get("updated")) == (d["title"], d["updated"]) and (not d["total"] or (o["years"], o["total"]) == (d["years"], d["total"])):
             d["noted"] = o.get("noted", "")
-    deals = merge_deals(old_deals, fresh)
+    keep = espn(old_deals, teams)
+    deals = merge_deals([d for d in old_deals if d.get("src") != "ESPN"], fresh, keep)
+    unread = [u for u in unread if u["link"] not in {d["link"] for d in deals}][-40:]
+    if unread != load("unread.json"):
+        write(OUT / "unread.json", unread)
     if deals != old_deals:
         write(OUT / "deals.json", deals)
     H.sort(key=lambda h: h["time"])
-    return H, True
+    return H, bool(items)
 
 
 # ---------------------------------------------------------------- lock
@@ -350,7 +560,7 @@ def grade(L, old, H=(), prelock=True):
     home = {norm(v["name"]): v["frm"] for v in L["trades"].values()}
     for h in H:
         p, kind = h["player"], h["kind"]
-        counts = p in fas and kind in ("signed", "minor") or p in home and (
+        counts = p in fas and grp(kind) == "signed" or p in home and (
             kind == "traded" and h["team"] != home[p] or kind == "extended" and h["team"] == home[p])
         if not counts or h["link"] in ign:
             continue
@@ -359,7 +569,7 @@ def grade(L, old, H=(), prelock=True):
         elif kind == "extended":
             ext.setdefault(p, dict(team=h["team"]))
         else:                                       # reported_moves.csv wins over a headline
-            moves.setdefault(p, dict(team=h["team"], years=str(h.get("years") or ""), total=str(h.get("total") or ""), note="minor" if kind == "minor" else "", minor=kind == "minor"))
+            moves.setdefault(p, dict(team=h["team"], years=str(h.get("years") or ""), total=str(h.get("total") or ""), note=kind if kind != "signed" else "", minor=kind == "minor"))
     by, cache, over = {}, {}, dt.date.today().isoformat() >= OPENING_DAY
     for t in tx:
         if "person" in t and t.get("typeCode") in ("SFA", "TR"):
@@ -500,6 +710,8 @@ def moves(deals):
     except Exception as e:
         print("   could not update the list of moves:", type(e).__name__, e)
         return
+    g = ROOT / "data/headline_ignore.txt"
+    ign = set(g.read_text().split()) if g.exists() else set()
     kinds, out = dict(SFA="signed", TR="traded", CLW="claimed", REL="released"), {}
     for t in tx:
         if t.get("typeCode") not in kinds or "person" not in t:
@@ -521,7 +733,7 @@ def moves(deals):
                 hand.append(dict(date=max(day), kind=kind, name=r["player"], team=r["team"], frm=r.get("frm"), link=None,
                                  years=int(float(r["years"])) if r.get("years") else None, total=float(r["total"]) if r.get("total") else None))
     for d in hand + said:                              # official wins on who and where; reports add the terms and the link
-        k = (norm(d["name"]), "signed" if d["kind"] == "minor" else d["kind"])
+        k = (norm(d["name"]), grp(d["kind"]))
         o = out.get(k)
         if not o:
             if d["date"] >= start:
@@ -533,7 +745,7 @@ def moves(deals):
                 o.update(years=d["years"], total=d["total"])
             if o["kind"] == "minor" and o["source"] == "Reported":
                 o["kind"] = d["kind"]
-    live = {(norm(d["name"]), "signed" if d["kind"] == "minor" else d["kind"]) for d in said}
+    live = {(norm(d["name"]), grp(d["kind"])) for d in said}
     for d in deals:
         k = (norm(d["name"]), d.get("group"))
         if d["kind"] == "off" and k not in live and (k not in out or out[k]["source"] != "Official"):
@@ -544,17 +756,19 @@ def moves(deals):
             ok = "in" if m["to"] in at else "unknown" if not at else "next"
         elif m["kind"] == "extended":
             ok = "in" if key in W["extended"] else "next"
-        elif m["kind"] == "minor":
+        elif m["kind"] in ("minor", "abroad"):
             ok = "next" if "FA" in at else "in"
         else:
             ok = "next" if m["kind"] == "released" and m["frm"] in at else "in"
         m["plans"] = ok
     for d in said:                                     # newest first; moves with only a date go after that day's timed ones
-        m = out.get((norm(d["name"]), "signed" if d["kind"] == "minor" else d["kind"]))
+        m = out.get((norm(d["name"]), grp(d["kind"])))
         if m and m["link"] == d["link"]:
             m["time"] = d["time"]
     L = sorted(out.values(), key=lambda m: (m["date"], m.get("time") or "", m["total"] or 0), reverse=True)[:150]
-    write(ROOT / "site" / "moves.json", dict(updated=dt.datetime.now().astimezone().isoformat(timespec="seconds"), built=W["built"], moves=L))
+    write(ROOT / "site" / "moves.json", dict(updated=dt.datetime.now().astimezone().isoformat(timespec="seconds"), built=W["built"], moves=L,
+                                                 labor=[{k: u[k] for k in ("title", "link", "time")} for u in load("unread.json") if u.get("labor")
+                                                        and u["link"] not in ign][-3:]))
     print("   recent moves:", len(L), "| not in the plans yet:", [m["name"] for m in L if m["plans"] == "next"],
           "| not in our player data:", [m["name"] for m in L if m["plans"] == "unknown"])
 

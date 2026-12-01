@@ -204,11 +204,17 @@ function newsList(){if(!C||!C.news||!C.news.length)return '';
   return `<h3 class="gap">In the news</h3><ul class="newslist">${C.news.filter(h=>/^https:\/\/www\.mlbtraderumors\.com\//.test(h.link)).map(h=>`<li><a href="${esc(h.link)}">${esc(h.title)}</a> <span class="soft small">${esc(k[h.kind]||'')}, ${esc(when(h.time))}</span></li>`).join('')}</ul><p class="small soft">Headlines from <a href="https://www.mlbtraderumors.com/">MLB Trade Rumors</a> about players in our report card. Only clear deal headlines can be graded. Rumors never are.</p>`}
 
 // How current the page is, and which plans have moves that can't happen any more
+function late(){const t=X&&X.updated||C&&C.updated,h=x=>(Date.now()-new Date(x))/36e5,n=Math.round(h(t)),out=[];
+  if(t&&h(t)>3)out.push(`<strong>${AUTO?'Updates are running late':'This copy may be out of date'}:</strong> signings and trades were last checked ${n<48?n+' hours':Math.round(n/24)+' days'} ago, so newer moves may be missing.`);
+  const w=V&&V.moves?V.moves.filter(v=>v.plans==='next').length:0;
+  if(M&&(w&&h(M.built)>6||h(M.built)>36))out.push(`<strong>The plans need a rebuild:</strong> they were last rebuilt ${Math.round(h(M.built))} hours ago${w?`, and ${w} ${w===1?'move is':'moves are'} not in them yet`:''}.`);
+  (V&&V.labor||[]).forEach(u=>out.push(`<strong>Labor news:</strong> ${/^https:\/\/www\.mlbtraderumors\.com\//.test(u.link||'')?`<a href="${esc(u.link)}">${esc(u.title)}</a>`:esc(u.title)}. The plans still use the 2026 tax rules until someone updates them.`));
+  return out.map(x=>`<br>${x}`).join('')}
 function fresh(){const checked=X&&X.updated||C&&C.updated;
   const out=D.filter(t=>['realistic','allin'].some(k=>t.plans[k].moves.some(x=>gone(x,t.team))));
-  return `<p class="fresh" id="fresh">${M?`<strong>Plans rebuilt:</strong> ${esc(when(M.built))}. `:''}${checked?`<strong>Signings and trades last checked:</strong> <span id="sig-checked">${esc(when(checked))}</span>. `:''}${C&&C.news_checked?`<strong>News last checked:</strong> <span id="news-checked">${esc(when(C.news_checked))}</span>.`:''}${out.length?`<br><strong>New deals affect the plans for ${out.length} ${out.length===1?'team':'teams'}:</strong> ${out.map(t=>`<a href="#team-${esc(t.team)}">${esc(t.team)}</a>`).join(', ')}. Their pages show which moves can't happen and the updated odds. The odds below are for the original plans until they're rebuilt.`:''}</p>`}
+  return `<p class="fresh" id="fresh">${M?`<strong>Plans rebuilt:</strong> ${esc(when(M.built))}. `:''}${checked?`<strong>Signings and trades last checked:</strong> <span id="sig-checked">${esc(when(checked))}</span>. `:''}${C&&C.news_checked?`<strong>News last checked:</strong> <span id="news-checked">${esc(when(C.news_checked))}</span>.`:''}<span id="late">${late()}</span>${out.length?`<br><strong>New deals affect the plans for ${out.length} ${out.length===1?'team':'teams'}:</strong> ${out.map(t=>`<a href="#team-${esc(t.team)}">${esc(t.team)}</a>`).join(', ')}. Their pages show which moves can't happen and the updated odds. The odds below are for the original plans until they're rebuilt.`:''}</p>`}
 
-const VERB={signed:'signed',minor:'minor-league deal',traded:'trade',claimed:'waiver claim',released:'released',extended:'extension',off:'deal called off'};
+const VERB={signed:'signed',minor:'minor-league deal',abroad:'signed overseas',traded:'trade',claimed:'waiver claim',released:'released',extended:'extension',off:'deal called off'};
 const PLANS={in:'In the plans',next:'Coming in the next rebuild',unknown:'Not in our player data'};
 function moveRows(L){return `<div class="scroll"><table class="moves"><thead><tr><th>Move</th><th>Date</th><th>Source</th><th>Plans</th></tr></thead><tbody>${L.map(v=>{
   const club=a=>D.some(t=>t.team===a)?`<a href="#team-${esc(a)}">${esc(a)}</a>`:esc(a||'');
@@ -221,7 +227,7 @@ function latest(team){if(!V||!V.moves||!V.moves.length)return '';
   if(!L.length)return '';
   const wait=L.filter(v=>v.plans==='next').length;
   return `<section class="band${team?"":" deep"}" id="moves"><h2>${team?'Latest moves by this team':'Latest moves around the league'}</h2>
-  <p class="small soft">Official moves come from MLB. Reported ones come from news reports, and MLB's record replaces them once it's posted. If a report changes or a deal falls through, the next rebuild corrects the plans. For a reported trade, players the headline doesn't name are added once MLB posts it.${wait?` <strong>${wait} ${wait===1?'move is':'moves are'} waiting for the next rebuild.</strong>`:''} Players marked “Not in our player data” are mostly prospects.</p>
+  <p class="small soft">Official moves come from MLB. Reported ones come from MLB Trade Rumors, ESPN or reports added by hand, and MLB's record replaces them once it's posted. If a report changes or a deal falls through, the next rebuild corrects the plans. For a reported trade, we use the headline, ESPN and the start of the story. Anyone they miss is added once MLB posts it.${wait?` <strong>${wait} ${wait===1?'move is':'moves are'} waiting for the next rebuild.</strong>`:''} Players marked “Not in our player data” are mostly prospects.</p>
   ${moveRows(L.slice(0,n))}${L.length>n?`<details><summary>Show ${L.length-n} more</summary>${moveRows(L.slice(n))}</details>`:''}</section>`}
 
 function scorecard(){if(!S)return '';
@@ -300,14 +306,14 @@ const card=fetch('scorecard.json').then(r=>r.ok?r.json():null).catch(()=>null);
 const rc=fetch('reportcard.json').then(r=>r.ok?r.json():null).catch(()=>null);
 const other=['status','meta','moves'].map(n=>fetch(n+'.json').then(r=>r.ok?r.json():null).catch(()=>null));
 fetch('plans.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{D=d;S=await card;C=await rc;[X,M,V]=await Promise.all(other);addEventListener('hashchange',route);route();
-  if(AUTO)setInterval(async()=>{if(document.hidden)return;
+  if(AUTO)setInterval(async()=>{const tick=()=>{const e=document.getElementById('late');if(e)e.innerHTML=late()};tick();if(document.hidden)return;
     try{const get=async n=>{const r=await fetch(n+'.json',{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
       const [n,x,mm,v]=await Promise.all(['reportcard','status','meta','moves'].map(get));
       const rebuilt=!M||mm.built!==M.built,nd=rebuilt?await get('plans'):D;
       if(C&&X&&n.updated===C.updated&&x.updated===X.updated&&V&&v.updated===V.updated&&!rebuilt)return;
       const key=(c,s)=>c&&s&&JSON.stringify([c.free_agents,c.trades,c.news,s.free_agents,s.trades]);
-      const changed=rebuilt||key(n,x)!==key(C,X)||JSON.stringify(v.moves)!==JSON.stringify(V&&V.moves);V=v;C=n;X=x;M=mm;D=nd;
-      if(!changed){[['rc-checked',C.updated],['sig-checked',X.updated],['news-checked',C.news_checked]].forEach(([i,t])=>{const e=document.getElementById(i);if(e&&t)e.textContent=when(t)});return}
+      const changed=rebuilt||key(n,x)!==key(C,X)||JSON.stringify([v.moves,v.labor])!==JSON.stringify([V&&V.moves,V&&V.labor]);V=v;C=n;X=x;M=mm;D=nd;
+      if(!changed){[['rc-checked',C.updated],['sig-checked',X.updated],['news-checked',C.news_checked]].forEach(([i,t])=>{const e=document.getElementById(i);if(e&&t)e.textContent=when(t)});tick();return}
       const y=scrollY,o=[...document.querySelectorAll('details')].map(d=>d.open);route();document.querySelectorAll('details').forEach((d,i)=>{d.open=!!o[i]});scrollTo(0,y)}catch(e){}},600000)}).catch(()=>{app.innerHTML='<div class="band"><h1>Winter Title Board</h1><p>The team data did not load. Reload the page. On your own computer, open it through a local web server.</p></div>'});
 }
 </script>

@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-11-30-2325",
+ "data_day": "2026-12-01-0828",
  "locked_at": "2026-11-01T00:00:00-04:00",
- "lock_date": "2026-11-29",
- "built": "2026-11-30T23:36:57-05:00",
+ "lock_date": "2026-11-30",
+ "built": "2026-12-01T08:47:37-05:00",
  "typical_price": 0,
  "free_agents": {
   "663554": {
@@ -1162,6 +1162,9 @@
   "jhonnypereda": [
    "SEA"
   ],
+  "josecaballero": [
+   "SEA"
+  ],
   "joshnaylor": [
    "SEA"
   ],
@@ -1188,9 +1191,6 @@
   ],
   "michaelarroyo": [
    "SEA"
-  ],
-  "michaelrucker": [
-   "NYY"
   ],
   "michaeltoglia": [
    "SEA"
@@ -1674,6 +1674,9 @@
    "TEX"
   ],
   "robertgarcia": [
+   "TEX"
+  ],
+  "shotaimanaga": [
    "TEX"
   ],
   "winstonsantos": [
@@ -2462,9 +2465,6 @@
   "jonathanloaisiga": [
    "NYY"
   ],
-  "josecaballero": [
-   "SEA"
-  ],
   "kervincastro": [
    "NYY"
   ],
@@ -2481,6 +2481,9 @@
    "NYY"
   ],
   "maxschuemann": [
+   "NYY"
+  ],
+  "michaelrucker": [
    "NYY"
   ],
   "philipabner": [
@@ -4598,9 +4601,6 @@
   "raiseliglesias": [
    "FA"
   ],
-  "shotaimanaga": [
-   "TEX"
-  ],
   "jonathanindia": [
    "FA"
   ],
@@ -4926,9 +4926,6 @@
    "FA"
   ],
   "joeross": [
-   "FA"
-  ],
-  "dylanross": [
    "FA"
   ],
   "andrewsaalfrank": [

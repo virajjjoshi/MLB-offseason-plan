@@ -9,7 +9,9 @@ change our answers later. **The report card keeps updating. Only the picks are l
 
 GitHub checks about every 30 minutes (it can run late):
 - MLB's public data for official signings and trades
-- [MLB Trade Rumors](https://www.mlbtraderumors.com/)' public RSS feed for reported deals. Only clear deal headlines count, never rumors.
+- [MLB Trade Rumors](https://www.mlbtraderumors.com/)' public RSS feed for reported deals.
+  Only clear deal headlines count, never rumors. The start of a trade story can add other players on the two clubs.
+- ESPN's transaction list, as a second source for signings and trades
 - Cot's Baseball Contracts' public payroll sheets for contract terms
 
 If a check fails, the last good report card stays up.

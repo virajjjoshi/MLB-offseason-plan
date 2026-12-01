@@ -1,7 +1,20 @@
 {
- "updated": "2026-11-30T23:38:00-05:00",
- "built": "2026-11-30T23:36:57-05:00",
+ "updated": "2026-12-01T08:49:20-05:00",
+ "built": "2026-12-01T08:47:37-05:00",
  "moves": [
+  {
+   "date": "2026-12-01",
+   "kind": "minor",
+   "name": "Nick Robertson",
+   "frm": null,
+   "to": "PIT",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/11/pirates-sign-nick-robertson-to-minors-contract.html",
+   "plans": "in",
+   "time": "2026-12-01T05:07:43+00:00"
+  },
   {
    "date": "2026-11-30",
    "kind": "minor",
@@ -12,7 +25,7 @@
    "years": null,
    "total": null,
    "link": "https://www.mlbtraderumors.com/2026/11/tigers-sign-dylan-ross-to-minor-league-deal.html",
-   "plans": "next",
+   "plans": "in",
    "time": "2026-12-01T04:36:55+00:00"
   },
   {
@@ -60,7 +73,7 @@
    "name": "José Caballero",
    "frm": "NYY",
    "to": "SEA",
-   "source": "Reported",
+   "source": "Official",
    "years": null,
    "total": null,
    "link": "https://www.mlbtraderumors.com/2026/11/mariners-to-reacquire-jose-caballero-from-yankees.html",
@@ -79,6 +92,19 @@
    "link": "https://www.mlbtraderumors.com/2026/11/nationals-re-sign-carson-palmquist-to-minors-contract.html",
    "plans": "in",
    "time": "2026-12-01T03:13:47+00:00"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "signed",
+   "name": "Shota Imanaga",
+   "frm": null,
+   "to": "TEX",
+   "source": "Official",
+   "years": 3,
+   "total": 51.0,
+   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html",
+   "plans": "in",
+   "time": "2026-12-01T02:57:27+00:00"
   },
   {
    "date": "2026-11-30",
@@ -448,18 +474,6 @@
   },
   {
    "date": "2026-11-30",
-   "kind": "minor",
-   "name": "Luis Vázquez",
-   "frm": null,
-   "to": "BAL",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-30",
    "kind": "signed",
    "name": "Griffin Canning",
    "frm": null,
@@ -476,6 +490,18 @@
    "name": "Connor Wong",
    "frm": null,
    "to": "PIT",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "minor",
+   "name": "Luis Vázquez",
+   "frm": null,
+   "to": "BAL",
    "source": "Official",
    "years": null,
    "total": null,
@@ -521,9 +547,33 @@
   {
    "date": "2026-11-30",
    "kind": "claimed",
-   "name": "José Tena",
-   "frm": "CLE",
-   "to": "ATL",
+   "name": "Philip Abner",
+   "frm": "WSH",
+   "to": "NYY",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "traded",
+   "name": "Nathan Taylor",
+   "frm": "SEA",
+   "to": "NYY",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "unknown"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "traded",
+   "name": "Michael Rucker",
+   "frm": "SEA",
+   "to": "NYY",
    "source": "Official",
    "years": null,
    "total": null,
@@ -533,9 +583,9 @@
   {
    "date": "2026-11-30",
    "kind": "claimed",
-   "name": "Philip Abner",
-   "frm": "WSH",
-   "to": "NYY",
+   "name": "José Tena",
+   "frm": "CLE",
+   "to": "ATL",
    "source": "Official",
    "years": null,
    "total": null,
@@ -580,18 +630,6 @@
   },
   {
    "date": "2026-11-30",
-   "kind": "traded",
-   "name": "Michael Rucker",
-   "frm": "SEA",
-   "to": "NYY",
-   "source": "Reported",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-30",
    "kind": "extended",
    "name": "Javier Sanoja",
    "frm": null,
@@ -601,19 +639,6 @@
    "total": null,
    "link": null,
    "plans": "in"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "signed",
-   "name": "Shota Imanaga",
-   "frm": null,
-   "to": "TEX",
-   "source": "Reported",
-   "years": 3,
-   "total": 51.0,
-   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html",
-   "plans": "in",
-   "time": "2026-12-01T02:57:27+00:00"
   },
   {
    "date": "2026-11-29",
@@ -951,5 +976,6 @@
    "link": null,
    "plans": "in"
   }
- ]
+ ],
+ "labor": []
 }
