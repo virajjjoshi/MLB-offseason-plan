@@ -6,6 +6,7 @@
 import csv
 import datetime as dt
 import hashlib
+import html
 import io
 import json
 import os
@@ -78,6 +79,50 @@ def classify(title, names):
     return ("mention", None, hit[0]) if hit else None
 
 
+def deal_in(title):
+    """(kind, club, player name as written) for any exact deal headline, tracked player or not."""
+    t = title.replace("\u2019", "'").strip()
+    for kind, pat in PATTERNS:
+        m = re.fullmatch(pat, t)
+        if m and not re.search(r",| And | & |\d", m[2]):
+            return kind, CLUB[m[1]], m[2].strip()
+    return None
+
+
+def terms_in(text):
+    """(years, total $M) only when the post states exactly one clear deal; otherwise (None, None)."""
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text or "")).replace("\xa0", " ")
+    word = "|".join(NUM)
+    found = {(NUM.get(a.lower()) or int(a), float(b)) for a, b in re.findall(
+        rf"\b({word}|\d{{1,2}})-year,? (?:(?:deal|contract|extension|pact) (?:worth|for) )?(?:a guaranteed )?\$(\d+(?:\.\d+)?)MM\b",
+        text, re.I)}
+    if len(found) != 1:
+        return None, None
+    y, t = found.pop()
+    return (y, t) if 1 <= y <= 15 and .7 <= t / y <= 80 else (None, None)
+
+
+def merge_deals(*lists):
+    """One entry per post; a later copy can fill in terms the first one did not have yet."""
+    out = {}
+    for d in [x for q in lists for x in q]:
+        o = out.setdefault(d["link"], dict(d))
+        if d.get("total") and not o.get("total"):
+            o.update(years=d["years"], total=d["total"])
+    return sorted(out.values(), key=lambda d: (d["time"], d["link"]))
+
+
+def load(name):
+    f = OUT / name
+    return json.loads(f.read_text()) if f.exists() else []
+
+
+def tracked(L, deals):
+    """Deals about players in L, in the shape grade() expects."""
+    names = {norm(v["name"]) for v in [*L["free_agents"].values(), *L["trades"].values()]}
+    return [dict(d, player=norm(d["name"])) for d in deals if norm(d["name"]) in names]
+
+
 def headlines(L):
     """Saved headlines plus new ones. The feed only holds the latest posts, so matches are kept. A failed feed changes nothing."""
     f = OUT / "headlines.json"
@@ -90,13 +135,25 @@ def headlines(L):
     except Exception as e:
         print("   news feed unavailable this time:", type(e).__name__, e)      # one try per run: no retries, no workaround
         return H, False
+    fresh = []
     for i in items:
         title, link = (i.findtext("title") or "").strip(), (i.findtext("link") or "").strip()
+        if not link.startswith("https://www.mlbtraderumors.com/"):
+            continue
+        d = deal_in(title)
+        if d:
+            y, tot = terms_in(i.findtext("description")) if d[0] in ("signed", "extended") else (None, None)
+            fresh.append(dict(link=link, title=title, time=parsedate_to_datetime(i.findtext("pubDate")).isoformat(),
+                              kind=d[0], team=d[1], name=d[2], years=y, total=tot))
         c = classify(title, names)
-        if c and link not in seen and link.startswith("https://www.mlbtraderumors.com/"):
+        if c and link not in seen:
             H.append(dict(link=link, title=title, time=parsedate_to_datetime(i.findtext("pubDate")).isoformat(),
                           kind=c[0], team=c[1], player=c[2]))
             seen.add(link)
+    old_deals = load("deals.json")
+    deals = merge_deals(old_deals, fresh)
+    if deals != old_deals:
+        write(OUT / "deals.json", deals)
     H.sort(key=lambda h: h["time"])
     return H, True
 
@@ -189,11 +246,11 @@ def feeds(L):
     return ab, tx, fa
 
 
-def grade(L, old, H=()):
+def grade(L, old, H=(), prelock=True):
     ab, tx, feed = feeds(L)
     moves = {norm(r["player"]): r for r in rows("reported_moves.csv")}
     ext = {norm(r["player"]): r for r in rows("reported_extensions.csv")}
-    early = {norm(r["player"]): r["team"] for r in rows("reportcard_prelock.csv")}          # rule 10: never graded
+    early = {norm(r["player"]): r["team"] for r in rows("reportcard_prelock.csv")} if prelock else {}      # rule 10: never graded
     ign = ROOT / "data/headline_ignore.txt"
     ign = set(ign.read_text().split()) if ign.exists() else set()
     locked_at, fas = dt.datetime.fromisoformat(L["locked_at"]), {norm(v["name"]) for v in L["free_agents"].values()}
@@ -209,7 +266,7 @@ def grade(L, old, H=()):
         elif kind == "extended":
             ext.setdefault(p, dict(team=h["team"]))
         else:                                       # reported_moves.csv wins over a headline
-            moves.setdefault(p, dict(team=h["team"], years="", total="", note="minor" if kind == "minor" else "", minor=kind == "minor"))
+            moves.setdefault(p, dict(team=h["team"], years=str(h.get("years") or ""), total=str(h.get("total") or ""), note="minor" if kind == "minor" else "", minor=kind == "minor"))
     by, cache, over = {}, {}, dt.date.today().isoformat() >= OPENING_DAY
     for t in tx:
         if "person" in t and t.get("typeCode") in ("SFA", "TR"):
@@ -304,8 +361,11 @@ def update(name=None, quiet=False):
     prev = json.loads(c.read_text()) if c.exists() else {}
     old = {r["pid"]: r for r in prev.get("free_agents", []) + prev.get("trades", [])}
     H, feed_ok = headlines(L)
+    deals = load("deals.json")
+    strict = tracked(L, deals)
+    links = {d["link"] for d in strict}
     try:
-        F, T = grade(L, old, H)
+        F, T = grade(L, old, strict + [h for h in H if h["link"] not in links])
     except Exception as e:
         sys.exit(f"update failed ({type(e).__name__}: {e}); the last good card was kept")
     now, news = dt.datetime.now().astimezone().isoformat(timespec="seconds"), []
@@ -323,10 +383,50 @@ def update(name=None, quiet=False):
     write(c, card)
     if not quiet:
         write(ROOT / "site" / "reportcard.json", card)
+        status(deals)
     print(now, name, json.dumps(card["summary"]))
     for n in news:
         print("   NEW:", n["name"], "|", n["before"], "->", n["after"], f"({n['source']})")
     return news
+
+
+def watch(day):
+    """Remember the players in the NEWEST plans so the site can switch off moves that can't happen. Never graded; replaced each rebuild."""
+    fa, trades = {}, {}
+    for g in sorted((ROOT / "data/plans").glob("*.json")):
+        r = json.loads(g.read_text())
+        for mode, p in r["plans"].items():
+            for x in p["moves"]:
+                v = dict(name=x["name"], war=x["war"], picks={})
+                v = fa.setdefault(str(x["pid"]), dict(v, price=x["aav"], years=x["years"])) if x["type"] == "sign" \
+                    else trades.setdefault(str(x["pid"]), dict(v, frm=x["frm"]))
+                v["picks"].setdefault(r["team"], []).append(mode)
+    now = dt.datetime.now().astimezone()
+    write(OUT / "current.watch.json", dict(name="current", data_day=day, locked_at="2026-11-01T00:00:00-04:00",
+                                           lock_date=(now.date() - dt.timedelta(days=1)).isoformat(), built=now.isoformat(timespec="seconds"),
+                                           typical_price=0, free_agents=fa, trades=trades))
+    print(f"watching the newest plans: {len(fa)} free agents, {len(trades)} trade targets")
+
+
+def status(deals):
+    """site/status.json for the newest plans. On any failure the last good file stays."""
+    f = OUT / "current.watch.json"
+    if not f.exists():
+        return
+    W, s = json.loads(f.read_text()), ROOT / "site" / "status.json"
+    old = json.loads(s.read_text()) if s.exists() else {}
+    prev = {r["pid"]: r for r in old.get("free_agents", []) + old.get("trades", [])} if old.get("built") == W["built"] else {}
+    try:
+        F, T = grade(W, prev, tracked(W, deals), prelock=False)
+    except Exception as e:
+        print("   could not check the newest plans:", type(e).__name__, e)
+        return
+    keep = ("pid", "name", "status", "team", "source")
+    out = dict(built=W["built"], updated=dt.datetime.now().astimezone().isoformat(timespec="seconds"),
+               free_agents=[{k: r.get(k) for k in keep} for r in F], trades=[{k: r.get(k) for k in keep} for r in T])
+    write(s, out)
+    gone = [r["name"] for r in F + T if r["status"] not in ("Available", "Waiting")]
+    print("   newest plans: no longer available:", gone or "none")
 
 
 def notify(news):
@@ -338,6 +438,8 @@ def notify(news):
 if __name__ == "__main__":
     if sys.argv[1] == "lock":
         lock(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == "watch":
+        watch(sys.argv[2])
     else:
         args = [a for a in sys.argv[2:] if not a.startswith("--")]
         n = update(args[0] if args else None, quiet="--test" in sys.argv)

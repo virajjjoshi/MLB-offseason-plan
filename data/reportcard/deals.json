@@ -1,0 +1,142 @@
+[
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html",
+  "title": "Reds To Sign Pavin Smith To Minor League Deal",
+  "time": "2026-11-30T21:09:56+00:00",
+  "kind": "minor",
+  "team": "CIN",
+  "name": "Pavin Smith",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/yankees-to-re-sign-paul-blackburn-2.html",
+  "title": "Yankees To Re-Sign Paul Blackburn",
+  "time": "2026-11-30T21:18:37+00:00",
+  "kind": "signed",
+  "team": "NYY",
+  "name": "Paul Blackburn",
+  "years": 2,
+  "total": 12.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html",
+  "title": "Dodgers To Sign Clay Holmes",
+  "time": "2026-11-30T21:20:11+00:00",
+  "kind": "signed",
+  "team": "LAD",
+  "name": "Clay Holmes",
+  "years": 2,
+  "total": 34.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/phillies-sign-daulton-varsho.html",
+  "title": "Phillies To Sign Daulton Varsho",
+  "time": "2026-11-30T21:27:50+00:00",
+  "kind": "signed",
+  "team": "PHI",
+  "name": "Daulton Varsho",
+  "years": 1,
+  "total": 12.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/rays-drew-rasmussen-agree-to-three-year-extension.html",
+  "title": "Rays, Drew Rasmussen Agree To Extension",
+  "time": "2026-11-30T21:32:54+00:00",
+  "kind": "extended",
+  "team": "TB",
+  "name": "Drew Rasmussen",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html",
+  "title": "Rays To Sign Matthew Boyd",
+  "time": "2026-11-30T21:37:16+00:00",
+  "kind": "signed",
+  "team": "TB",
+  "name": "Matthew Boyd",
+  "years": 1,
+  "total": 13.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/nationals-to-sign-taylor-hearn.html",
+  "title": "Nationals To Sign Taylor Hearn",
+  "time": "2026-11-30T21:59:56+00:00",
+  "kind": "signed",
+  "team": "WSH",
+  "name": "Taylor Hearn",
+  "years": 1,
+  "total": 2.5
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/twins-taj-bradley-extension.html",
+  "title": "Twins, Taj Bradley Agree To Five-Year Extension",
+  "time": "2026-11-30T22:05:33+00:00",
+  "kind": "extended",
+  "team": "MIN",
+  "name": "Taj Bradley",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html",
+  "title": "Phillies To Sign Gleyber Torres",
+  "time": "2026-11-30T22:38:26+00:00",
+  "kind": "signed",
+  "team": "PHI",
+  "name": "Gleyber Torres",
+  "years": 1,
+  "total": 12.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/twins-to-sign-edmundo-sosa.html",
+  "title": "Twins Sign Edmundo Sosa",
+  "time": "2026-11-30T22:42:37+00:00",
+  "kind": "signed",
+  "team": "MIN",
+  "name": "Edmundo Sosa",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/rays-sign-zack-littell-to-minors-contract.html",
+  "title": "Rays Sign Zack Littell To Minors Contract",
+  "time": "2026-11-30T22:57:27+00:00",
+  "kind": "minor",
+  "team": "TB",
+  "name": "Zack Littell",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-riley-thompson.html",
+  "title": "Mets To Sign Riley Thompson",
+  "time": "2026-11-30T23:19:26+00:00",
+  "kind": "signed",
+  "team": "NYM",
+  "name": "Riley Thompson",
+  "years": 2,
+  "total": 7.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-teruaki-sato.html",
+  "title": "Cubs Sign Teruaki Sato",
+  "time": "2026-11-30T23:46:59+00:00",
+  "kind": "signed",
+  "team": "CHC",
+  "name": "Teruaki Sato",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html",
+  "title": "Rangers Sign Shota Imanaga",
+  "time": "2026-12-01T02:57:27+00:00",
+  "kind": "signed",
+  "team": "TEX",
+  "name": "Shota Imanaga",
+  "years": null,
+  "total": null
+ }
+]

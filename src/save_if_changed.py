@@ -21,7 +21,7 @@ def core(text):
 
 old = run("git", "show", "HEAD:site/reportcard.json", ok=False)
 changed = not old or core(old) != core(open("site/reportcard.json", encoding="utf-8").read())
-changed = changed or bool(run("git", "status", "--porcelain", "data/reportcard/headlines.json").strip())
+changed = changed or bool(run("git", "status", "--porcelain", "data/reportcard/headlines.json", "data/reportcard/deals.json").strip())
 age = time.time() - int(run("git", "log", "-1", "--format=%ct").strip() or 0)
 if not changed and age < 7 * 86400:
     raise SystemExit(print("no new results to save"))

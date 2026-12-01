@@ -112,6 +112,24 @@ for title, w in {"Phillies To Sign Gleyber Torres": ("signed", "PHI"), "Red Sox 
     c = R.classify(title, names)
     if (c and c[:2]) != w:
         bad.append(("headline", title, "wanted", w, "got", c))
+# any exact deal headline, and contract terms
+for title, w in {"Mets To Sign Riley Thompson": ("signed", "NYM", "Riley Thompson"), "Twins Sign Edmundo Sosa": ("signed", "MIN", "Edmundo Sosa"),
+                 "Reds To Sign Pavin Smith To Minor League Deal": ("minor", "CIN", "Pavin Smith"),
+                 "Rays, Drew Rasmussen Agree To Extension": ("extended", "TB", "Drew Rasmussen"),
+                 "Yankees Claim Philip Abner, Outright Chase Hampton": None, "Si Hwan Roh Expected To Remain in KBO": None,
+                 "Mets Sign Two Relievers, Two Others": None, "Padres Sign A And B": None}.items():
+    if R.deal_in(title) != w:
+        bad.append(("deal headline", title, R.deal_in(title)))
+for text, w in {"signed right-hander X to a two-year, $7MM contract, reports": (2, 7.0), "agreement on a one-year, $12MM contract.": (1, 12.0),
+                "agreed to a one-year deal worth $13MM. Boyd": (1, 13.0), "It&#8217;s a one-year deal worth $2.5MM, plus a club option worth $2.75MM": (1, 2.5),
+                "on a two-year deal, per Passan. The contract is worth $17.5MM": (None, None), "worth a guaranteed $72MM": (None, None),
+                "turned down a three-year, $40MM offer before taking a two-year, $30MM deal": (None, None),
+                "a one-year, $900MM contract": (None, None), "": (None, None), None: (None, None)}.items():
+    if R.terms_in(text) != w:
+        bad.append(("terms", text, R.terms_in(text)))
+m = R.merge_deals([dict(link="a", time="1", years=None, total=None)], [dict(link="a", time="1", years=2, total=9.0), dict(link="b", time="0")])
+if [(x["link"], x.get("total")) for x in m] != [("b", None), ("a", 9.0)]:
+    bad.append(("merging deals", m))
 h = lambda p_, kind, team, t, link: dict(player=R.norm(p_), kind=kind, team=team, time=t, link=link, title="x")
 late, soon = "2026-12-01T10:00:00+00:00", "2026-11-30T22:38:26+00:00"      # soon = 71 seconds before the lock
 TX[:] = [x for x in TX if x["person"]["id"] != 7]

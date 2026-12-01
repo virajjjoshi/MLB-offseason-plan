@@ -66,6 +66,7 @@ thead th{border:0;font-size:14px;color:var(--soft);font-weight:500}
 .tile b{font:800 28px "Big Shoulders Display",sans-serif}
 .tile small{font-size:14px}
 #report-card td,#report-card th{text-align:left;white-space:normal}
+.fresh{background:var(--deep);border:1px solid var(--line);border-radius:4px;padding:10px 14px;max-width:none}
 .gap{margin-top:18px}
 .newslist{columns:1}
 .newslist a{overflow-wrap:anywhere}
@@ -103,7 +104,7 @@ const DIV=['American League East','American League Central','American League Wes
 const K=[['now','Do nothing more','Now'],['real','Realistic plan','Real.'],['all','All-In plan','All-In']];
 const O=t=>[t.base,t.plans.realistic.odds,t.plans.allin.odds];
 const AUTO=location.hostname.endsWith('.github.io');
-let D=[],S=null,C=null;
+let D=[],S=null,C=null,X=null,M=null;
 const nick=a=>(D.find(t=>t.team===a)||{}).name||a;
 const when=t=>{const d=new Date(t);return isNaN(d)?'':d.toLocaleString('en-US',{timeZone:'America/New_York',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})+' ET'};
 const picker=cur=>`<label>Team <select id="team-picker"><option value="">Choose a team</option>${[...D].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>`<option value="${esc(t.team)}"${t.team===cur?' selected':''}>${esc(t.name)}</option>`).join('')}</select></label>`;
@@ -117,8 +118,8 @@ function home(){
   const row=t=>{const o=O(t).map(v=>v.title);const lo=Math.min(...o),hi=Math.max(...o);
     return `<a class="row" href="#team-${esc(t.team)}" data-tip="${esc(t.name)}: ${pc(o[0])} if they do nothing more, ${pc(o[1])} Realistic, ${pc(o[2])} All-In" aria-label="${esc(t.name)}, World Series odds ${pc(o[0])} if they do nothing more, ${pc(o[1])} with the Realistic plan, ${pc(o[2])} with the All-In plan"><b>${esc(t.team)}</b><span class="track"><u style="left:${x(lo)}%;width:${x(hi-lo)}%"></u>${o.map((v,i)=>`<i style="left:${x(v)}%;background:var(--${K[i][0]})"></i>`).join('')}</span>${o.map(v=>`<span class="n">${pc(v)}</span>`).join('')}</a>`};
   app.innerHTML=`<section class="band"><h1>What each team should do to win the 2027 World Series</h1>
-  <p>Two plans per team, using public payroll estimates and the players still available on November 30, 2026 (last news check about 5:30 p.m. ET). Each was played out over 40,000 simulated seasons. The ${esc(fav.name)} have the best odds before any plan (${pc(fav.base.title)}). The ${esc(gain.name)} gain the most by going All-In: ${pc(gain.base.title)} to ${pc(gain.plans.allin.odds.title)}.</p>
-  <div class="bar">${picker('')}${legend()}</div>
+  <p>Two plans per team, using public payroll estimates and the players still available${M?` when we collected the data ${esc(when(M.data))}`:''}. Each was played out over 40,000 simulated seasons. The ${esc(fav.name)} have the best odds before any plan (${pc(fav.base.title)}). The ${esc(gain.name)} gain the most by going All-In: ${pc(gain.base.title)} to ${pc(gain.plans.allin.odds.title)}.</p>
+  ${fresh()}<div class="bar">${picker('')}${legend()}</div>
   <div class="board">${DIV.map(d=>`<section><h2>${d.replace('American League','AL').replace('National League','NL')}</h2><div class="row hd"><span></span><span>0 to ${p0(max)}</span><span>Now</span><span>Real.</span><span>All-In</span></div>${D.filter(t=>t.div===d).sort((a,b)=>b.base.title-a.base.title).map(row).join('')}</section>`).join('')}</div>
   <p class="small soft">World Series odds. “Now” means that team makes no more moves. In every column, the other 29 clubs get equal shares of the talent the remaining free agents would add. All 30 plans could not happen together. Pick a team to see its moves.</p></section>${reportcard()}${scorecard()}${how()}`;
 }
@@ -150,13 +151,14 @@ function how(){return `<section class="band deep" id="how"><h2>How the odds are 
 <li>Budgets are estimates from each club's past tax payrolls, not team announcements. A Realistic plan can reach the club's 2026 tax payroll. A club under the tax line can also add $10M to what it already owes, close to the typical yearly rise since 2022 ($10.7M), but that allowance can't take it over the line. All-In can go higher. If a club is under $244M and has no recent history of tax-level spending, its plans keep it there.</li>
 <li>We checked the trade rules against 152 real winter trades of players projected for 1.5 or more WAR. Good teams sell too: a quarter of sellers projected for more than 85 wins. Only 5% of the trades were between division rivals. So partners must be outside the division, projected for 85 wins or fewer (80 for Realistic plans), and adding less than $25M a year in free agents. The last rule is our own, not tested. Clubs near those win limits only trade players in their last year of control. Every package must be worth more than the player, at least $24M in estimated value, and include a Top 100 prospect or a player projected for 1.5 or more WAR. Players with full or partial no-trade clauses that we found, 10-year veterans, new signings, players extended or traded this winter, and a club's top players are off limits. Players many teams want cost more, up to 15% extra for free agents. No more than four clubs' plans can use the same player. If more want him, the four he helps most keep him.</li>
 <li>Projections lean toward the average, so a star coming off a down year, like Logan Webb, can still look too cheap. Prospect values are rough estimates by MLB Pipeline rank. Other prospects on a team's Top 30 list have small, rough values. They can round out a trade but can't be its main piece. We couldn't test Top 100 prospect values. Only 25 of the 352 past trades we could use included a Top 100 prospect, and our rule required 40. Real clubs may say no, and free agents choose where they play.</li>
-<li>Free-agent prices come from 124 deals over two winters. On deals left out of the fit, the typical miss was $2.7M a year, and larger for stars. For players projected at 1.5 or more WAR, the average miss was about $6M a year, based on only 16 deals. For example, Seiya Suzuki got $22M a year, and the formula said about $30M. Contract lengths come from a separate model, tested once on 658 deals from the 2022 to 2026 seasons. It missed by 0.42 years on average, compared with 0.46 for the typical length. Long deals often run longer than it predicts. This winter's first 37 deals averaged 2.2 years, and it predicted 1.5.</li>
+<li>Free-agent prices come from ${M?M.deals:124} deals over two winters. On deals left out of the fit, the typical miss was $${M?M.price_miss.toFixed(1):'2.7'}M a year, and larger for stars. For players projected at 1.5 or more WAR, the average miss was about $6M a year, based on only 16 deals. For example, Seiya Suzuki got $22M a year, and the formula said about $30M. Contract lengths come from a separate model, tested once on 658 deals from the 2022 to 2026 seasons. It missed by 0.42 years on average, compared with 0.46 for the typical length. Long deals often run longer than it predicts. This winter's first 37 deals averaged 2.2 years, and it predicted 1.5.</li>
 <li>Managers and coaches add no wins. Across 79 past manager changes, the effect was too uncertain to count.</li>
 <li>Hiromi Itoh and Kona Takahashi are counted as signed but have no usable projection, so they add no wins here. Some reported deals have no public terms, so their salaries are estimates.</li></ul>
 <p class="small soft">Data: MLB Stats API, Baseball-Reference WAR, Cot's Baseball Contracts, MLB Trade Rumors arbitration projections (Matt Swartz), MLB Pipeline, ESPN and MLB.com. A fan project, not affiliated with MLB or any club.</p></section>`}
 
 // What has happened to a player in a plan since the picks were locked
-const find=x=>C&&(x.type==='sign'?C.free_agents:C.trades).find(q=>q.pid===String(x.pid));
+// X follows the newest plans; C is the report card for the saved picks
+const find=x=>{const s=X||C;return s&&(x.type==='sign'?s.free_agents:s.trades).find(q=>q.pid===String(x.pid))};
 // true when a move can't happen any more: he went elsewhere, was extended, or is out of reach
 const gone=(x,team)=>{const r=find(x);return !!r&&!['Available','Waiting'].includes(r.status)&&!(r.team===team&&r.status!=='Minor-league deal')};
 function news(x,team){const r=find(x);
@@ -181,7 +183,7 @@ function reportcard(){if(!C)return '';
   const left=F.filter(r=>r.status==='Available'&&Object.keys(r.picks).length),wait=T.filter(r=>r.status==='Waiting');
   const who=r=>Object.keys(r.picks).map(esc).join(', ');
   return `<section class="band deep" id="report-card"><h2>Report card: hits and misses as players sign</h2>
-  <p><strong>This report card keeps updating. Only our picks are locked.</strong> We saved them ${esc(when(C.locked_at))}, like filling out a bracket before the games start, so we can't change our answers later. Last checked <span id="rc-checked">${esc(when(C.updated))}</span>. Plans say what a team <strong>should</strong> do, not what we think it will do. So team matches are compared with random guessing, and prices and contract lengths are graded on their own.</p>
+  <p><strong>This report card keeps updating. Only our picks are locked.</strong> We saved them ${esc(when(C.locked_at))}, like filling out a bracket before the games start, so we can't change our answers later. The plans above are rebuilt when there are new deals, so they may not match these picks. Last checked <span id="rc-checked">${esc(when(C.updated))}</span>. Plans say what a team <strong>should</strong> do, not what we think it will do. So team matches are compared with random guessing, and prices and contract lengths are graded on their own.</p>
   <div class="tiles">
   ${tile(s.team.n?`${s.team.matches} of ${s.team.n}`:'–','Free agents who signed with a team we picked',s.team.n?`Random guessing: about ${s.team.chance}. ${s.team.waiting} still available.`:`${none}. ${s.team.waiting} picks still available.`)}
   ${tile(s.price.n?`${s.price.hits} of ${s.price.n}`:'–','Price hits (within $3M a year or 20%, whichever is more)',s.price.n?`Average miss: ${m(s.price.miss)}. Guessing ${m(C.typical_price)} for everyone: ${m(s.price.baseline)}.`:none)}
@@ -192,11 +194,16 @@ function reportcard(){if(!C)return '';
   ${done.map(r=>`<tr><td data-l="Player">${esc(r.name)}</td><td data-l="What happened">${esc(r.status)}${r.team?` ${esc(r.team)}`:''}${r.source==='reported'?' (reported)':''}${r.status==='Signed'?`, ${deal(r)}`:''}</td><td data-l="Our pick">${who(r)||'None'}</td><td data-l="Team">${esc(r.team_grade||'–')}</td><td data-l="Price: ours / real">${r.real_price!=null?`${m(r.our_price)} / ${m(r.real_price)}: ${esc(r.price_grade)}`:'–'}</td><td data-l="Years: ours / real">${r.years_grade?`${r.our_years} / ${r.years}: ${esc(r.years_grade)}`:'–'}</td></tr>`).join('')}
   ${moved.map(r=>`<tr><td data-l="Player">${esc(r.name)} (trade)</td><td data-l="What happened">${esc(r.team?`Traded to ${r.team}`:r.status)}${r.source==='reported'?' (reported)':''}</td><td data-l="Our pick">${who(r)}</td><td data-l="Team">${esc(r.team_grade||'–')}</td><td data-l="Price: ours / real">–</td><td data-l="Years: ours / real">–</td></tr>`).join('')}</tbody></table></div>`:'<p><strong>None of these players has signed, been traded or been extended since we saved our picks.</strong> Results will show up here after each update.</p>'}
   ${newsList()}<details><summary>All picks still waiting (${left.length} free agents, ${wait.length} trade targets)</summary><div class="scroll"><table class="stack"><thead><tr><th>Player</th><th>Teams whose plans want him</th><th>Our price and length</th></tr></thead><tbody>${left.map(r=>`<tr><td data-l="Player">${esc(r.name)}</td><td data-l="Teams">${who(r)}</td><td data-l="Price and length">${m(r.our_price)} a year, ${r.our_years||'?'} yr</td></tr>`).join('')}${wait.map(r=>`<tr><td data-l="Player">${esc(r.name)} (trade, ${esc(r.frm)})</td><td data-l="Teams">${who(r)}</td><td data-l="Price and length">–</td></tr>`).join('')}</tbody></table></div></details>
-  <p class="small soft">A team match doesn't prove a plan was good, and a miss doesn't prove it was bad. A pick counts as a match for any team whose plan wants him. Prices and lengths are graded for all ${F.length} free agents we locked, even if no plan picks them, once their terms are public. Prices are before plan markups of up to 15%. Just before we saved our picks, five free agents agreed to deals. None of them is graded. The Phillies' deal with Gleyber Torres, which our Phillies All-In plan also had, was posted 71 seconds before we saved our picks, so it doesn't count as a hit. For the others, we said $20M a year for Daulton Varsho (he got $12M), $13M for Clay Holmes ($17M), $8M for Paul Blackburn ($6M) and $14M for Matthew Boyd ($13M). Minor-league deals aren't graded. Reported deals count and are labeled until they're official. ${AUTO?'GitHub checks for new moves about every 30 minutes, though checks can run late.':'This page updates only when a new version is published.'}</p></section>`}
+  <p class="small soft">A team match doesn't prove a plan was good, and a miss doesn't prove it was bad. A pick counts as a match for any team whose plan wants him. Prices and lengths are graded for all ${F.length} free agents we locked, even if no plan picks them, once their terms are public. Prices are before plan markups of up to 15%. Just before we saved our picks, five free agents agreed to deals. None of them is graded. The Phillies' deal with Gleyber Torres, which our Phillies All-In plan also had that night, was posted 71 seconds before we saved our picks, so it doesn't count as a hit. For the others, we said $20M a year for Daulton Varsho (he got $12M), $13M for Clay Holmes ($17M), $8M for Paul Blackburn ($6M) and $14M for Matthew Boyd ($13M). Minor-league deals aren't graded. Reported deals count and are labeled until they're official. ${AUTO?'GitHub checks for new moves about every 30 minutes, though checks can run late. New deals also trigger a rebuild of all 30 teams\' plans. A new version goes up only if it passes our automatic checks, and nobody reads it first. If it fails, the last good version stays up.':'This page updates only when a new version is published.'}</p></section>`}
 
 function newsList(){if(!C||!C.news||!C.news.length)return '';
   const k={signed:'Reported deal',minor:'Reported minor-league deal',traded:'Reported trade',extended:'Reported extension',mention:'News only, not graded'};
   return `<h3 class="gap">In the news</h3><ul class="newslist">${C.news.filter(h=>/^https:\/\/www\.mlbtraderumors\.com\//.test(h.link)).map(h=>`<li><a href="${esc(h.link)}">${esc(h.title)}</a> <span class="soft small">${esc(k[h.kind]||'')}, ${esc(when(h.time))}</span></li>`).join('')}</ul><p class="small soft">Headlines from <a href="https://www.mlbtraderumors.com/">MLB Trade Rumors</a> about players in our report card. Only clear deal headlines can be graded. Rumors never are.</p>`}
+
+// How current the page is, and which plans have moves that can't happen any more
+function fresh(){const checked=X&&X.updated||C&&C.updated;
+  const out=D.filter(t=>['realistic','allin'].some(k=>t.plans[k].moves.some(x=>gone(x,t.team))));
+  return `<p class="fresh" id="fresh">${M?`<strong>Plans rebuilt:</strong> ${esc(when(M.built))}. `:''}${checked?`<strong>Signings and trades last checked:</strong> <span id="sig-checked">${esc(when(checked))}</span>. `:''}${C&&C.news_checked?`<strong>News last checked:</strong> <span id="news-checked">${esc(when(C.news_checked))}</span>.`:''}${out.length?`<br><strong>New deals affect the plans for ${out.length} ${out.length===1?'team':'teams'}:</strong> ${out.map(t=>`<a href="#team-${esc(t.team)}">${esc(t.team)}</a>`).join(', ')}. Their pages show which moves can't happen and the updated odds. The odds below are for the original plans until they're rebuilt.`:''}</p>`}
 
 function scorecard(){if(!S)return '';
   const f=S.forecasts,L=f.model,Y=f.last_year_only,Q=f['kalshi_2026-11-30'];
@@ -271,11 +278,16 @@ app.addEventListener('focusin',e=>{const el=e.target.closest('[data-tip]');if(el
 app.addEventListener('focusout',()=>{tip.hidden=true});
 const card=fetch('scorecard.json').then(r=>r.ok?r.json():null).catch(()=>null);
 const rc=fetch('reportcard.json').then(r=>r.ok?r.json():null).catch(()=>null);
-fetch('plans.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{D=d;S=await card;C=await rc;addEventListener('hashchange',route);route();
+const other=['status','meta'].map(n=>fetch(n+'.json').then(r=>r.ok?r.json():null).catch(()=>null));
+fetch('plans.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{D=d;S=await card;C=await rc;[X,M]=await Promise.all(other);addEventListener('hashchange',route);route();
   if(AUTO)setInterval(async()=>{if(document.hidden)return;
-    try{const r=await fetch('reportcard.json',{cache:'no-store'});if(!r.ok)return;const n=await r.json();if(C&&n.updated===C.updated)return;
-      const changed=!C||JSON.stringify([n.free_agents,n.trades,n.news])!==JSON.stringify([C.free_agents,C.trades,C.news]);C=n;
-      if(!changed){const c=document.getElementById('rc-checked');if(c)c.textContent=when(C.updated);return}
+    try{const get=async n=>{const r=await fetch(n+'.json',{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
+      const [n,x,mm]=await Promise.all(['reportcard','status','meta'].map(get));
+      const rebuilt=!M||mm.built!==M.built,nd=rebuilt?await get('plans'):D;
+      if(C&&X&&n.updated===C.updated&&x.updated===X.updated&&!rebuilt)return;
+      const key=(c,s)=>c&&s&&JSON.stringify([c.free_agents,c.trades,c.news,s.free_agents,s.trades]);
+      const changed=rebuilt||key(n,x)!==key(C,X);C=n;X=x;M=mm;D=nd;
+      if(!changed){[['rc-checked',C.updated],['sig-checked',X.updated],['news-checked',C.news_checked]].forEach(([i,t])=>{const e=document.getElementById(i);if(e&&t)e.textContent=when(t)});return}
       const y=scrollY,o=[...document.querySelectorAll('details')].map(d=>d.open);route();document.querySelectorAll('details').forEach((d,i)=>{d.open=!!o[i]});scrollTo(0,y)}catch(e){}},600000)}).catch(()=>{app.innerHTML='<div class="band"><h1>Winter Title Board</h1><p>The team data did not load. Reload the page. On your own computer, open it through a local web server.</p></div>'});
 }
 </script>

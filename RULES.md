@@ -37,3 +37,9 @@
     Any other headline naming a player is listed as news and never graded. Posts from before the lock trigger rule 10 automatically.
     Official MLB data always wins, then `reported_moves.csv`, then headlines. A wrong headline or a deal that falls through goes in
     `data/headline_ignore.txt`. This adds a source. It does not change how anything is graded.
+
+## Added 2026-11-30 about 6:30 p.m. ET, before any grade existed
+14. Contract terms: if an exact deal headline's post states one clear "N-year ... $X MM" deal, those terms are used until official or Cot's terms
+    are found. If the post is unclear, no terms are used. Official data and `reported_moves.csv` still come first.
+15. Plans are now rebuilt automatically. That never changes the locked picks. The newest plans are tracked separately
+    (`current.watch.json` -> `site/status.json`) only to switch off moves that can't happen. That tracking is never graded.

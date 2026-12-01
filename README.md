@@ -12,7 +12,11 @@ GitHub checks about every 30 minutes (it can run late):
 - [MLB Trade Rumors](https://www.mlbtraderumors.com/)' public RSS feed for reported deals. Only clear deal headlines count, never rumors.
 - Cot's Baseball Contracts' public payroll sheets for contract terms
 
-If a check fails, the last good report card stays up. New plans and season odds need a full model run, so those are not automatic.
+If a check fails, the last good report card stays up.
+
+**Plans and odds update automatically too.** The full model is too big to run here, so it runs on the owner's computer when there are
+new deals and that computer is on. New plans go up only if they pass a rule audit, math and believability checks, and website tests.
+**Nobody reads them first.** If anything fails, the last good plans stay up. Until a rebuild, moves that can't happen are switched off.
 
 ## Fix something by hand
 Edit the file on GitHub and commit it. The site updates itself.
