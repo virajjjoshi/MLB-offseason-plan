@@ -338,17 +338,13 @@
   "title": "Phillies To Sign Ramón Laureano",
   "time": "2026-12-01T14:57:24+00:00",
   "updated": "2026-12-01T15:40:24+00:00",
-  "noted": "2026-12-01T15:42:36+00:00",
+  "noted": "2026-12-01T16:06:51+00:00",
   "kind": "signed",
   "team": "PHI",
   "frm": null,
   "name": "Ramón Laureano",
-  "years": null,
-  "total": null,
-  "not_terms": [
-   1,
-   12.0
-  ]
+  "years": 1,
+  "total": 10.0
  },
  {
   "link": "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html",
@@ -362,5 +358,96 @@
   "name": "Mason Miller",
   "years": 6,
   "total": 83.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/tigers-to-sign-kevin-gausman.html",
+  "title": "Tigers Sign Kevin Gausman",
+  "time": "2026-12-01T16:07:50+00:00",
+  "updated": "2026-12-01T16:07:50+00:00",
+  "noted": "2026-12-01T16:36:55+00:00",
+  "kind": "signed",
+  "team": "DET",
+  "frm": null,
+  "name": "Kevin Gausman",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/padres-close-to-agreement-with-ty-france.html",
+  "title": "Padres To Re-Sign Ty France",
+  "time": "2026-12-01T16:30:30+00:00",
+  "updated": "2026-12-01T16:30:30+00:00",
+  "noted": "2026-12-01T16:36:55+00:00",
+  "kind": "signed",
+  "team": "SD",
+  "frm": null,
+  "name": "Ty France",
+  "years": 6,
+  "total": 45.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/padres-to-sign-shane-bieber.html",
+  "title": "Padres To Sign Shane Bieber",
+  "time": "2026-12-01T16:33:57+00:00",
+  "updated": "2026-12-01T16:33:57+00:00",
+  "noted": "2026-12-01T16:36:55+00:00",
+  "kind": "signed",
+  "team": "SD",
+  "frm": null,
+  "name": "Shane Bieber",
+  "years": 1,
+  "total": 6.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/pirates-to-sign-connor-wong.html",
+  "title": "Pirates Sign Connor Wong",
+  "time": "2026-12-01T17:23:28+00:00",
+  "updated": "2026-12-01T17:23:28+00:00",
+  "noted": "2026-12-01T17:54:47+00:00",
+  "kind": "signed",
+  "team": "PIT",
+  "frm": null,
+  "name": "Connor Wong",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/braves-sign-peter-strzelecki-reliever.html",
+  "title": "Braves, Peter Strzelecki Agree To Minor League Deal",
+  "time": "2026-12-01T17:52:47+00:00",
+  "updated": "2026-12-01T17:52:47+00:00",
+  "noted": "2026-12-01T17:54:47+00:00",
+  "kind": "minor",
+  "team": "ATL",
+  "frm": null,
+  "name": "Peter Strzelecki",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/giants-sign-kenley-jansen.html",
+  "title": "Giants To Sign Kenley Jansen",
+  "time": "2026-12-01T18:15:06+00:00",
+  "updated": "2026-12-01T18:15:06+00:00",
+  "noted": "2026-12-01T18:24:51+00:00",
+  "kind": "signed",
+  "team": "SF",
+  "frm": null,
+  "name": "Kenley Jansen",
+  "years": 1,
+  "total": 9.0
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/rays-sign-jake-eder-pitcher.html",
+  "title": "Rays, Jake Eder Agree To Minor League Deal",
+  "time": "2026-12-01T18:17:34+00:00",
+  "updated": "2026-12-01T18:17:34+00:00",
+  "noted": "2026-12-01T18:24:51+00:00",
+  "kind": "minor",
+  "team": "TB",
+  "frm": null,
+  "name": "Jake Eder",
+  "years": null,
+  "total": null
  }
 ]

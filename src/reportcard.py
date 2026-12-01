@@ -544,7 +544,7 @@ def cots_terms(team, name, cache):
     urls = json.loads((OUT / "cots_urls.json").read_text())
     if team not in cache:
         try:
-            time.sleep(2)
+            time.sleep(5)                                 # Cot's asks for 5 seconds between pages
             cache[team] = get(urls[SLUG[team]]).decode("utf-8", "replace")
         except Exception as e:
             print("   Cot's sheet not available for", team, type(e).__name__)
