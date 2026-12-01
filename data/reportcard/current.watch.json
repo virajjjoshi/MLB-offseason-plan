@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-11-30-2113",
+ "data_day": "2026-11-30-2325",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-11-29",
- "built": "2026-11-30T21:29:22-05:00",
+ "built": "2026-11-30T23:36:57-05:00",
  "typical_price": 0,
  "free_agents": {
   "663554": {
@@ -11,21 +11,41 @@
    "war": 0.8,
    "picks": {
     "ATH": [
+     "realistic"
+    ],
+    "KC": [
      "realistic",
+     "allin"
+    ],
+    "NYY": [
+     "allin"
+    ],
+    "SEA": [
+     "allin"
+    ]
+   },
+   "price": 14.8,
+   "years": 1
+  },
+  "621493": {
+   "name": "Taylor Ward",
+   "war": 1.3,
+   "picks": {
+    "ATH": [
+     "allin"
+    ],
+    "ATL": [
      "allin"
     ],
     "AZ": [
      "allin"
     ],
-    "SEA": [
-     "realistic"
-    ],
     "STL": [
      "allin"
     ]
    },
-   "price": 15.1,
-   "years": 1
+   "price": 16.0,
+   "years": 2
   },
   "647336": {
    "name": "Michael Soroka",
@@ -34,17 +54,14 @@
     "AZ": [
      "realistic"
     ],
-    "CIN": [
+    "BAL": [
      "realistic"
     ],
     "SF": [
      "realistic"
-    ],
-    "WSH": [
-     "allin"
     ]
    },
-   "price": 21.1,
+   "price": 21.3,
    "years": 2
   },
   "601713": {
@@ -61,35 +78,16 @@
      "allin"
     ],
     "WSH": [
-     "realistic"
+     "realistic",
+     "allin"
     ]
    },
-   "price": 19.3,
+   "price": 19.0,
    "years": 1
   },
   "642397": {
    "name": "Gregory Soto",
    "war": 0.7,
-   "picks": {
-    "AZ": [
-     "allin"
-    ],
-    "MIA": [
-     "allin"
-    ],
-    "STL": [
-     "allin"
-    ],
-    "WSH": [
-     "allin"
-    ]
-   },
-   "price": 12.5,
-   "years": 2
-  },
-  "628452": {
-   "name": "Raisel Iglesias",
-   "war": 0.6,
    "picks": {
     "AZ": [
      "allin"
@@ -101,28 +99,26 @@
      "allin"
     ]
    },
-   "price": 10.4,
-   "years": 1
+   "price": 12.6,
+   "years": 2
   },
-  "656427": {
-   "name": "Jack Flaherty",
-   "war": 1.1,
+  "592866": {
+   "name": "Trevor Williams",
+   "war": 0.5,
    "picks": {
-    "BAL": [
-     "realistic"
-    ],
-    "DET": [
+    "AZ": [
      "allin"
     ],
-    "KC": [
-     "realistic"
+    "TB": [
+     "allin"
     ],
-    "MIL": [
+    "WSH": [
+     "realistic",
      "allin"
     ]
    },
-   "price": 19.5,
-   "years": 2
+   "price": 10.2,
+   "years": 1
   },
   "668227": {
    "name": "Randy Arozarena",
@@ -138,12 +134,9 @@
     "LAA": [
      "realistic",
      "allin"
-    ],
-    "SEA": [
-     "allin"
     ]
    },
-   "price": 39.2,
+   "price": 39.4,
    "years": 4
   },
   "641487": {
@@ -153,14 +146,54 @@
     "BOS": [
      "allin"
     ],
+    "CIN": [
+     "allin"
+    ],
     "CWS": [
      "allin"
+    ],
+    "MIA": [
+     "allin"
+    ]
+   },
+   "price": 15.7,
+   "years": 1
+  },
+  "608348": {
+   "name": "Carson Kelly",
+   "war": 1.0,
+   "picks": {
+    "CIN": [
+     "realistic"
+    ],
+    "LAA": [
+     "realistic"
+    ],
+    "SEA": [
+     "allin"
+    ],
+    "SF": [
+     "realistic"
+    ]
+   },
+   "price": 11.8,
+   "years": 2
+  },
+  "605540": {
+   "name": "Brandon Woodruff",
+   "war": 0.8,
+   "picks": {
+    "CIN": [
+     "realistic"
+    ],
+    "SEA": [
+     "realistic"
     ],
     "STL": [
      "allin"
     ]
    },
-   "price": 15.6,
+   "price": 13.8,
    "years": 1
   },
   "663757": {
@@ -183,23 +216,22 @@
    "price": 18.5,
    "years": 1
   },
-  "621493": {
-   "name": "Taylor Ward",
-   "war": 1.3,
+  "628452": {
+   "name": "Raisel Iglesias",
+   "war": 0.6,
    "picks": {
-    "CIN": [
+    "CLE": [
      "allin"
     ],
-    "KC": [
+    "CWS": [
      "allin"
     ],
-    "TOR": [
-     "realistic",
-     "allin"
+    "LAA": [
+     "realistic"
     ]
    },
-   "price": 16.0,
-   "years": 2
+   "price": 10.5,
+   "years": 1
   },
   "643446": {
    "name": "Jeff McNeil",
@@ -207,12 +239,9 @@
    "picks": {
     "COL": [
      "realistic"
-    ],
-    "HOU": [
-     "realistic"
     ]
    },
-   "price": 6.3,
+   "price": 6.1,
    "years": 1
   },
   "664023": {
@@ -232,19 +261,8 @@
      "allin"
     ]
    },
-   "price": 26.1,
+   "price": 26.2,
    "years": 2
-  },
-  "663616": {
-   "name": "Trevor Larnach",
-   "war": 0.7,
-   "picks": {
-    "COL": [
-     "allin"
-    ]
-   },
-   "price": 7.6,
-   "years": 1
   },
   "656794": {
    "name": "Sean Newcomb",
@@ -256,26 +274,6 @@
     "HOU": [
      "allin"
     ],
-    "NYY": [
-     "allin"
-    ],
-    "TEX": [
-     "allin"
-    ]
-   },
-   "price": 11.4,
-   "years": 2
-  },
-  "592866": {
-   "name": "Trevor Williams",
-   "war": 0.5,
-   "picks": {
-    "CWS": [
-     "allin"
-    ],
-    "MIA": [
-     "allin"
-    ],
     "STL": [
      "allin"
     ],
@@ -283,7 +281,36 @@
      "allin"
     ]
    },
-   "price": 10.1,
+   "price": 11.4,
+   "years": 2
+  },
+  "656427": {
+   "name": "Jack Flaherty",
+   "war": 1.1,
+   "picks": {
+    "DET": [
+     "allin"
+    ],
+    "STL": [
+     "allin"
+    ],
+    "TOR": [
+     "realistic",
+     "allin"
+    ]
+   },
+   "price": 20.1,
+   "years": 2
+  },
+  "663616": {
+   "name": "Trevor Larnach",
+   "war": 0.7,
+   "picks": {
+    "HOU": [
+     "realistic"
+    ]
+   },
+   "price": 7.4,
    "years": 1
   },
   "664040": {
@@ -303,87 +330,59 @@
      "allin"
     ]
    },
-   "price": 27.2,
+   "price": 27.3,
    "years": 3
   },
-  "608348": {
-   "name": "Carson Kelly",
-   "war": 1.0,
+  "543807": {
+   "name": "George Springer",
+   "war": 0.8,
    "picks": {
     "LAA": [
-     "realistic"
-    ],
-    "SF": [
-     "realistic"
-    ],
-    "WSH": [
      "allin"
-    ]
-   },
-   "price": 11.8,
-   "years": 2
-  },
-  "621111": {
-   "name": "Walker Buehler",
-   "war": 0.5,
-   "picks": {
-    "LAA": [
+    ],
+    "MIA": [
+     "allin"
+    ],
+    "MIL": [
+     "realistic"
+    ],
+    "PIT": [
      "realistic"
     ]
    },
-   "price": 11.3,
+   "price": 8.9,
    "years": 1
   },
   "650644": {
    "name": "Aaron Civale",
    "war": 0.5,
    "picks": {
-    "LAA": [
+    "LAD": [
+     "realistic",
      "allin"
     ],
-    "NYY": [
+    "MIL": [
      "allin"
     ],
     "SF": [
      "allin"
     ],
-    "TB": [
+    "TEX": [
      "allin"
     ]
    },
-   "price": 9.6,
+   "price": 9.4,
    "years": 1
   },
-  "543807": {
-   "name": "George Springer",
-   "war": 0.8,
+  "657656": {
+   "name": "Ramón Laureano",
+   "war": 0.6,
    "picks": {
-    "MIL": [
+    "PHI": [
      "realistic"
-    ],
-    "NYM": [
-     "allin"
-    ],
-    "PIT": [
-     "realistic"
-    ],
-    "TOR": [
-     "realistic",
-     "allin"
     ]
    },
-   "price": 8.6,
-   "years": 1
-  },
-  "605135": {
-   "name": "Chris Bassitt",
-   "war": 0.7,
-   "picks": {
-    "NYY": [
-     "allin"
-    ]
-   },
-   "price": 13.9,
+   "price": 5.6,
    "years": 1
   }
  },
@@ -395,10 +394,13 @@
     "ATH": [
      "allin"
     ],
-    "STL": [
+    "COL": [
      "allin"
     ],
-    "TOR": [
+    "SEA": [
+     "allin"
+    ],
+    "STL": [
      "allin"
     ]
    },
@@ -411,53 +413,20 @@
     "ATH": [
      "allin"
     ],
+    "ATL": [
+     "allin"
+    ],
     "HOU": [
-     "allin"
-    ],
-    "SEA": [
-     "allin"
-    ],
-    "TEX": [
      "allin"
     ]
    },
    "frm": "TB"
-  },
-  "665161": {
-   "name": "Jeremy Peña",
-   "war": 3.0,
-   "picks": {
-    "ATL": [
-     "allin"
-    ],
-    "DET": [
-     "realistic",
-     "allin"
-    ],
-    "KC": [
-     "realistic",
-     "allin"
-    ],
-    "MIN": [
-     "allin"
-    ]
-   },
-   "frm": "HOU"
   },
   "691023": {
    "name": "Jordan Walker",
    "war": 1.9,
    "picks": {
     "ATL": [
-     "allin"
-    ],
-    "NYM": [
-     "allin"
-    ],
-    "NYY": [
-     "allin"
-    ],
-    "PHI": [
      "allin"
     ]
    },
@@ -491,8 +460,7 @@
      "allin"
     ],
     "COL": [
-     "realistic",
-     "allin"
+     "realistic"
     ],
     "MIN": [
      "realistic"
@@ -503,21 +471,24 @@
    },
    "frm": "ATH"
   },
-  "683003": {
-   "name": "Jared Jones",
-   "war": 2.3,
+  "686613": {
+   "name": "Hunter Brown",
+   "war": 2.0,
    "picks": {
     "BAL": [
      "allin"
     ],
-    "SEA": [
+    "CWS": [
      "allin"
     ],
-    "TOR": [
+    "MIA": [
+     "allin"
+    ],
+    "PHI": [
      "allin"
     ]
    },
-   "frm": "PIT"
+   "frm": "HOU"
   },
   "669127": {
    "name": "Shea Langeliers",
@@ -528,6 +499,9 @@
     ],
     "CLE": [
      "realistic"
+    ],
+    "NYM": [
+     "allin"
     ],
     "PHI": [
      "realistic",
@@ -543,10 +517,10 @@
     "CHC": [
      "allin"
     ],
-    "KC": [
+    "DET": [
      "allin"
     ],
-    "WSH": [
+    "TB": [
      "allin"
     ]
    },
@@ -566,44 +540,47 @@
      "realistic",
      "allin"
     ],
-    "TB": [
+    "WSH": [
      "realistic",
      "allin"
     ]
    },
    "frm": "LAA"
   },
-  "671056": {
-   "name": "Iván Herrera",
-   "war": 2.6,
+  "672515": {
+   "name": "Gabriel Moreno",
+   "war": 3.5,
    "picks": {
     "CLE": [
      "allin"
     ],
-    "LAA": [
+    "CWS": [
      "allin"
     ],
-    "SF": [
+    "PIT": [
+     "allin"
+    ],
+    "TEX": [
      "allin"
     ]
    },
-   "frm": "STL"
+   "frm": "AZ"
   },
-  "670623": {
-   "name": "Isaac Paredes",
-   "war": 2.5,
+  "694384": {
+   "name": "Nolan Schanuel",
+   "war": 1.7,
    "picks": {
     "CLE": [
      "allin"
     ],
-    "STL": [
-     "allin"
+    "MIA": [
+     "realistic"
     ],
-    "WSH": [
+    "MIL": [
      "realistic"
     ]
    },
-   "frm": "HOU"
+   "frm": "LAA"
   },
   "669364": {
    "name": "Xavier Edwards",
@@ -612,13 +589,13 @@
     "COL": [
      "allin"
     ],
-    "DET": [
+    "LAD": [
      "allin"
     ],
     "MIN": [
      "allin"
     ],
-    "TB": [
+    "SEA": [
      "allin"
     ]
    },
@@ -637,39 +614,29 @@
     "STL": [
      "realistic"
     ],
-    "TOR": [
+    "TB": [
      "realistic"
     ]
    },
    "frm": "TEX"
   },
-  "672515": {
-   "name": "Gabriel Moreno",
-   "war": 3.5,
+  "665161": {
+   "name": "Jeremy Peña",
+   "war": 3.0,
    "picks": {
-    "CWS": [
+    "DET": [
+     "realistic",
      "allin"
     ],
-    "PIT": [
+    "KC": [
+     "realistic",
      "allin"
     ],
-    "TEX": [
+    "MIN": [
      "allin"
     ],
-    "WSH": [
-     "allin"
-    ]
-   },
-   "frm": "AZ"
-  },
-  "686613": {
-   "name": "Hunter Brown",
-   "war": 2.0,
-   "picks": {
-    "CWS": [
-     "allin"
-    ],
-    "MIA": [
+    "TOR": [
+     "realistic",
      "allin"
     ]
    },
@@ -703,9 +670,44 @@
     ],
     "LAA": [
      "allin"
+    ],
+    "TEX": [
+     "allin"
     ]
    },
    "frm": "MIA"
+  },
+  "683003": {
+   "name": "Jared Jones",
+   "war": 2.3,
+   "picks": {
+    "KC": [
+     "allin"
+    ],
+    "TOR": [
+     "allin"
+    ]
+   },
+   "frm": "PIT"
+  },
+  "671056": {
+   "name": "Iván Herrera",
+   "war": 2.6,
+   "picks": {
+    "LAA": [
+     "allin"
+    ],
+    "MIA": [
+     "allin"
+    ],
+    "SF": [
+     "allin"
+    ],
+    "TB": [
+     "allin"
+    ]
+   },
+   "frm": "STL"
   },
   "665833": {
    "name": "Oneil Cruz",
@@ -717,41 +719,24 @@
    },
    "frm": "PIT"
   },
-  "683083": {
-   "name": "Nasim Nuñez",
-   "war": 1.6,
+  "670623": {
+   "name": "Isaac Paredes",
+   "war": 2.5,
    "picks": {
-    "LAD": [
-     "allin"
-    ]
-   },
-   "frm": "WSH"
-  },
-  "694384": {
-   "name": "Nolan Schanuel",
-   "war": 1.7,
-   "picks": {
-    "MIA": [
-     "realistic"
-    ],
-    "MIL": [
-     "realistic"
-    ]
-   },
-   "frm": "LAA"
-  },
-  "677649": {
-   "name": "Ezequiel Duran",
-   "war": 1.8,
-   "picks": {
-    "MIA": [
-     "allin"
-    ],
     "MIL": [
      "allin"
+    ],
+    "NYY": [
+     "allin"
+    ],
+    "STL": [
+     "allin"
+    ],
+    "WSH": [
+     "allin"
     ]
    },
-   "frm": "TEX"
+   "frm": "HOU"
   },
   "686527": {
    "name": "Dominic Canzone",
@@ -763,5 +748,4600 @@
    },
    "frm": "SEA"
   }
- }
+ },
+ "teams": {
+  "alikawilliams": [
+   "ATH"
+  ],
+  "bradybasso": [
+   "ATH"
+  ],
+  "brentrooker": [
+   "ATH"
+  ],
+  "carloscortes": [
+   "ATH"
+  ],
+  "chrisroycroft": [
+   "ATH"
+  ],
+  "coleconn": [
+   "ATH"
+  ],
+  "darellhernaiz": [
+   "ATH"
+  ],
+  "denzelclarke": [
+   "ATH"
+  ],
+  "donovanwalton": [
+   "ATH"
+  ],
+  "drewrom": [
+   "ATH"
+  ],
+  "elvisalvarado": [
+   "ATH"
+  ],
+  "gagejump": [
+   "ATH"
+  ],
+  "gunnarhoglund": [
+   "ATH"
+  ],
+  "henrybolte": [
+   "ATH"
+  ],
+  "hoganharris": [
+   "ATH"
+  ],
+  "hunterbigge": [
+   "ATH"
+  ],
+  "jtginn": [
+   "ATH"
+  ],
+  "jackperkins": [
+   "ATH"
+  ],
+  "jacoblopez": [
+   "ATH"
+  ],
+  "jacobwilson": [
+   "ATH"
+  ],
+  "joshuakurodagrauer": [
+   "ATH"
+  ],
+  "justinsterner": [
+   "ATH"
+  ],
+  "kademorris": [
+   "ATH"
+  ],
+  "lawrencebutler": [
+   "ATH"
+  ],
+  "luismedina": [
+   "ATH"
+  ],
+  "luismorales": [
+   "ATH"
+  ],
+  "luisseverino": [
+   "ATH"
+  ],
+  "masonbarnett": [
+   "ATH"
+  ],
+  "maxmuncy": [
+   "ATH",
+   "LAD"
+  ],
+  "nateeaton": [
+   "ATH"
+  ],
+  "nickkurtz": [
+   "ATH"
+  ],
+  "raymondburgos": [
+   "ATH"
+  ],
+  "robertstock": [
+   "ATH"
+  ],
+  "scottblewett": [
+   "ATH"
+  ],
+  "sethjohnson": [
+   "ATH"
+  ],
+  "shealangeliers": [
+   "ATH"
+  ],
+  "tommywhite": [
+   "ATH"
+  ],
+  "tylersoderstrom": [
+   "ATH"
+  ],
+  "yaquirivera": [
+   "ATH"
+  ],
+  "zackgelof": [
+   "ATH"
+  ],
+  "akilbaddoo": [
+   "PIT"
+  ],
+  "antwonekelly": [
+   "PIT"
+  ],
+  "axielplaz": [
+   "PIT"
+  ],
+  "billycook": [
+   "PIT"
+  ],
+  "brandoneisert": [
+   "PIT"
+  ],
+  "braxtonashcraft": [
+   "PIT"
+  ],
+  "bryanreynolds": [
+   "PIT"
+  ],
+  "bubbachandler": [
+   "PIT"
+  ],
+  "carmenmlodzinski": [
+   "PIT"
+  ],
+  "connorwong": [
+   "PIT"
+  ],
+  "endyrodriguez": [
+   "PIT"
+  ],
+  "esmerlynvaldez": [
+   "PIT"
+  ],
+  "evansisk": [
+   "PIT"
+  ],
+  "hunterbarco": [
+   "PIT"
+  ],
+  "jackbrannigan": [
+   "PIT"
+  ],
+  "jacobgonzalez": [
+   "PIT"
+  ],
+  "jakemangum": [
+   "PIT"
+  ],
+  "jaredjones": [
+   "PIT"
+  ],
+  "jaredtriolo": [
+   "PIT"
+  ],
+  "jhostynxongarcia": [
+   "PIT"
+  ],
+  "khristiancurtis": [
+   "PIT"
+  ],
+  "konnorgriffin": [
+   "PIT"
+  ],
+  "lakebachar": [
+   "PIT"
+  ],
+  "lukeweaver": [
+   "PIT"
+  ],
+  "masonmontgomery": [
+   "PIT"
+  ],
+  "mitchjebb": [
+   "PIT"
+  ],
+  "mitchkeller": [
+   "PIT"
+  ],
+  "nickgonzales": [
+   "PIT"
+  ],
+  "nickyorke": [
+   "PIT"
+  ],
+  "oneilcruz": [
+   "PIT"
+  ],
+  "paulskenes": [
+   "PIT"
+  ],
+  "rafaelflores": [
+   "PIT"
+  ],
+  "ronnysimon": [
+   "PIT"
+  ],
+  "ryanohearn": [
+   "PIT"
+  ],
+  "spencerhorwitz": [
+   "PIT"
+  ],
+  "thomasharrington": [
+   "PIT"
+  ],
+  "timtawa": [
+   "PIT"
+  ],
+  "tylercallihan": [
+   "PIT"
+  ],
+  "wilberdotel": [
+   "PIT"
+  ],
+  "yohanramirez": [
+   "PIT"
+  ],
+  "bradgleyrodriguez": [
+   "SD"
+  ],
+  "bryanabreu": [
+   "SD"
+  ],
+  "bryanhoeing": [
+   "SD"
+  ],
+  "davidmorgan": [
+   "SD"
+  ],
+  "dustinharris": [
+   "SD"
+  ],
+  "ethansalas": [
+   "SD"
+  ],
+  "fernandotatis": [
+   "SD"
+  ],
+  "freddyfermin": [
+   "SD"
+  ],
+  "gageworkman": [
+   "SD"
+  ],
+  "gavinsheets": [
+   "SD"
+  ],
+  "hunterstratton": [
+   "SD"
+  ],
+  "iankoenig": [
+   "SD"
+  ],
+  "jacksonmerrill": [
+   "SD"
+  ],
+  "jakecronenworth": [
+   "SD"
+  ],
+  "jasebowen": [
+   "SD"
+  ],
+  "jeremiahestrada": [
+   "SD"
+  ],
+  "jhonybrito": [
+   "SD"
+  ],
+  "jojoromero": [
+   "SD"
+  ],
+  "joemusgrove": [
+   "SD"
+  ],
+  "kylehart": [
+   "SD"
+  ],
+  "luiscampusano": [
+   "SD"
+  ],
+  "luisgutierrez": [
+   "SD"
+  ],
+  "mannymachado": [
+   "SD"
+  ],
+  "masonmccoy": [
+   "SD"
+  ],
+  "masonmiller": [
+   "SD"
+  ],
+  "randyvasquez": [
+   "SD"
+  ],
+  "rodolfoduran": [
+   "SD"
+  ],
+  "ryanweiss": [
+   "SD"
+  ],
+  "samadtaylor": [
+   "SD"
+  ],
+  "sungmunsong": [
+   "SD"
+  ],
+  "tuckermusgrove": [
+   "SD"
+  ],
+  "wandyperalta": [
+   "SD"
+  ],
+  "willwagner": [
+   "SD"
+  ],
+  "xanderbogaerts": [
+   "SD"
+  ],
+  "yudarvish": [
+   "SD"
+  ],
+  "yukimatsui": [
+   "SD"
+  ],
+  "andresmunoz": [
+   "SEA"
+  ],
+  "brendandonovan": [
+   "SEA"
+  ],
+  "brennendavis": [
+   "SEA"
+  ],
+  "brockrodden": [
+   "SEA"
+  ],
+  "bryanwoo": [
+   "SEA"
+  ],
+  "calraleigh": [
+   "SEA"
+  ],
+  "carlosvargas": [
+   "SEA"
+  ],
+  "colewilcox": [
+   "SEA"
+  ],
+  "coleyoung": [
+   "SEA"
+  ],
+  "coltemerson": [
+   "SEA"
+  ],
+  "coopercriswell": [
+   "SEA"
+  ],
+  "dominiccanzone": [
+   "SEA"
+  ],
+  "eduardbazardo": [
+   "SEA"
+  ],
+  "emersonhancock": [
+   "SEA"
+  ],
+  "gabespeier": [
+   "SEA"
+  ],
+  "georgekirby": [
+   "SEA"
+  ],
+  "grantmccray": [
+   "SEA"
+  ],
+  "isaacmattson": [
+   "SEA"
+  ],
+  "jackanderson": [
+   "SEA"
+  ],
+  "jamesmcarthur": [
+   "SEA"
+  ],
+  "jhonnypereda": [
+   "SEA"
+  ],
+  "joshnaylor": [
+   "SEA"
+  ],
+  "juliorodriguez": [
+   "SEA"
+  ],
+  "kadeanderson": [
+   "SEA"
+  ],
+  "lazaromontes": [
+   "SEA"
+  ],
+  "leorivas": [
+   "SEA"
+  ],
+  "logangilbert": [
+   "SEA"
+  ],
+  "maikelgarcia": [
+   "SEA"
+  ],
+  "mattbrash": [
+   "SEA"
+  ],
+  "michaelarroyo": [
+   "SEA"
+  ],
+  "michaelrucker": [
+   "NYY"
+  ],
+  "michaeltoglia": [
+   "SEA"
+  ],
+  "nickdavila": [
+   "SEA"
+  ],
+  "robinsonortiz": [
+   "SEA"
+  ],
+  "ryanbliss": [
+   "SEA"
+  ],
+  "seranthonydominguez": [
+   "SEA"
+  ],
+  "troytaylor": [
+   "SEA"
+  ],
+  "williemaciver": [
+   "SEA"
+  ],
+  "adrianhouser": [
+   "SF"
+  ],
+  "anthonymolina": [
+   "SF"
+  ],
+  "bladetidwell": [
+   "SF"
+  ],
+  "bodavidson": [
+   "SF"
+  ],
+  "bryceeldridge": [
+   "SF"
+  ],
+  "camilodoval": [
+   "SF"
+  ],
+  "carsonseymour": [
+   "SF"
+  ],
+  "carsonwhisenhunt": [
+   "SF"
+  ],
+  "caseyschmitt": [
+   "SF"
+  ],
+  "cesarperdomo": [
+   "SF"
+  ],
+  "danielsusac": [
+   "SF"
+  ],
+  "drewcavanaugh": [
+   "SF"
+  ],
+  "drewgilbert": [
+   "SF"
+  ],
+  "dylansmith": [
+   "SF"
+  ],
+  "harrisonbader": [
+   "SF"
+  ],
+  "haydenbirdsong": [
+   "SF"
+  ],
+  "henrylalane": [
+   "SF"
+  ],
+  "jesusrodriguez": [
+   "SF"
+  ],
+  "joelpeguero": [
+   "SF"
+  ],
+  "jonahcox": [
+   "SF"
+  ],
+  "joshbostick": [
+   "SF"
+  ],
+  "junghoolee": [
+   "SF"
+  ],
+  "keatonwinn": [
+   "SF"
+  ],
+  "landenroupp": [
+   "SF"
+  ],
+  "loganwebb": [
+   "SF"
+  ],
+  "marcelomayer": [
+   "SF"
+  ],
+  "martygair": [
+   "SF"
+  ],
+  "mattchapman": [
+   "SF"
+  ],
+  "mattwilkinson": [
+   "SF"
+  ],
+  "miguelmendez": [
+   "SF"
+  ],
+  "rafaeldevers": [
+   "SF"
+  ],
+  "randyrodriguez": [
+   "SF"
+  ],
+  "samhentges": [
+   "SF"
+  ],
+  "scottbandura": [
+   "SF"
+  ],
+  "trentharris": [
+   "SF"
+  ],
+  "trevormcdonald": [
+   "SF"
+  ],
+  "turnerhill": [
+   "SF"
+  ],
+  "willyadames": [
+   "SF"
+  ],
+  "yuniormarte": [
+   "SF"
+  ],
+  "alecburleson": [
+   "STL"
+  ],
+  "andrepallante": [
+   "STL"
+  ],
+  "blazejordan": [
+   "STL"
+  ],
+  "bryantorres": [
+   "STL"
+  ],
+  "brycenmautz": [
+   "STL"
+  ],
+  "cadewinquest": [
+   "STL"
+  ],
+  "cesarprieto": [
+   "STL"
+  ],
+  "cooperhjerpe": [
+   "STL"
+  ],
+  "eduardorivera": [
+   "STL"
+  ],
+  "eversonpereira": [
+   "STL"
+  ],
+  "georgesoriano": [
+   "STL"
+  ],
+  "gordongraceffo": [
+   "STL"
+  ],
+  "griffincanning": [
+   "STL"
+  ],
+  "hancelrincon": [
+   "STL"
+  ],
+  "hunterdobbins": [
+   "STL"
+  ],
+  "ivanherrera": [
+   "STL"
+  ],
+  "jjwetherholt": [
+   "STL"
+  ],
+  "jacobodle": [
+   "STL"
+  ],
+  "jesusbaez": [
+   "STL"
+  ],
+  "jimmycrooks": [
+   "STL"
+  ],
+  "jordanwalker": [
+   "STL"
+  ],
+  "josefermin": [
+   "STL",
+   "LAA"
+  ],
+  "joshuabaez": [
+   "STL"
+  ],
+  "justinbruihl": [
+   "STL"
+  ],
+  "kyleleahy": [
+   "STL"
+  ],
+  "leobernal": [
+   "STL"
+  ],
+  "luisgastelum": [
+   "STL"
+  ],
+  "masynwinn": [
+   "STL"
+  ],
+  "mattsvanson": [
+   "STL"
+  ],
+  "matthewliberatore": [
+   "STL"
+  ],
+  "michaelmcgreevy": [
+   "STL"
+  ],
+  "nathanchurch": [
+   "STL"
+  ],
+  "pedropages": [
+   "STL"
+  ],
+  "quinnmathews": [
+   "STL"
+  ],
+  "richardfitts": [
+   "STL"
+  ],
+  "rileyobrien": [
+   "STL"
+  ],
+  "ryanfernandez": [
+   "STL"
+  ],
+  "tekoahroby": [
+   "STL"
+  ],
+  "thomassaggese": [
+   "STL"
+  ],
+  "victorscott": [
+   "STL"
+  ],
+  "alexcook": [
+   "TB"
+  ],
+  "alexanderalberto": [
+   "TB"
+  ],
+  "benwilliamson": [
+   "TB"
+  ],
+  "brodyhopkins": [
+   "TB"
+  ],
+  "bryanbaker": [
+   "TB"
+  ],
+  "cambooser": [
+   "TB"
+  ],
+  "carsonwilliams": [
+   "TB"
+  ],
+  "caseylegumina": [
+   "TB"
+  ],
+  "chandlersimpson": [
+   "TB"
+  ],
+  "christiankoss": [
+   "TB"
+  ],
+  "drewrasmussen": [
+   "TB"
+  ],
+  "edwinuceta": [
+   "TB"
+  ],
+  "garrettcleavinger": [
+   "TB"
+  ],
+  "griffinjax": [
+   "TB"
+  ],
+  "ianseymour": [
+   "TB"
+  ],
+  "jacksuwinski": [
+   "TB"
+  ],
+  "jacobmelton": [
+   "TB"
+  ],
+  "jadherareinamo": [
+   "TB"
+  ],
+  "joeboyle": [
+   "TB"
+  ],
+  "jonathanaranda": [
+   "TB"
+  ],
+  "jonnydeluca": [
+   "TB"
+  ],
+  "juniorcaminero": [
+   "TB"
+  ],
+  "kennypiper": [
+   "TB"
+  ],
+  "kevinkelly": [
+   "TB"
+  ],
+  "liamhicks": [
+   "TB"
+  ],
+  "manuelrodriguez": [
+   "TB"
+  ],
+  "masonenglert": [
+   "TB"
+  ],
+  "richiepalacios": [
+   "TB"
+  ],
+  "ryanpepiot": [
+   "TB"
+  ],
+  "ryanvilade": [
+   "TB"
+  ],
+  "shanemcclanahan": [
+   "TB"
+  ],
+  "stevenmatz": [
+   "TB"
+  ],
+  "taylorwalls": [
+   "TB"
+  ],
+  "tyjohnson": [
+   "TB"
+  ],
+  "tylerwells": [
+   "TB"
+  ],
+  "victormesa": [
+   "TB"
+  ],
+  "xavierisaac": [
+   "TB"
+  ],
+  "yandydiaz": [
+   "TB"
+  ],
+  "adammacko": [
+   "TEX"
+  ],
+  "aidancurry": [
+   "TEX"
+  ],
+  "alejandroosuna": [
+   "TEX"
+  ],
+  "benpeoples": [
+   "TEX"
+  ],
+  "brandonnimmo": [
+   "TEX"
+  ],
+  "camcauley": [
+   "TEX"
+  ],
+  "cedricmullins": [
+   "TEX"
+  ],
+  "chasesilseth": [
+   "TEX"
+  ],
+  "codybradford": [
+   "TEX"
+  ],
+  "codyfreeman": [
+   "TEX"
+  ],
+  "colewinn": [
+   "TEX"
+  ],
+  "coreyseager": [
+   "TEX"
+  ],
+  "dannyjansen": [
+   "TEX"
+  ],
+  "daviddavalillo": [
+   "TEX"
+  ],
+  "emilianoteodo": [
+   "TEX"
+  ],
+  "evancarter": [
+   "TEX"
+  ],
+  "ezequielduran": [
+   "TEX"
+  ],
+  "gavincollyer": [
+   "TEX"
+  ],
+  "haydenharris": [
+   "TEX"
+  ],
+  "jackleiter": [
+   "TEX"
+  ],
+  "jacoblatz": [
+   "TEX"
+  ],
+  "jacobdegrom": [
+   "TEX"
+  ],
+  "jakeburger": [
+   "TEX"
+  ],
+  "josecorniell": [
+   "TEX"
+  ],
+  "joshjung": [
+   "TEX"
+  ],
+  "joshwhite": [
+   "TEX"
+  ],
+  "justinfoscue": [
+   "TEX"
+  ],
+  "kumarrocker": [
+   "TEX"
+  ],
+  "leandrolopez": [
+   "TEX"
+  ],
+  "loganohoppe": [
+   "TEX"
+  ],
+  "lukeraley": [
+   "TEX"
+  ],
+  "mackenziegore": [
+   "TEX"
+  ],
+  "michelotanez": [
+   "TEX"
+  ],
+  "nathaneovaldi": [
+   "TEX"
+  ],
+  "peytongray": [
+   "TEX"
+  ],
+  "robbyahlstrom": [
+   "TEX"
+  ],
+  "robertgarcia": [
+   "TEX"
+  ],
+  "winstonsantos": [
+   "TEX"
+  ],
+  "wyattlangford": [
+   "TEX"
+  ],
+  "addisonbarger": [
+   "TOR"
+  ],
+  "adrianmorejon": [
+   "TOR"
+  ],
+  "alejandrokirk": [
+   "TOR"
+  ],
+  "andresgimenez": [
+   "TOR"
+  ],
+  "anthonysantander": [
+   "TOR"
+  ],
+  "bowdenfrancis": [
+   "TOR"
+  ],
+  "brandonvalenzuela": [
+   "TOR"
+  ],
+  "braydonfisher": [
+   "TOR"
+  ],
+  "brendancellucci": [
+   "TOR"
+  ],
+  "brendonlittle": [
+   "TOR"
+  ],
+  "brettbateman": [
+   "TOR"
+  ],
+  "chaddallas": [
+   "TOR"
+  ],
+  "charlesmcadoo": [
+   "TOR"
+  ],
+  "codyponce": [
+   "TOR"
+  ],
+  "danielguerra": [
+   "TOR"
+  ],
+  "dylancease": [
+   "TOR"
+  ],
+  "ernieclement": [
+   "TOR"
+  ],
+  "jakebloss": [
+   "TOR"
+  ],
+  "jazzchisholm": [
+   "TOR"
+  ],
+  "johnklein": [
+   "TOR"
+  ],
+  "jonatanclase": [
+   "TOR"
+  ],
+  "joseberrios": [
+   "TOR"
+  ],
+  "joserodriguez": [
+   "TOR"
+  ],
+  "josesoriano": [
+   "TOR"
+  ],
+  "joshsmith": [
+   "TOR"
+  ],
+  "kaimataira": [
+   "TOR"
+  ],
+  "kazumaokamoto": [
+   "TOR"
+  ],
+  "louisvarland": [
+   "TOR"
+  ],
+  "masonfluharty": [
+   "TOR"
+  ],
+  "nathanlukes": [
+   "TOR"
+  ],
+  "nolanperry": [
+   "TOR"
+  ],
+  "rjschreck": [
+   "TOR"
+  ],
+  "rickytiedemann": [
+   "TOR"
+  ],
+  "seankeys": [
+   "TOR"
+  ],
+  "spencerarrighetti": [
+   "TOR"
+  ],
+  "spencermiles": [
+   "TOR"
+  ],
+  "treyyesavage": [
+   "TOR"
+  ],
+  "tylerrogers": [
+   "TOR"
+  ],
+  "vladimirguerrero": [
+   "TOR"
+  ],
+  "yohendrickpinango": [
+   "TOR"
+  ],
+  "alanroden": [
+   "MIN"
+  ],
+  "andrewmorris": [
+   "MIN"
+  ],
+  "austinmartin": [
+   "MIN"
+  ],
+  "benross": [
+   "MIN"
+  ],
+  "bobbymiller": [
+   "MIN"
+  ],
+  "brookslee": [
+   "MIN"
+  ],
+  "byronbuxton": [
+   "MIN"
+  ],
+  "colesands": [
+   "MIN"
+  ],
+  "connorprielipp": [
+   "MIN"
+  ],
+  "davidfesta": [
+   "MIN"
+  ],
+  "deankremer": [
+   "MIN"
+  ],
+  "edmundososa": [
+   "MIN"
+  ],
+  "emmanuelrodriguez": [
+   "MIN"
+  ],
+  "gabrielgonzalez": [
+   "MIN"
+  ],
+  "garrettacton": [
+   "MIN"
+  ],
+  "hendrymendez": [
+   "MIN"
+  ],
+  "jeffhoffman": [
+   "MIN"
+  ],
+  "joeryan": [
+   "MIN"
+  ],
+  "kaelenculpepper": [
+   "MIN"
+  ],
+  "kendryrojas": [
+   "MIN"
+  ],
+  "kevinginkel": [
+   "MIN"
+  ],
+  "kodyclemens": [
+   "MIN"
+  ],
+  "kodyfunderburk": [
+   "MIN"
+  ],
+  "lukekeaschall": [
+   "MIN"
+  ],
+  "marcoraya": [
+   "MIN"
+  ],
+  "mickabel": [
+   "MIN"
+  ],
+  "mikeparedes": [
+   "MIN"
+  ],
+  "pablolopez": [
+   "MIN"
+  ],
+  "ryanfitzgerald": [
+   "MIN"
+  ],
+  "ryanjeffers": [
+   "MIN"
+  ],
+  "ryankreidler": [
+   "MIN"
+  ],
+  "sonnygray": [
+   "MIN"
+  ],
+  "tajbradley": [
+   "MIN"
+  ],
+  "tommynance": [
+   "MIN"
+  ],
+  "travisadams": [
+   "MIN"
+  ],
+  "victorcaratini": [
+   "MIN"
+  ],
+  "walkerjenkins": [
+   "MIN"
+  ],
+  "yoendrysgomez": [
+   "MIN"
+  ],
+  "zebbymatthews": [
+   "MIN"
+  ],
+  "aaronnola": [
+   "PHI"
+  ],
+  "alanrangel": [
+   "PHI"
+  ],
+  "alexmcfarlane": [
+   "PHI"
+  ],
+  "andrewpainter": [
+   "PHI"
+  ],
+  "bradkeller": [
+   "PHI"
+  ],
+  "brandonmarsh": [
+   "PHI"
+  ],
+  "bryanrincon": [
+   "PHI"
+  ],
+  "bryceharper": [
+   "PHI"
+  ],
+  "brysonstott": [
+   "PHI"
+  ],
+  "calebkilian": [
+   "PHI"
+  ],
+  "chaseshugart": [
+   "PHI"
+  ],
+  "colbythomas": [
+   "PHI"
+  ],
+  "cristophersanchez": [
+   "PHI"
+  ],
+  "derekhill": [
+   "PHI"
+  ],
+  "felixreyes": [
+   "PHI"
+  ],
+  "gabrielrincones": [
+   "PHI"
+  ],
+  "grantholman": [
+   "PHI"
+  ],
+  "jtrealmuto": [
+   "PHI"
+  ],
+  "jesusluzardo": [
+   "PHI"
+  ],
+  "jhoanduran": [
+   "PHI"
+  ],
+  "johanrojas": [
+   "PHI"
+  ],
+  "jonathanbowlan": [
+   "PHI"
+  ],
+  "jordanleasure": [
+   "PHI"
+  ],
+  "justincrawford": [
+   "PHI"
+  ],
+  "kameronmisner": [
+   "PHI"
+  ],
+  "kylebackhus": [
+   "PHI"
+  ],
+  "kyleschwarber": [
+   "PHI"
+  ],
+  "maxlazar": [
+   "PHI"
+  ],
+  "orionkerkering": [
+   "PHI"
+  ],
+  "ottokemp": [
+   "PHI"
+  ],
+  "rafaelmarchan": [
+   "PHI"
+  ],
+  "shaywhitcomb": [
+   "PHI"
+  ],
+  "tannerbanks": [
+   "PHI"
+  ],
+  "timmayza": [
+   "PHI"
+  ],
+  "treaturner": [
+   "PHI"
+  ],
+  "zackwheeler": [
+   "PHI"
+  ],
+  "ajsmithshawver": [
+   "ATL"
+  ],
+  "austinriley": [
+   "ATL"
+  ],
+  "blakeburkhalter": [
+   "ATL"
+  ],
+  "brettwisely": [
+   "ATL"
+  ],
+  "brewerhicklen": [
+   "ATL"
+  ],
+  "bryceelder": [
+   "ATL"
+  ],
+  "cameronfoster": [
+   "ATL"
+  ],
+  "cedricdegrandpre": [
+   "ATL"
+  ],
+  "chrissale": [
+   "ATL"
+  ],
+  "dannyyoung": [
+   "ATL"
+  ],
+  "davispolo": [
+   "ATL"
+  ],
+  "didierfuentes": [
+   "ATL"
+  ],
+  "drakebaldwin": [
+   "ATL"
+  ],
+  "dylandodd": [
+   "ATL"
+  ],
+  "dylanlee": [
+   "ATL"
+  ],
+  "evanphillips": [
+   "ATL"
+  ],
+  "grantholmes": [
+   "ATL"
+  ],
+  "hurstonwaldrep": [
+   "ATL"
+  ],
+  "ritchie": [
+   "ATL"
+  ],
+  "jimjarvis": [
+   "ATL"
+  ],
+  "joeywentz": [
+   "ATL"
+  ],
+  "josetena": [
+   "ATL"
+  ],
+  "juricksonprofar": [
+   "ATL"
+  ],
+  "mattolson": [
+   "ATL"
+  ],
+  "mauriciodubon": [
+   "ATL"
+  ],
+  "michaelharris": [
+   "ATL"
+  ],
+  "mikeyastrzemski": [
+   "ATL"
+  ],
+  "mitchellparker": [
+   "ATL"
+  ],
+  "owenmurphy": [
+   "ATL"
+  ],
+  "ozziealbies": [
+   "ATL"
+  ],
+  "raykerr": [
+   "ATL"
+  ],
+  "reynaldolopez": [
+   "ATL"
+  ],
+  "robertsuarez": [
+   "ATL"
+  ],
+  "ronaldacuna": [
+   "ATL"
+  ],
+  "seanmurphy": [
+   "ATL"
+  ],
+  "spencerschwellenbach": [
+   "ATL"
+  ],
+  "spencerstrider": [
+   "ATL"
+  ],
+  "tylermahle": [
+   "ATL"
+  ],
+  "tyleruberstine": [
+   "ATL"
+  ],
+  "victormederos": [
+   "ATL"
+  ],
+  "andrewbenintendi": [
+   "CWS"
+  ],
+  "anthonykay": [
+   "CWS"
+  ],
+  "bradenmontgomery": [
+   "CWS"
+  ],
+  "brentondoyle": [
+   "CWS"
+  ],
+  "brooksbaldwin": [
+   "CWS"
+  ],
+  "bryanhudson": [
+   "CWS"
+  ],
+  "chasemeidroth": [
+   "CWS"
+  ],
+  "chrismurphy": [
+   "CWS"
+  ],
+  "colsonmontgomery": [
+   "CWS"
+  ],
+  "davidsandlin": [
+   "CWS"
+  ],
+  "drewromo": [
+   "CWS"
+  ],
+  "drewthorpe": [
+   "CWS"
+  ],
+  "dustinmay": [
+   "CWS"
+  ],
+  "edgarquero": [
+   "CWS"
+  ],
+  "grahampauley": [
+   "CWS"
+  ],
+  "granttaylor": [
+   "CWS"
+  ],
+  "hagensmith": [
+   "CWS"
+  ],
+  "huascarbrazoban": [
+   "CWS"
+  ],
+  "jadenwoods": [
+   "CWS"
+  ],
+  "jonathancannon": [
+   "CWS"
+  ],
+  "jordanhicks": [
+   "CWS"
+  ],
+  "kyleteel": [
+   "CWS"
+  ],
+  "luisangelacuna": [
+   "CWS"
+  ],
+  "miguelvargas": [
+   "CWS"
+  ],
+  "mikevasil": [
+   "CWS"
+  ],
+  "munetakamurakami": [
+   "CWS"
+  ],
+  "nickmartinez": [
+   "CWS"
+  ],
+  "noahschultz": [
+   "CWS"
+  ],
+  "prelanderberroa": [
+   "CWS"
+  ],
+  "samantonacci": [
+   "CWS"
+  ],
+  "seanburke": [
+   "CWS"
+  ],
+  "seansullivan": [
+   "CWS"
+  ],
+  "shanesmith": [
+   "CWS"
+  ],
+  "tannermcdougal": [
+   "CWS"
+  ],
+  "tannermurray": [
+   "CWS"
+  ],
+  "tristanpeters": [
+   "CWS"
+  ],
+  "tylerdavis": [
+   "CWS"
+  ],
+  "tylerschweitzer": [
+   "CWS"
+  ],
+  "tyronetaylor": [
+   "CWS"
+  ],
+  "williambergolla": [
+   "CWS"
+  ],
+  "adammazur": [
+   "MIA"
+  ],
+  "agustinramirez": [
+   "MIA"
+  ],
+  "andrewnardi": [
+   "MIA"
+  ],
+  "anthonybender": [
+   "MIA"
+  ],
+  "brandanbidois": [
+   "MIA"
+  ],
+  "brandonwhite": [
+   "MIA"
+  ],
+  "cadegibson": [
+   "MIA"
+  ],
+  "calvinfaucher": [
+   "MIA"
+  ],
+  "cameronweston": [
+   "MIA"
+  ],
+  "daxfulton": [
+   "MIA"
+  ],
+  "deyvisondelossantos": [
+   "MIA"
+  ],
+  "eliazardishmey": [
+   "MIA"
+  ],
+  "esteuryruiz": [
+   "MIA"
+  ],
+  "euryperez": [
+   "MIA"
+  ],
+  "garysanchez": [
+   "MIA"
+  ],
+  "griffinconine": [
+   "MIA"
+  ],
+  "heribertohernandez": [
+   "MIA"
+  ],
+  "jacebeck": [
+   "MIA"
+  ],
+  "jackralston": [
+   "MIA"
+  ],
+  "jakobmarsee": [
+   "MIA"
+  ],
+  "jansonjunk": [
+   "MIA"
+  ],
+  "jaredserna": [
+   "MIA"
+  ],
+  "javiersanoja": [
+   "MIA"
+  ],
+  "joemack": [
+   "MIA"
+  ],
+  "joshekness": [
+   "MIA"
+  ],
+  "juanmatheus": [
+   "MIA"
+  ],
+  "kylestowers": [
+   "MIA"
+  ],
+  "maxmeyer": [
+   "MIA"
+  ],
+  "maximoacosta": [
+   "MIA"
+  ],
+  "michaelpetersen": [
+   "MIA"
+  ],
+  "ottolopez": [
+   "MIA"
+  ],
+  "owencaissie": [
+   "MIA"
+  ],
+  "robbysnelling": [
+   "MIA"
+  ],
+  "ronnyhenriquez": [
+   "MIA"
+  ],
+  "ryangusto": [
+   "MIA"
+  ],
+  "sandyalcantara": [
+   "MIA"
+  ],
+  "tylerphillips": [
+   "MIA"
+  ],
+  "victorvodnik": [
+   "MIA"
+  ],
+  "williamkempner": [
+   "MIA"
+  ],
+  "xavieredwards": [
+   "MIA"
+  ],
+  "aaronjudge": [
+   "NYY"
+  ],
+  "alisanchez": [
+   "NYY"
+  ],
+  "angelchivilli": [
+   "NYY"
+  ],
+  "anthonyvolpe": [
+   "NYY"
+  ],
+  "austinwells": [
+   "NYY"
+  ],
+  "benrice": [
+   "NYY"
+  ],
+  "bradleyhanner": [
+   "NYY"
+  ],
+  "brendanbeck": [
+   "NYY"
+  ],
+  "brentheadrick": [
+   "NYY"
+  ],
+  "brentsuter": [
+   "NYY"
+  ],
+  "camschlittler": [
+   "NYY"
+  ],
+  "carloslagrange": [
+   "NYY"
+  ],
+  "carlosrodon": [
+   "NYY"
+  ],
+  "clarkeschmidt": [
+   "NYY"
+  ],
+  "codybellinger": [
+   "NYY"
+  ],
+  "davidbednar": [
+   "NYY"
+  ],
+  "elmerrodriguez": [
+   "NYY"
+  ],
+  "garrettmartin": [
+   "NYY"
+  ],
+  "georgelombard": [
+   "NYY"
+  ],
+  "gerritcole": [
+   "NYY"
+  ],
+  "giancarlostanton": [
+   "NYY"
+  ],
+  "heliotramos": [
+   "NYY"
+  ],
+  "jcescarra": [
+   "NYY"
+  ],
+  "jassondominguez": [
+   "NYY"
+  ],
+  "jonathanloaisiga": [
+   "NYY"
+  ],
+  "josecaballero": [
+   "SEA"
+  ],
+  "kervincastro": [
+   "NYY"
+  ],
+  "kylecarr": [
+   "NYY"
+  ],
+  "luisgarcia": [
+   "NYY"
+  ],
+  "marcoluciano": [
+   "NYY"
+  ],
+  "maxfried": [
+   "NYY"
+  ],
+  "maxschuemann": [
+   "NYY"
+  ],
+  "philipabner": [
+   "NYY"
+  ],
+  "ryanmcmahon": [
+   "NYY"
+  ],
+  "ryanweathers": [
+   "NYY"
+  ],
+  "spencerjones": [
+   "NYY"
+  ],
+  "timhill": [
+   "NYY"
+  ],
+  "willwarren": [
+   "NYY"
+  ],
+  "yerrydelossantos": [
+   "NYY"
+  ],
+  "aaronashby": [
+   "MIL"
+  ],
+  "abneruribe": [
+   "MIL"
+  ],
+  "andrewvaughn": [
+   "MIL"
+  ],
+  "angelzerpa": [
+   "MIL"
+  ],
+  "antoniosenzatela": [
+   "MIL"
+  ],
+  "bonaylor": [
+   "MIL"
+  ],
+  "brandonlockridge": [
+   "MIL"
+  ],
+  "brandonsproat": [
+   "MIL"
+  ],
+  "brianfitzpatrick": [
+   "MIL"
+  ],
+  "briceturang": [
+   "MIL"
+  ],
+  "cameronwagoner": [
+   "MIL"
+  ],
+  "chadpatrick": [
+   "MIL"
+  ],
+  "christianyelich": [
+   "MIL"
+  ],
+  "colemancrow": [
+   "MIL"
+  ],
+  "coltongordon": [
+   "MIL"
+  ],
+  "cooperpratt": [
+   "MIL"
+  ],
+  "dlhall": [
+   "MIL"
+  ],
+  "davidhamilton": [
+   "MIL"
+  ],
+  "dylanorae": [
+   "MIL"
+  ],
+  "garrettmitchell": [
+   "MIL"
+  ],
+  "garrettstallings": [
+   "MIL"
+  ],
+  "grantanderson": [
+   "MIL"
+  ],
+  "jacksonchourio": [
+   "MIL"
+  ],
+  "jacobmisiorowski": [
+   "MIL"
+  ],
+  "jefersonquero": [
+   "MIL"
+  ],
+  "jettwilliams": [
+   "MIL"
+  ],
+  "joeyortiz": [
+   "MIL"
+  ],
+  "kyleharrison": [
+   "MIL"
+  ],
+  "loganhenderson": [
+   "MIL"
+  ],
+  "luislara": [
+   "MIL"
+  ],
+  "lukeadams": [
+   "MIL"
+  ],
+  "matthewwood": [
+   "MIL"
+  ],
+  "quinnpriester": [
+   "MIL"
+  ],
+  "robertgasser": [
+   "MIL"
+  ],
+  "ryanwalker": [
+   "MIL"
+  ],
+  "salfrelick": [
+   "MIL"
+  ],
+  "shanedrohan": [
+   "MIL"
+  ],
+  "tatekuehner": [
+   "MIL"
+  ],
+  "trevormegill": [
+   "MIL"
+  ],
+  "williamcontreras": [
+   "MIL"
+  ],
+  "benjoyce": [
+   "LAA"
+  ],
+  "blakeweiman": [
+   "LAA"
+  ],
+  "bryceteodosio": [
+   "LAA"
+  ],
+  "cadendana": [
+   "LAA"
+  ],
+  "christianmoore": [
+   "LAA"
+  ],
+  "denzerguzman": [
+   "LAA"
+  ],
+  "georgeklassen": [
+   "LAA"
+  ],
+  "graysonrodriguez": [
+   "LAA"
+  ],
+  "gustavocampero": [
+   "LAA"
+  ],
+  "jacejung": [
+   "LAA"
+  ],
+  "jackkochanowicz": [
+   "LAA"
+  ],
+  "josesiri": [
+   "LAA"
+  ],
+  "joshlowe": [
+   "LAA"
+  ],
+  "loganporter": [
+   "LAA"
+  ],
+  "lukemurphy": [
+   "LAA"
+  ],
+  "miketrout": [
+   "LAA"
+  ],
+  "mitchfarris": [
+   "LAA"
+  ],
+  "moisesballesteros": [
+   "LAA"
+  ],
+  "nachoalvarez": [
+   "LAA"
+  ],
+  "nelsonrada": [
+   "LAA"
+  ],
+  "nicolopinazzi": [
+   "LAA"
+  ],
+  "nolanschanuel": [
+   "LAA"
+  ],
+  "oswaldperaza": [
+   "LAA"
+  ],
+  "raudirodriguez": [
+   "LAA"
+  ],
+  "reiddetmers": [
+   "LAA"
+  ],
+  "ryanjohnson": [
+   "LAA"
+  ],
+  "ryanwatson": [
+   "LAA"
+  ],
+  "samaldegheri": [
+   "LAA"
+  ],
+  "sambachman": [
+   "LAA"
+  ],
+  "samynatera": [
+   "LAA"
+  ],
+  "taylersaucedo": [
+   "LAA"
+  ],
+  "trevormartin": [
+   "LAA"
+  ],
+  "tylerheineman": [
+   "LAA"
+  ],
+  "vaughngrissom": [
+   "LAA"
+  ],
+  "wademeckler": [
+   "LAA"
+  ],
+  "walberturena": [
+   "LAA"
+  ],
+  "yuseikikuchi": [
+   "LAA"
+  ],
+  "zachneto": [
+   "LAA"
+  ],
+  "adriandelcastillo": [
+   "AZ"
+  ],
+  "ashtonizzi": [
+   "AZ"
+  ],
+  "brandonpfaadt": [
+   "AZ"
+  ],
+  "brandyngarcia": [
+   "AZ"
+  ],
+  "corbinburnes": [
+   "AZ"
+  ],
+  "corbincarroll": [
+   "AZ"
+  ],
+  "cristianmena": [
+   "AZ"
+  ],
+  "cristofertorin": [
+   "AZ"
+  ],
+  "demetriocrisantes": [
+   "AZ"
+  ],
+  "dreyjameson": [
+   "AZ"
+  ],
+  "druwjones": [
+   "AZ"
+  ],
+  "dylanray": [
+   "AZ"
+  ],
+  "eduardorodriguez": [
+   "AZ"
+  ],
+  "gabrielmoreno": [
+   "AZ"
+  ],
+  "geraldoperdomo": [
+   "AZ"
+  ],
+  "gerardocarrillo": [
+   "AZ"
+  ],
+  "henrydavis": [
+   "AZ"
+  ],
+  "johanoviedo": [
+   "AZ"
+  ],
+  "jordanlawlar": [
+   "AZ"
+  ],
+  "josecabrera": [
+   "AZ"
+  ],
+  "josefernandez": [
+   "AZ"
+  ],
+  "juanburgos": [
+   "AZ"
+  ],
+  "juanmorillo": [
+   "AZ"
+  ],
+  "justinmartinez": [
+   "AZ"
+  ],
+  "kadestrowd": [
+   "AZ"
+  ],
+  "ketelmarte": [
+   "AZ"
+  ],
+  "kohldrake": [
+   "AZ"
+  ],
+  "konatakahashi": [
+   "AZ"
+  ],
+  "larsnootbaar": [
+   "AZ"
+  ],
+  "lujamesgroover": [
+   "AZ"
+  ],
+  "merrillkelly": [
+   "AZ"
+  ],
+  "mitchbratt": [
+   "AZ"
+  ],
+  "nolanarenado": [
+   "AZ"
+  ],
+  "ryanwaldschmidt": [
+   "AZ"
+  ],
+  "rynenelson": [
+   "AZ"
+  ],
+  "spencergiesting": [
+   "AZ"
+  ],
+  "tommytroy": [
+   "AZ"
+  ],
+  "wellingtonaracena": [
+   "AZ"
+  ],
+  "alexhoppe": [
+   "BAL"
+  ],
+  "anthonynunez": [
+   "BAL"
+  ],
+  "aronestrada": [
+   "BAL"
+  ],
+  "blazealexander": [
+   "BAL"
+  ],
+  "brandonyoung": [
+   "BAL"
+  ],
+  "braxtonbragg": [
+   "BAL"
+  ],
+  "cadepovich": [
+   "BAL"
+  ],
+  "camsanders": [
+   "BAL"
+  ],
+  "carlosnarvaez": [
+   "BAL"
+  ],
+  "christianencarnacionstrand": [
+   "BAL"
+  ],
+  "christianfranklin": [
+   "BAL"
+  ],
+  "cobymayo": [
+   "BAL"
+  ],
+  "coltoncowser": [
+   "BAL"
+  ],
+  "dylanbeavers": [
+   "BAL"
+  ],
+  "enriquebradfield": [
+   "BAL"
+  ],
+  "felixbautista": [
+   "BAL"
+  ],
+  "freddyperalta": [
+   "BAL"
+  ],
+  "grantwolfram": [
+   "BAL"
+  ],
+  "gunnarhenderson": [
+   "BAL"
+  ],
+  "jacksonholliday": [
+   "BAL"
+  ],
+  "jeremiahjackson": [
+   "BAL"
+  ],
+  "jordanwestburg": [
+   "BAL"
+  ],
+  "joshwalker": [
+   "BAL"
+  ],
+  "kylebradish": [
+   "BAL"
+  ],
+  "leviwells": [
+   "BAL"
+  ],
+  "luisdeleon": [
+   "BAL"
+  ],
+  "luisrobert": [
+   "BAL"
+  ],
+  "michaelforret": [
+   "BAL"
+  ],
+  "nestorgerman": [
+   "BAL"
+  ],
+  "patrickreilly": [
+   "BAL"
+  ],
+  "petealonso": [
+   "BAL"
+  ],
+  "reedtrimble": [
+   "BAL"
+  ],
+  "ricogarcia": [
+   "BAL"
+  ],
+  "ryanhelsley": [
+   "BAL"
+  ],
+  "samuelbasallo": [
+   "BAL"
+  ],
+  "shanebaz": [
+   "BAL"
+  ],
+  "treygibson": [
+   "BAL"
+  ],
+  "tyleroneill": [
+   "BAL"
+  ],
+  "yaramilhiraldo": [
+   "BAL"
+  ],
+  "yenniercano": [
+   "BAL"
+  ],
+  "adleyrutschman": [
+   "BOS"
+  ],
+  "alecgamboa": [
+   "BOS"
+  ],
+  "andruwmonasterio": [
+   "BOS"
+  ],
+  "anthonyseigler": [
+   "BOS"
+  ],
+  "aroldischapman": [
+   "BOS"
+  ],
+  "brayanbello": [
+   "BOS"
+  ],
+  "calebdurbin": [
+   "BOS"
+  ],
+  "ceddannerafaela": [
+   "BOS"
+  ],
+  "curtismead": [
+   "BOS"
+  ],
+  "eliwhite": [
+   "BOS"
+  ],
+  "erikmiller": [
+   "BOS"
+  ],
+  "garrettcrochet": [
+   "BOS"
+  ],
+  "garrettwhitlock": [
+   "BOS"
+  ],
+  "gregweissert": [
+   "BOS"
+  ],
+  "jahmaijones": [
+   "BOS"
+  ],
+  "jakebauers": [
+   "BOS"
+  ],
+  "jakebennett": [
+   "BOS"
+  ],
+  "jarrenduran": [
+   "BOS"
+  ],
+  "jedixsonpaez": [
+   "BOS"
+  ],
+  "jovanimoran": [
+   "BOS"
+  ],
+  "justinslaten": [
+   "BOS"
+  ],
+  "kristiancampbell": [
+   "BOS"
+  ],
+  "kuttercrawford": [
+   "BOS"
+  ],
+  "masatakayoshida": [
+   "BOS"
+  ],
+  "mickeygasper": [
+   "BOS"
+  ],
+  "nickfortes": [
+   "BOS"
+  ],
+  "nicksogard": [
+   "BOS"
+  ],
+  "paytontolle": [
+   "BOS"
+  ],
+  "rangersuarez": [
+   "BOS"
+  ],
+  "romananthony": [
+   "BOS"
+  ],
+  "romygonzalez": [
+   "BOS"
+  ],
+  "tannerhouck": [
+   "BOS"
+  ],
+  "trevorstory": [
+   "BOS"
+  ],
+  "tristoncasas": [
+   "BOS"
+  ],
+  "tylersamaniego": [
+   "BOS"
+  ],
+  "tyronguerrero": [
+   "BOS"
+  ],
+  "willsoncontreras": [
+   "BOS"
+  ],
+  "wilyerabreu": [
+   "BOS"
+  ],
+  "wyattolds": [
+   "BOS"
+  ],
+  "alexbregman": [
+   "CHC"
+  ],
+  "bjmurray": [
+   "CHC"
+  ],
+  "benbrown": [
+   "CHC"
+  ],
+  "braxtongarrett": [
+   "CHC"
+  ],
+  "braxtonroxby": [
+   "CHC"
+  ],
+  "brodymccullough": [
+   "CHC"
+  ],
+  "cadehorton": [
+   "CHC"
+  ],
+  "chaycemcdermott": [
+   "CHC"
+  ],
+  "danielpalencia": [
+   "CHC"
+  ],
+  "dansbyswanson": [
+   "CHC"
+  ],
+  "edwardcabrera": [
+   "CHC"
+  ],
+  "ericorze": [
+   "CHC"
+  ],
+  "gavinhollowell": [
+   "CHC"
+  ],
+  "jacobwebb": [
+   "CHC"
+  ],
+  "jamestriantos": [
+   "CHC"
+  ],
+  "javierassad": [
+   "CHC"
+  ],
+  "jaxonwiggins": [
+   "CHC"
+  ],
+  "jaydenmurray": [
+   "CHC"
+  ],
+  "joeybart": [
+   "CHC"
+  ],
+  "jordanwicks": [
+   "CHC"
+  ],
+  "julianaguiar": [
+   "CHC"
+  ],
+  "justindean": [
+   "CHC"
+  ],
+  "justinsteele": [
+   "CHC"
+  ],
+  "kevinalcantara": [
+   "CHC"
+  ],
+  "mattshaw": [
+   "CHC"
+  ],
+  "michaelbusch": [
+   "CHC"
+  ],
+  "miguelamaya": [
+   "CHC"
+  ],
+  "nicohoerner": [
+   "CHC"
+  ],
+  "pedroramirez": [
+   "CHC"
+  ],
+  "petecrowarmstrong": [
+   "CHC"
+  ],
+  "philmaton": [
+   "CHC"
+  ],
+  "porterhodge": [
+   "CHC"
+  ],
+  "rileymartin": [
+   "CHC"
+  ],
+  "ryanrolison": [
+   "CHC"
+  ],
+  "ryanzeferjahn": [
+   "CHC"
+  ],
+  "shelbymiller": [
+   "CHC"
+  ],
+  "teruakisato": [
+   "CHC"
+  ],
+  "trevorrogers": [
+   "CHC"
+  ],
+  "tylerferguson": [
+   "CHC"
+  ],
+  "andrewabbott": [
+   "CIN"
+  ],
+  "blakedunn": [
+   "CIN"
+  ],
+  "brandonwilliamson": [
+   "CIN"
+  ],
+  "carlosjorge": [
+   "CIN"
+  ],
+  "carsonspiers": [
+   "CIN"
+  ],
+  "cartergraham": [
+   "CIN"
+  ],
+  "chaseburns": [
+   "CIN"
+  ],
+  "chasepetty": [
+   "CIN"
+  ],
+  "chasesolesky": [
+   "CIN"
+  ],
+  "connorphillips": [
+   "CIN"
+  ],
+  "danemyers": [
+   "CIN"
+  ],
+  "duncandavitt": [
+   "CIN"
+  ],
+  "edwinarroyo": [
+   "CIN"
+  ],
+  "ellydelacruz": [
+   "CIN"
+  ],
+  "grahamashcraft": [
+   "CIN"
+  ],
+  "hectorrodriguez": [
+   "CIN"
+  ],
+  "huntergreene": [
+   "CIN"
+  ],
+  "jjbleday": [
+   "CIN"
+  ],
+  "josefranco": [
+   "CIN"
+  ],
+  "josetrevino": [
+   "CIN"
+  ],
+  "juanbrito": [
+   "CIN"
+  ],
+  "juliangarcia": [
+   "CIN"
+  ],
+  "kebryanhayes": [
+   "CIN"
+  ],
+  "luismey": [
+   "CIN"
+  ],
+  "mattmclain": [
+   "CIN"
+  ],
+  "nicklodolo": [
+   "CIN"
+  ],
+  "noelvimarte": [
+   "CIN"
+  ],
+  "oswaldocabrera": [
+   "CIN"
+  ],
+  "paxtonschultz": [
+   "CIN"
+  ],
+  "rhettlowder": [
+   "CIN"
+  ],
+  "salstewart": [
+   "CIN"
+  ],
+  "spencersteer": [
+   "CIN"
+  ],
+  "tejayantone": [
+   "CIN"
+  ],
+  "tonysantillan": [
+   "CIN"
+  ],
+  "tylerstephenson": [
+   "CIN"
+  ],
+  "willbanfield": [
+   "CIN"
+  ],
+  "zachmaxwell": [
+   "CIN"
+  ],
+  "zachmccambley": [
+   "CIN"
+  ],
+  "andrewwalters": [
+   "CLE"
+  ],
+  "angelgenao": [
+   "CLE"
+  ],
+  "angelmartinez": [
+   "CLE"
+  ],
+  "austinpeterson": [
+   "CLE"
+  ],
+  "blakeperkins": [
+   "CLE"
+  ],
+  "brayanrocchio": [
+   "CLE"
+  ],
+  "cjkayfus": [
+   "CLE"
+  ],
+  "cadesmith": [
+   "CLE"
+  ],
+  "chasedelauter": [
+   "CLE"
+  ],
+  "colinholderman": [
+   "CLE"
+  ],
+  "cooperingle": [
+   "CLE"
+  ],
+  "craigyoho": [
+   "CLE"
+  ],
+  "danielespino": [
+   "CLE"
+  ],
+  "danielschneemann": [
+   "CLE"
+  ],
+  "eriksabrowski": [
+   "CLE"
+  ],
+  "fostergriffin": [
+   "CLE"
+  ],
+  "francoaleman": [
+   "CLE"
+  ],
+  "gavinwilliams": [
+   "CLE"
+  ],
+  "huntergaddis": [
+   "CLE"
+  ],
+  "jaisonchourio": [
+   "CLE"
+  ],
+  "joadell": [
+   "CLE"
+  ],
+  "joeycantillo": [
+   "CLE"
+  ],
+  "joseramirez": [
+   "CLE"
+  ],
+  "justincampbell": [
+   "CLE"
+  ],
+  "kahlilwatson": [
+   "CLE"
+  ],
+  "kodyhuff": [
+   "CLE"
+  ],
+  "krisbubic": [
+   "CLE"
+  ],
+  "kylemanzardo": [
+   "CLE"
+  ],
+  "loganallen": [
+   "CLE"
+  ],
+  "mattfesta": [
+   "CLE"
+  ],
+  "milantolentino": [
+   "CLE"
+  ],
+  "parkermessick": [
+   "CLE"
+  ],
+  "patrickbailey": [
+   "CLE"
+  ],
+  "peteyhalpin": [
+   "CLE"
+  ],
+  "sladececconi": [
+   "CLE"
+  ],
+  "stevenkwan": [
+   "CLE"
+  ],
+  "tannerbibee": [
+   "CLE"
+  ],
+  "timherrin": [
+   "CLE"
+  ],
+  "travisbazzana": [
+   "CLE"
+  ],
+  "yormangomez": [
+   "CLE"
+  ],
+  "adaelamador": [
+   "COL"
+  ],
+  "blascastano": [
+   "COL"
+  ],
+  "braxtonfulford": [
+   "COL"
+  ],
+  "brennanbernardino": [
+   "COL"
+  ],
+  "brettsullivan": [
+   "COL"
+  ],
+  "bryantbetancourt": [
+   "COL"
+  ],
+  "chasedollander": [
+   "COL"
+  ],
+  "chaselee": [
+   "COL"
+  ],
+  "colecarrigg": [
+   "COL"
+  ],
+  "connornorby": [
+   "COL"
+  ],
+  "davidpeterson": [
+   "COL"
+  ],
+  "davismartin": [
+   "COL"
+  ],
+  "ezequieltovar": [
+   "COL"
+  ],
+  "gabrielhughes": [
+   "COL"
+  ],
+  "huntergoodman": [
+   "COL"
+  ],
+  "jackmahoney": [
+   "COL"
+  ],
+  "jacksoncox": [
+   "COL"
+  ],
+  "jadenhill": [
+   "COL"
+  ],
+  "jakemccarthy": [
+   "COL"
+  ],
+  "jordanbeck": [
+   "COL"
+  ],
+  "juanmejia": [
+   "COL"
+  ],
+  "krisbryant": [
+   "COL"
+  ],
+  "kylekarros": [
+   "COL"
+  ],
+  "luiscastillo": [
+   "COL"
+  ],
+  "markmanfredi": [
+   "COL"
+  ],
+  "masonadams": [
+   "COL"
+  ],
+  "mccadebrown": [
+   "COL"
+  ],
+  "mickeymoniak": [
+   "COL"
+  ],
+  "nickfrasso": [
+   "COL"
+  ],
+  "patricksandoval": [
+   "COL"
+  ],
+  "ryanfeltner": [
+   "COL"
+  ],
+  "ryanritter": [
+   "COL"
+  ],
+  "sterlinthompson": [
+   "COL"
+  ],
+  "tjrumfield": [
+   "COL"
+  ],
+  "tannergordon": [
+   "COL"
+  ],
+  "troyjohnston": [
+   "COL"
+  ],
+  "welintonherrera": [
+   "COL"
+  ],
+  "willicastro": [
+   "COL"
+  ],
+  "zacveen": [
+   "COL"
+  ],
+  "zachagnos": [
+   "COL"
+  ],
+  "andrewsears": [
+   "DET"
+  ],
+  "benmalgeri": [
+   "DET"
+  ],
+  "branthurter": [
+   "DET"
+  ],
+  "brenanhanifee": [
+   "DET"
+  ],
+  "brettcallahan": [
+   "DET"
+  ],
+  "coltkeith": [
+   "DET"
+  ],
+  "dillondingler": [
+   "DET"
+  ],
+  "drewanderson": [
+   "DET"
+  ],
+  "drewsommers": [
+   "DET"
+  ],
+  "eduardovalencia": [
+   "DET"
+  ],
+  "emiliopagan": [
+   "DET"
+  ],
+  "enmanueldejesus": [
+   "DET"
+  ],
+  "frambervaldez": [
+   "DET"
+  ],
+  "haseongkim": [
+   "DET"
+  ],
+  "haoyulee": [
+   "DET"
+  ],
+  "jacksonjobe": [
+   "DET"
+  ],
+  "jacobwaguespack": [
+   "DET"
+  ],
+  "javierbaez": [
+   "DET"
+  ],
+  "johnpeck": [
+   "DET"
+  ],
+  "josuebriceno": [
+   "DET"
+  ],
+  "keidermontero": [
+   "DET"
+  ],
+  "kerrycarpenter": [
+   "DET"
+  ],
+  "kevinmcgonigle": [
+   "DET"
+  ],
+  "kylefinnegan": [
+   "DET"
+  ],
+  "luisgil": [
+   "DET"
+  ],
+  "maxanderson": [
+   "DET"
+  ],
+  "maxclark": [
+   "DET"
+  ],
+  "parkermeadows": [
+   "DET"
+  ],
+  "peytongraham": [
+   "DET"
+  ],
+  "reeseolson": [
+   "DET"
+  ],
+  "rileygreene": [
+   "DET"
+  ],
+  "riverryan": [
+   "DET"
+  ],
+  "spencertorkelson": [
+   "DET"
+  ],
+  "thayronliranzo": [
+   "DET"
+  ],
+  "troymelton": [
+   "DET"
+  ],
+  "tymadden": [
+   "DET"
+  ],
+  "tylerholton": [
+   "DET"
+  ],
+  "wenceelperez": [
+   "DET"
+  ],
+  "willvest": [
+   "DET"
+  ],
+  "zachmckinstry": [
+   "DET"
+  ],
+  "ajblubaugh": [
+   "HOU"
+  ],
+  "alimbersanta": [
+   "HOU"
+  ],
+  "bennettsousa": [
+   "HOU"
+  ],
+  "brandonwalter": [
+   "HOU"
+  ],
+  "bricematthews": [
+   "HOU"
+  ],
+  "bryanking": [
+   "HOU"
+  ],
+  "camsmith": [
+   "HOU"
+  ],
+  "carloscorrea": [
+   "HOU"
+  ],
+  "cesarsalazar": [
+   "HOU"
+  ],
+  "christianwalker": [
+   "HOU"
+  ],
+  "collinprice": [
+   "HOU"
+  ],
+  "cristianjavier": [
+   "HOU"
+  ],
+  "ethanpecko": [
+   "HOU"
+  ],
+  "evanreifert": [
+   "HOU"
+  ],
+  "haydenwesneski": [
+   "HOU"
+  ],
+  "hunterbrown": [
+   "HOU"
+  ],
+  "isaacparedes": [
+   "HOU"
+  ],
+  "jacksonnezuh": [
+   "HOU"
+  ],
+  "jeremypena": [
+   "HOU"
+  ],
+  "jorgebarrosa": [
+   "HOU"
+  ],
+  "josealtuve": [
+   "HOU"
+  ],
+  "joshhader": [
+   "HOU"
+  ],
+  "joshhendrickson": [
+   "HOU"
+  ],
+  "kaiweiteng": [
+   "HOU"
+  ],
+  "loganvanwey": [
+   "HOU"
+  ],
+  "lucasspence": [
+   "HOU"
+  ],
+  "miguelullola": [
+   "HOU"
+  ],
+  "mikeburrows": [
+   "HOU"
+  ],
+  "nickallen": [
+   "HOU"
+  ],
+  "peterlambert": [
+   "HOU"
+  ],
+  "rayneldelgado": [
+   "HOU"
+  ],
+  "rodderymunoz": [
+   "HOU"
+  ],
+  "ronelblanco": [
+   "HOU"
+  ],
+  "tatsuyaimai": [
+   "HOU"
+  ],
+  "yainerdiaz": [
+   "HOU"
+  ],
+  "yordanalvarez": [
+   "HOU"
+  ],
+  "zachcole": [
+   "HOU"
+  ],
+  "zachdezenzo": [
+   "HOU"
+  ],
+  "alecbohm": [
+   "KC"
+  ],
+  "angelbastardo": [
+   "KC"
+  ],
+  "beckway": [
+   "KC"
+  ],
+  "benkudrna": [
+   "KC"
+  ],
+  "bobbywitt": [
+   "KC"
+  ],
+  "brycemiller": [
+   "KC"
+  ],
+  "calebthielbar": [
+   "KC"
+  ],
+  "carlosduran": [
+   "KC"
+  ],
+  "carsonroccaforte": [
+   "KC"
+  ],
+  "carterjensen": [
+   "KC"
+  ],
+  "coleragans": [
+   "KC"
+  ],
+  "connorthomas": [
+   "KC"
+  ],
+  "daniellynch": [
+   "KC"
+  ],
+  "isaaccollins": [
+   "KC"
+  ],
+  "jaccaglianone": [
+   "KC"
+  ],
+  "johnrave": [
+   "KC"
+  ],
+  "joseaferrer": [
+   "KC"
+  ],
+  "josecuas": [
+   "KC"
+  ],
+  "loganevans": [
+   "KC"
+  ],
+  "lucasbraun": [
+   "KC"
+  ],
+  "lucaserceg": [
+   "KC"
+  ],
+  "luinderavila": [
+   "KC"
+  ],
+  "matthewlugo": [
+   "KC"
+  ],
+  "michaelmassey": [
+   "KC"
+  ],
+  "michaelwacha": [
+   "KC"
+  ],
+  "natepearson": [
+   "KC"
+  ],
+  "nickloftin": [
+   "KC"
+  ],
+  "noahcameron": [
+   "KC"
+  ],
+  "nolanhoffman": [
+   "KC"
+  ],
+  "randydobnak": [
+   "KC"
+  ],
+  "ryanbergert": [
+   "KC"
+  ],
+  "salvadorperez": [
+   "KC"
+  ],
+  "sethlugo": [
+   "KC"
+  ],
+  "spencerbivens": [
+   "KC"
+  ],
+  "stephenkolek": [
+   "KC"
+  ],
+  "stevencruz": [
+   "KC"
+  ],
+  "stevenzobac": [
+   "KC"
+  ],
+  "tonygonsolin": [
+   "KC"
+  ],
+  "tylertolbert": [
+   "KC"
+  ],
+  "vinniepasquantino": [
+   "KC"
+  ],
+  "adamserwinowski": [
+   "LAD"
+  ],
+  "alexcall": [
+   "LAD"
+  ],
+  "alexfreeland": [
+   "LAD"
+  ],
+  "andypages": [
+   "LAD"
+  ],
+  "bencasparius": [
+   "LAD"
+  ],
+  "blakesnell": [
+   "LAD"
+  ],
+  "brockstewart": [
+   "LAD"
+  ],
+  "christianzazueta": [
+   "LAD"
+  ],
+  "daltonrushing": [
+   "LAD"
+  ],
+  "edgardohenriquez": [
+   "LAD"
+  ],
+  "edwindiaz": [
+   "LAD"
+  ],
+  "eliezeralfonzo": [
+   "LAD"
+  ],
+  "emmetsheehan": [
+   "LAD"
+  ],
+  "freddiefreeman": [
+   "LAD"
+  ],
+  "gavinstone": [
+   "LAD"
+  ],
+  "hunterfeduccia": [
+   "LAD"
+  ],
+  "hyeseongkim": [
+   "LAD"
+  ],
+  "jackdreyer": [
+   "LAD"
+  ],
+  "jacksonferris": [
+   "LAD"
+  ],
+  "josuedepaula": [
+   "LAD"
+  ],
+  "justinwrobleski": [
+   "LAD"
+  ],
+  "kylehurt": [
+   "LAD"
+  ],
+  "kyletucker": [
+   "LAD"
+  ],
+  "landonknack": [
+   "LAD"
+  ],
+  "lukefox": [
+   "LAD"
+  ],
+  "mookiebetts": [
+   "LAD"
+  ],
+  "paulgervase": [
+   "LAD"
+  ],
+  "rokisasaki": [
+   "LAD"
+  ],
+  "ronankopp": [
+   "LAD"
+  ],
+  "roycelewis": [
+   "LAD"
+  ],
+  "sethhalvorsen": [
+   "LAD"
+  ],
+  "shoheiohtani": [
+   "LAD"
+  ],
+  "tannerscott": [
+   "LAD"
+  ],
+  "teoscarhernandez": [
+   "LAD"
+  ],
+  "tommyedman": [
+   "LAD"
+  ],
+  "tylerglasnow": [
+   "LAD"
+  ],
+  "willklein": [
+   "LAD"
+  ],
+  "willsmith": [
+   "LAD"
+  ],
+  "yoshinobuyamamoto": [
+   "LAD"
+  ],
+  "ajpuk": [
+   "WSH"
+  ],
+  "abimelecortiz": [
+   "WSH"
+  ],
+  "alejandrorosario": [
+   "WSH"
+  ],
+  "andreschaparro": [
+   "WSH"
+  ],
+  "andrewalvarez": [
+   "WSH"
+  ],
+  "andrewpinckney": [
+   "WSH"
+  ],
+  "bradlord": [
+   "WSH"
+  ],
+  "bradyhouse": [
+   "WSH"
+  ],
+  "cjabrams": [
+   "WSH"
+  ],
+  "cadecavalli": [
+   "WSH"
+  ],
+  "claytonbeeter": [
+   "WSH"
+  ],
+  "connellyearly": [
+   "WSH"
+  ],
+  "djherz": [
+   "WSH"
+  ],
+  "daylenlile": [
+   "WSH"
+  ],
+  "drewmillas": [
+   "WSH"
+  ],
+  "dylancrews": [
+   "WSH"
+  ],
+  "eddyyean": [
+   "WSH"
+  ],
+  "eriktolman": [
+   "WSH"
+  ],
+  "harryford": [
+   "WSH"
+  ],
+  "jacksinclair": [
+   "WSH"
+  ],
+  "jacksonkent": [
+   "WSH"
+  ],
+  "jacobyoung": [
+   "WSH"
+  ],
+  "jakebird": [
+   "WSH"
+  ],
+  "jakeirvin": [
+   "WSH"
+  ],
+  "jameswood": [
+   "WSH"
+  ],
+  "jarlinsusana": [
+   "WSH"
+  ],
+  "jorbitvivas": [
+   "WSH"
+  ],
+  "keibertruiz": [
+   "WSH"
+  ],
+  "luisperales": [
+   "WSH"
+  ],
+  "mattwaldron": [
+   "WSH"
+  ],
+  "nasimnunez": [
+   "WSH"
+  ],
+  "natefurman": [
+   "WSH"
+  ],
+  "orlandoribalta": [
+   "WSH"
+  ],
+  "reiversanmartin": [
+   "WSH"
+  ],
+  "rileycornelio": [
+   "WSH"
+  ],
+  "travissykora": [
+   "WSH"
+  ],
+  "willdion": [
+   "WSH"
+  ],
+  "yohandymorales": [
+   "WSH"
+  ],
+  "yovannycruz": [
+   "WSH"
+  ],
+  "ajewing": [
+   "NYM"
+  ],
+  "alexvesia": [
+   "NYM"
+  ],
+  "austinwarren": [
+   "NYM"
+  ],
+  "bobichette": [
+   "NYM"
+  ],
+  "brettbaty": [
+   "NYM"
+  ],
+  "carsonbenge": [
+   "NYM"
+  ],
+  "christianscott": [
+   "NYM"
+  ],
+  "cionelperez": [
+   "NYM"
+  ],
+  "danielduarte": [
+   "NYM"
+  ],
+  "darwinzonhernandez": [
+   "NYM"
+  ],
+  "dednielnunez": [
+   "NYM"
+  ],
+  "devinwilliams": [
+   "NYM"
+  ],
+  "franciscoalvarez": [
+   "NYM"
+  ],
+  "franciscolindor": [
+   "NYM"
+  ],
+  "gusvarland": [
+   "NYM"
+  ],
+  "jackweisenburger": [
+   "NYM"
+  ],
+  "jaredyoung": [
+   "NYM"
+  ],
+  "jeffersonrojas": [
+   "NYM"
+  ],
+  "jefryyan": [
+   "NYM"
+  ],
+  "jonahtong": [
+   "NYM"
+  ],
+  "jonathanpintaro": [
+   "NYM"
+  ],
+  "jorgepolanco": [
+   "NYM"
+  ],
+  "juansoto": [
+   "NYM"
+  ],
+  "justinhagenman": [
+   "NYM"
+  ],
+  "kodaisenga": [
+   "NYM"
+  ],
+  "luistorrens": [
+   "NYM"
+  ],
+  "marcussemien": [
+   "NYM"
+  ],
+  "markvientos": [
+   "NYM"
+  ],
+  "natelavender": [
+   "NYM"
+  ],
+  "nickmorabito": [
+   "NYM"
+  ],
+  "nolanmclean": [
+   "NYM"
+  ],
+  "paulgoldschmidt": [
+   "NYM"
+  ],
+  "piersonohl": [
+   "NYM"
+  ],
+  "reedgarrett": [
+   "NYM"
+  ],
+  "ronnymauricio": [
+   "NYM"
+  ],
+  "seanmanaea": [
+   "NYM"
+  ],
+  "tarikskubal": [
+   "NYM"
+  ],
+  "tobiasmyers": [
+   "NYM"
+  ],
+  "tylormegill": [
+   "NYM"
+  ],
+  "zacthornton": [
+   "NYM"
+  ],
+  "jasonadam": [
+   "FA"
+  ],
+  "keeganakin": [
+   "FA"
+  ],
+  "jasonalexander": [
+   "FA"
+  ],
+  "tyleralexander": [
+   "FA"
+  ],
+  "kolbyallard": [
+   "FA"
+  ],
+  "josealvarado": [
+   "FA"
+  ],
+  "shaunanderson": [
+   "FA"
+  ],
+  "tannerandrews": [
+   "FA"
+  ],
+  "miguelandujar": [
+   "FA"
+  ],
+  "orlandoarcia": [
+   "FA"
+  ],
+  "gabrielarias": [
+   "FA"
+  ],
+  "shawnarmstrong": [
+   "FA"
+  ],
+  "joseazocar": [
+   "FA"
+  ],
+  "jihwanbae": [
+   "FA"
+  ],
+  "anthonybanda": [
+   "FA"
+  ],
+  "josebarrero": [
+   "FA"
+  ],
+  "osleivisbasabe": [
+   "FA"
+  ],
+  "chrisbassitt": [
+   "FA"
+  ],
+  "jalenbeeks": [
+   "FA"
+  ],
+  "joshbell": [
+   "FA"
+  ],
+  "valentebellozo": [
+   "FA"
+  ],
+  "stewardberroa": [
+   "FA"
+  ],
+  "shanebieber": [
+   "SD"
+  ],
+  "paulblackburn": [
+   "NYY"
+  ],
+  "codybolton": [
+   "FA"
+  ],
+  "ryanborucki": [
+   "FA"
+  ],
+  "matthewboyd": [
+   "TB"
+  ],
+  "johnbrebbia": [
+   "FA"
+  ],
+  "willbrennan": [
+   "FA"
+  ],
+  "aaronbrooks": [
+   "FA"
+  ],
+  "jtbrubaker": [
+   "FA"
+  ],
+  "zachbrzykcy": [
+   "FA"
+  ],
+  "walkerbuehler": [
+   "FA"
+  ],
+  "brockburke": [
+   "FA"
+  ],
+  "josebutto": [
+   "FA"
+  ],
+  "christiancairo": [
+   "TOR"
+  ],
+  "jaircamargo": [
+   "FA"
+  ],
+  "dazcameron": [
+   "FA"
+  ],
+  "jeimercandelario": [
+   "FA"
+  ],
+  "eibersoncastellano": [
+   "FA"
+  ],
+  "tsungchecheng": [
+   "DET"
+  ],
+  "aaroncivale": [
+   "FA"
+  ],
+  "taylorclarke": [
+   "FA"
+  ],
+  "michaelconforto": [
+   "FA"
+  ],
+  "patrickcorbin": [
+   "FA"
+  ],
+  "alexandercornielle": [
+   "FA"
+  ],
+  "nestorcortes": [
+   "FA"
+  ],
+  "tomcosgrove": [
+   "FA"
+  ],
+  "jakecousins": [
+   "FA"
+  ],
+  "jpcrawford": [
+   "FA"
+  ],
+  "treicruz": [
+   "FA"
+  ],
+  "fernandocruz": [
+   "FA"
+  ],
+  "xzavioncurry": [
+   "FA"
+  ],
+  "bryandelacruz": [
+   "FA"
+  ],
+  "enyeldelossantos": [
+   "CIN"
+  ],
+  "chrisdevenski": [
+   "FA"
+  ],
+  "lukedotson": [
+   "BOS"
+  ],
+  "oliverdunn": [
+   "FA"
+  ],
+  "eliasdiaz": [
+   "FA"
+  ],
+  "jhonathandiaz": [
+   "FA"
+  ],
+  "carledwards": [
+   "FA"
+  ],
+  "zacheflin": [
+   "FA"
+  ],
+  "dietrichenns": [
+   "FA"
+  ],
+  "joseespada": [
+   "FA"
+  ],
+  "santiagoespinal": [
+   "FA"
+  ],
+  "joeyestes": [
+   "FA"
+  ],
+  "carlosestevez": [
+   "FA"
+  ],
+  "petefairbanks": [
+   "FA"
+  ],
+  "stuartfairchild": [
+   "FA"
+  ],
+  "kylefarmer": [
+   "FA"
+  ],
+  "erickfedde": [
+   "FA"
+  ],
+  "jackflaherty": [
+   "FA"
+  ],
+  "tyfrance": [
+   "SD"
+  ],
+  "adamfrazier": [
+   "FA"
+  ],
+  "kylefreeland": [
+   "FA"
+  ],
+  "davidfry": [
+   "FA"
+  ],
+  "michaelfulmer": [
+   "FA"
+  ],
+  "mattgage": [
+   "FA"
+  ],
+  "zacgallen": [
+   "FA"
+  ],
+  "aramisgarcia": [
+   "FA"
+  ],
+  "adolisgarcia": [
+   "FA"
+  ],
+  "yimigarcia": [
+   "FA"
+  ],
+  "kevingausman": [
+   "DET"
+  ],
+  "tylergilbert": [
+   "FA"
+  ],
+  "lucasgiolito": [
+   "FA"
+  ],
+  "domingogonzalez": [
+   "FA"
+  ],
+  "nolangorman": [
+   "FA"
+  ],
+  "anthonygose": [
+   "FA"
+  ],
+  "brusdargraterol": [
+   "FA"
+  ],
+  "tristangray": [
+   "FA"
+  ],
+  "josiahgray": [
+   "FA"
+  ],
+  "randalgrichuk": [
+   "FA"
+  ],
+  "trentgrisham": [
+   "FA"
+  ],
+  "michaelgrove": [
+   "FA"
+  ],
+  "erichaase": [
+   "FA"
+  ],
+  "ianhamilton": [
+   "FA"
+  ],
+  "chasehampton": [
+   "BAL"
+  ],
+  "geoffhartlieb": [
+   "FA"
+  ],
+  "austinhays": [
+   "FA"
+  ],
+  "jonathanheasley": [
+   "FA"
+  ],
+  "austinhedges": [
+   "FA"
+  ],
+  "jonahheim": [
+   "FA"
+  ],
+  "paytonhenry": [
+   "FA"
+  ],
+  "jimmyherget": [
+   "CIN"
+  ],
+  "enriquehernandez": [
+   "FA"
+  ],
+  "codiheuer": [
+   "FA"
+  ],
+  "kylehigashioka": [
+   "FA"
+  ],
+  "rhyshoskins": [
+   "FA"
+  ],
+  "andyibanez": [
+   "FA"
+  ],
+  "raiseliglesias": [
+   "FA"
+  ],
+  "shotaimanaga": [
+   "TEX"
+  ],
+  "jonathanindia": [
+   "FA"
+  ],
+  "coleirvin": [
+   "FA"
+  ],
+  "kyleisbel": [
+   "FA"
+  ],
+  "alexjackson": [
+   "FA"
+  ],
+  "kenleyjansen": [
+   "SF"
+  ],
+  "connorjoe": [
+   "FA"
+  ],
+  "ivanjohnson": [
+   "FA"
+  ],
+  "piercejohnson": [
+   "FA"
+  ],
+  "gregjones": [
+   "FA"
+  ],
+  "edouardjulien": [
+   "FA"
+  ],
+  "coreyjulks": [
+   "FA"
+  ],
+  "jakobjunis": [
+   "FA"
+  ],
+  "jameskarinchak": [
+   "FA"
+  ],
+  "dashawnkeirsey": [
+   "FA"
+  ],
+  "jarredkelenic": [
+   "FA"
+  ],
+  "briankeller": [
+   "FA"
+  ],
+  "carsonkelly": [
+   "FA"
+  ],
+  "buddykennedy": [
+   "FA"
+  ],
+  "craigkimbrel": [
+   "FA"
+  ],
+  "isiahkinerfalefa": [
+   "ATH"
+  ],
+  "johnking": [
+   "FA"
+  ],
+  "nolankingham": [
+   "FA"
+  ],
+  "tylerkinley": [
+   "FA"
+  ],
+  "andrewkittredge": [
+   "FA"
+  ],
+  "hestonkjerstad": [
+   "FA"
+  ],
+  "andrewknizner": [
+   "FA"
+  ],
+  "jaredkoenig": [
+   "FA"
+  ],
+  "brookskriske": [
+   "FA"
+  ],
+  "mattkrook": [
+   "FA"
+  ],
+  "alexlange": [
+   "FA"
+  ],
+  "trevorlarnach": [
+   "FA"
+  ],
+  "ericlauer": [
+   "FA"
+  ],
+  "ramonlaureano": [
+   "FA"
+  ],
+  "codylaweryson": [
+   "FA"
+  ],
+  "justinlawrence": [
+   "FA"
+  ],
+  "markleiter": [
+   "FA"
+  ],
+  "sandyleon": [
+   "FA"
+  ],
+  "lukelittle": [
+   "FA"
+  ],
+  "nickylopez": [
+   "FA"
+  ],
+  "richardlovelady": [
+   "FA"
+  ],
+  "nathaniellowe": [
+   "FA"
+  ],
+  "brandonlowe": [
+   "FA"
+  ],
+  "gavinlux": [
+   "FA"
+  ],
+  "vimaelmachin": [
+   "FA"
+  ],
+  "lukemaile": [
+   "FA"
+  ],
+  "ronmarinaccio": [
+   "FA"
+  ],
+  "corbinmartin": [
+   "FA"
+  ],
+  "sethmartinez": [
+   "FA"
+  ],
+  "omarmartinez": [
+   "FA"
+  ],
+  "jorgemateo": [
+   "FA"
+  ],
+  "luismatos": [
+   "FA"
+  ],
+  "jamesmccann": [
+   "FA"
+  ],
+  "eastonmcgee": [
+   "FA"
+  ],
+  "jeffmcneil": [
+   "FA"
+  ],
+  "nickmears": [
+   "FA"
+  ],
+  "jakemeyers": [
+   "FA"
+  ],
+  "owenmiller": [
+   "FA"
+  ],
+  "hobymilner": [
+   "FA"
+  ],
+  "ajminter": [
+   "FA"
+  ],
+  "caseymize": [
+   "FA"
+  ],
+  "yoanmoncada": [
+   "FA"
+  ],
+  "patrickmonteverde": [
+   "FA"
+  ],
+  "jordanmontgomery": [
+   "FA"
+  ],
+  "dylanmoore": [
+   "FA"
+  ],
+  "christophermorel": [
+   "FA"
+  ],
+  "zachmorgan": [
+   "BAL"
+  ],
+  "elimorgan": [
+   "FA"
+  ],
+  "ryanmountcastle": [
+   "FA"
+  ],
+  "noahmurdock": [
+   "FA"
+  ],
+  "germanmarquez": [
+   "FA"
+  ],
+  "bradennett": [
+   "BAL"
+  ],
+  "seannewcomb": [
+   "FA"
+  ],
+  "baileyober": [
+   "FA"
+  ],
+  "stevenokert": [
+   "MIN"
+  ],
+  "jaredoliva": [
+   "FA"
+  ],
+  "jamesoutman": [
+   "FA"
+  ],
+  "cristianpache": [
+   "FA"
+  ],
+  "thomaspannone": [
+   "FA"
+  ],
+  "kyrenparis": [
+   "NYM"
+  ],
+  "jocpederson": [
+   "FA"
+  ],
+  "tommypham": [
+   "FA"
+  ],
+  "nickpivetta": [
+   "FA"
+  ],
+  "zachpop": [
+   "FA"
+  ],
+  "pjpoulin": [
+   "FA"
+  ],
+  "yohelpozo": [
+   "FA"
+  ],
+  "martinperez": [
+   "FA"
+  ],
+  "calquantrill": [
+   "FA"
+  ],
+  "josequintana": [
+   "FA"
+  ],
+  "maxrajcic": [
+   "FA"
+  ],
+  "brooksraley": [
+   "FA"
+  ],
+  "wilkinramos": [
+   "FA"
+  ],
+  "taylorrashi": [
+   "FA"
+  ],
+  "robbieray": [
+   "FA"
+  ],
+  "anthonyrendon": [
+   "FA"
+  ],
+  "luisrengifo": [
+   "FA"
+  ],
+  "trevorrichards": [
+   "FA"
+  ],
+  "sebastianrivero": [
+   "FA"
+  ],
+  "christianroa": [
+   "FA"
+  ],
+  "ethanroberts": [
+   "FA"
+  ],
+  "victorrobles": [
+   "FA"
+  ],
+  "johnathanrodriguez": [
+   "FA"
+  ],
+  "jakerogers": [
+   "FA"
+  ],
+  "taylorrogers": [
+   "FA"
+  ],
+  "miguelrojas": [
+   "FA"
+  ],
+  "joshrojas": [
+   "FA"
+  ],
+  "jordanromano": [
+   "FA"
+  ],
+  "benrortvedt": [
+   "FA"
+  ],
+  "amedrosario": [
+   "FA"
+  ],
+  "joeross": [
+   "FA"
+  ],
+  "dylanross": [
+   "FA"
+  ],
+  "andrewsaalfrank": [
+   "FA"
+  ],
+  "aaronsabato": [
+   "FA"
+  ],
+  "nicksandlin": [
+   "FA"
+  ],
+  "dennissantana": [
+   "FA"
+  ],
+  "maxscherzer": [
+   "FA"
+  ],
+  "davisschneider": [
+   "FA"
+  ],
+  "johnschreiber": [
+   "FA"
+  ],
+  "connorseabold": [
+   "FA"
+  ],
+  "jpsears": [
+   "PIT"
+  ],
+  "mattseelinger": [
+   "FA"
+  ],
+  "paulsewald": [
+   "FA"
+  ],
+  "michaelsiani": [
+   "FA"
+  ],
+  "bradysinger": [
+   "FA"
+  ],
+  "austinslater": [
+   "FA"
+  ],
+  "dominicsmith": [
+   "FA"
+  ],
+  "burchsmith": [
+   "FA"
+  ],
+  "nicksolak": [
+   "FA"
+  ],
+  "gregorysoto": [
+   "FA"
+  ],
+  "georgespringer": [
+   "FA"
+  ],
+  "jeffreysprings": [
+   "TB"
+  ],
+  "rynestanek": [
+   "FA"
+  ],
+  "michaelstefanic": [
+   "FA"
+  ],
+  "trevorstephan": [
+   "FA"
+  ],
+  "chadstevens": [
+   "FA"
+  ],
+  "mylesstraw": [
+   "KC"
+  ],
+  "garrettstubbs": [
+   "FA"
+  ],
+  "tomoyukisugano": [
+   "FA"
+  ],
+  "colesulser": [
+   "CIN"
+  ],
+  "albertsuarez": [
+   "FA"
+  ],
+  "eugeniosuarez": [
+   "FA"
+  ],
+  "jesussanchez": [
+   "FA"
+  ],
+  "jamesontaillon": [
+   "FA"
+  ],
+  "rowdytellez": [
+   "FA"
+  ],
+  "lanethomas": [
+   "FA"
+  ],
+  "keeganthompson": [
+   "FA"
+  ],
+  "ryanthompson": [
+   "FA"
+  ],
+  "trentthornton": [
+   "FA"
+  ],
+  "justintopa": [
+   "FA"
+  ],
+  "gleybertorres": [
+   "PHI"
+  ],
+  "taylortrammell": [
+   "FA"
+  ],
+  "blaketreinen": [
+   "FA"
+  ],
+  "loutrivino": [
+   "FA"
+  ],
+  "chadwicktromp": [
+   "FA"
+  ],
+  "yuniortur": [
+   "NYM"
+  ],
+  "luisurias": [
+   "FA"
+  ],
+  "georgevalera": [
+   "FA"
+  ],
+  "cjvaneyk": [
+   "FA"
+  ],
+  "ildemarovargas": [
+   "MIA"
+  ],
+  "daultonvarsho": [
+   "PHI"
+  ],
+  "justinverlander": [
+   "FA"
+  ],
+  "mattvierling": [
+   "FA"
+  ],
+  "christianvazquez": [
+   "FA"
+  ],
+  "kenwaldichuk": [
+   "FA"
+  ],
+  "mattwallner": [
+   "FA"
+  ],
+  "blakewalston": [
+   "MIN"
+  ],
+  "andrewwantz": [
+   "FA"
+  ],
+  "taylorward": [
+   "FA"
+  ],
+  "rowanwick": [
+   "FA"
+  ],
+  "joeywiemer": [
+   "FA"
+  ],
+  "trevorwilliams": [
+   "FA"
+  ],
+  "willwilson": [
+   "FA"
+  ],
+  "westonwilson": [
+   "FA"
+  ],
+  "brysewilson": [
+   "FA"
+  ],
+  "patrickwisdom": [
+   "FA"
+  ],
+  "brandonwoodruff": [
+   "FA"
+  ],
+  "simeonwoodsrichardson": [
+   "FA"
+  ],
+  "austinwynns": [
+   "FA"
+  ],
+  "ryanyarbrough": [
+   "CHC"
+  ],
+  "kirbyyates": [
+   "FA"
+  ],
+  "robzastryzny": [
+   "FA"
+  ],
+  "tylerzuber": [
+   "FA"
+  ],
+  "guillozuniga": [
+   "FA"
+  ],
+  "travisdarnaud": [
+   "FA"
+  ],
+  "ianhapp": [
+   "FA"
+  ],
+  "luisarraez": [
+   "NYY"
+  ],
+  "randyarozarena": [
+   "FA"
+  ],
+  "seiyasuzuki": [
+   "SD"
+  ],
+  "michaelking": [
+   "SD"
+  ],
+  "reesemcguire": [
+   "FA"
+  ],
+  "lenynsosa": [
+   "FA"
+  ],
+  "nickmadrigal": [
+   "FA"
+  ],
+  "cavanbiggio": [
+   "FA"
+  ],
+  "brendanrodgers": [
+   "FA"
+  ],
+  "ramonurias": [
+   "FA"
+  ],
+  "leojimenez": [
+   "FA"
+  ],
+  "pauldejong": [
+   "FA"
+  ],
+  "kevinnewman": [
+   "FA"
+  ],
+  "samhaggerty": [
+   "FA"
+  ],
+  "lourdesgurriel": [
+   "FA"
+  ],
+  "dylancarlson": [
+   "FA"
+  ],
+  "alexverdugo": [
+   "FA"
+  ],
+  "tjfriedl": [
+   "FA"
+  ],
+  "miketauchman": [
+   "FA"
+  ],
+  "jakefraley": [
+   "FA"
+  ],
+  "starlingmarte": [
+   "FA"
+  ],
+  "nickcastellanos": [
+   "FA"
+  ],
+  "marcellozuna": [
+   "FA"
+  ],
+  "andrewmccutchen": [
+   "FA"
+  ],
+  "jorgesoler": [
+   "FA"
+  ],
+  "colinrea": [
+   "FA"
+  ],
+  "michaellorenzen": [
+   "FA"
+  ],
+  "joseurquidy": [
+   "FA"
+  ],
+  "taijuanwalker": [
+   "FA"
+  ],
+  "michaelsoroka": [
+   "FA"
+  ],
+  "lancemccullers": [
+   "FA"
+  ],
+  "austingomber": [
+   "FA"
+  ],
+  "milesmikolas": [
+   "FA"
+  ],
+  "bradleyblalock": [
+   "FA"
+  ],
+  "calebferguson": [
+   "FA"
+  ],
+  "dannycoulombe": [
+   "FA"
+  ],
+  "andrewchafin": [
+   "FA"
+  ],
+  "ryanbrasier": [
+   "FA"
+  ],
+  "hunterharvey": [
+   "FA"
+  ],
+  "mattstrahm": [
+   "FA"
+  ],
+  "rafaelmontero": [
+   "FA"
+  ],
+  "mattbowman": [
+   "FA"
+  ],
+  "drewpomeranz": [
+   "FA"
+  ],
+  "hunterstrickland": [
+   "FA"
+  ],
+  "jakewoodford": [
+   "FA"
+  ],
+  "danaltavilla": [
+   "FA"
+  ],
+  "lukejackson": [
+   "FA"
+  ],
+  "joseleclerc": [
+   "FA"
+  ],
+  "tommykahnle": [
+   "FA"
+  ],
+  "jorgealcala": [
+   "FA"
+  ],
+  "scottbarlow": [
+   "FA"
+  ],
+  "aaronbummer": [
+   "FA"
+  ],
+  "genesiscabrera": [
+   "FA"
+  ],
+  "frankiemontas": [
+   "CIN"
+  ],
+  "hiromiitoh": [
+   "CHC"
+  ],
+  "clayholmes": [
+   "LAD"
+  ],
+  "taylorhearn": [
+   "WSH"
+  ],
+  "rileythompson": [
+   "NYM"
+  ]
+ },
+ "extended": [
+  "drewrasmussen",
+  "javiersanoja",
+  "tajbradley",
+  "ajewing",
+  "alecburleson",
+  "carsonbenge",
+  "drewrasmussen",
+  "gavinsheets",
+  "jacobyoung",
+  "javiersanjoa",
+  "javiersanoja",
+  "tajbradley",
+  "timmayza",
+  "troymelton"
+ ]
 }

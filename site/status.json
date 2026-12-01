@@ -1,10 +1,17 @@
 {
- "built": "2026-11-30T21:29:22-05:00",
- "updated": "2026-11-30T22:00:16-05:00",
+ "built": "2026-11-30T23:36:57-05:00",
+ "updated": "2026-11-30T23:38:00-05:00",
  "free_agents": [
   {
    "pid": "663554",
    "name": "Casey Mize",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "621493",
+   "name": "Taylor Ward",
    "status": "Available",
    "team": null,
    "source": null
@@ -31,15 +38,8 @@
    "source": null
   },
   {
-   "pid": "628452",
-   "name": "Raisel Iglesias",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "656427",
-   "name": "Jack Flaherty",
+   "pid": "592866",
+   "name": "Trevor Williams",
    "status": "Available",
    "team": null,
    "source": null
@@ -59,6 +59,20 @@
    "source": null
   },
   {
+   "pid": "608348",
+   "name": "Carson Kelly",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "605540",
+   "name": "Brandon Woodruff",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
    "pid": "663757",
    "name": "Trent Grisham",
    "status": "Available",
@@ -66,8 +80,8 @@
    "source": null
   },
   {
-   "pid": "621493",
-   "name": "Taylor Ward",
+   "pid": "628452",
+   "name": "Raisel Iglesias",
    "status": "Available",
    "team": null,
    "source": null
@@ -87,13 +101,6 @@
    "source": null
   },
   {
-   "pid": "663616",
-   "name": "Trevor Larnach",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
    "pid": "656794",
    "name": "Sean Newcomb",
    "status": "Available",
@@ -101,8 +108,15 @@
    "source": null
   },
   {
-   "pid": "592866",
-   "name": "Trevor Williams",
+   "pid": "656427",
+   "name": "Jack Flaherty",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "663616",
+   "name": "Trevor Larnach",
    "status": "Available",
    "team": null,
    "source": null
@@ -115,15 +129,8 @@
    "source": null
   },
   {
-   "pid": "608348",
-   "name": "Carson Kelly",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "621111",
-   "name": "Walker Buehler",
+   "pid": "543807",
+   "name": "George Springer",
    "status": "Available",
    "team": null,
    "source": null
@@ -136,15 +143,8 @@
    "source": null
   },
   {
-   "pid": "543807",
-   "name": "George Springer",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "605135",
-   "name": "Chris Bassitt",
+   "pid": "657656",
+   "name": "Ramón Laureano",
    "status": "Available",
    "team": null,
    "source": null
@@ -161,13 +161,6 @@
   {
    "pid": "670764",
    "name": "Taylor Walls",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "665161",
-   "name": "Jeremy Peña",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -194,8 +187,8 @@
    "source": null
   },
   {
-   "pid": "683003",
-   "name": "Jared Jones",
+   "pid": "686613",
+   "name": "Hunter Brown",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -222,15 +215,15 @@
    "source": null
   },
   {
-   "pid": "671056",
-   "name": "Iván Herrera",
+   "pid": "672515",
+   "name": "Gabriel Moreno",
    "status": "Waiting",
    "team": null,
    "source": null
   },
   {
-   "pid": "670623",
-   "name": "Isaac Paredes",
+   "pid": "694384",
+   "name": "Nolan Schanuel",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -250,15 +243,8 @@
    "source": null
   },
   {
-   "pid": "672515",
-   "name": "Gabriel Moreno",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "686613",
-   "name": "Hunter Brown",
+   "pid": "665161",
+   "name": "Jeremy Peña",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -278,6 +264,20 @@
    "source": null
   },
   {
+   "pid": "683003",
+   "name": "Jared Jones",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "671056",
+   "name": "Iván Herrera",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
    "pid": "665833",
    "name": "Oneil Cruz",
    "status": "Waiting",
@@ -285,22 +285,8 @@
    "source": null
   },
   {
-   "pid": "683083",
-   "name": "Nasim Nuñez",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "694384",
-   "name": "Nolan Schanuel",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "677649",
-   "name": "Ezequiel Duran",
+   "pid": "670623",
+   "name": "Isaac Paredes",
    "status": "Waiting",
    "team": null,
    "source": null

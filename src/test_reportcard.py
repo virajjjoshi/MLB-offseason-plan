@@ -127,6 +127,43 @@ for text, w in {"signed right-hander X to a two-year, $7MM contract, reports": (
                 "a one-year, $900MM contract": (None, None), "": (None, None), None: (None, None)}.items():
     if R.terms_in(text) != w:
         bad.append(("terms", text, R.terms_in(text)))
+angels = "<p>signed Will Benson, Bailey Falter and Zack Short. Like Falter, he left Cincinnati. Benson ran. Falter, Short</p>"
+for title, body, w in [
+        ("Yankees Trade José Caballero To Mariners", "", [("traded", "SEA", "José Caballero", "NYY")]),
+        ("Mariners To Reacquire José Caballero From Yankees", "", [("traded", "SEA", "José Caballero", "NYY")]),
+        ("Rockies Acquire Davis Martin, Luis Castillo From White Sox", "", [("traded", "COL", "Davis Martin", "CWS"), ("traded", "COL", "Luis Castillo", "CWS")]),
+        ("Twins Sign Taj Bradley To Five-Year Extension", "", [("extended", "MIN", "Taj Bradley", None)]),
+        ("Twins Sign Edmundo Sosa To Two-Year Deal", "", [("signed", "MIN", "Edmundo Sosa", None)]),
+        ("D-Backs Sign LaMonte Wade, Jonathan Hernández To Minor League Deals", "", [("minor", "AZ", "LaMonte Wade", None), ("minor", "AZ", "Jonathan Hernández", None)]),
+        ("Angels Add Benson, Falter, Short On Minor League Deals", angels, [("minor", "LAA", n, None) for n in ("Will Benson", "Bailey Falter", "Zack Short")]),
+        ("Angels Add Benson On Minor League Deal", "", []), ("Cubs Sign Joe Smith, Designate Al Jones", "", []),
+        ("Yankees Trade Rumors", "", []), ("Yankees To Trade For José Caballero", "", []), ("Mets Sign Three Players", "", [])]:
+    if R.deals_in(title, body) != w:
+        bad.append(("deals in headline", title, R.deals_in(title, body)))
+for title, w in {"Padres' Deal With Shane Bieber Falls Through": ("signed", "shanebieber"), "Deal With Shane Bieber Won't Be Completed": ("signed", "shanebieber"),
+                 "Padres' Trade For Shane Bieber Will Not Be Completed": ("traded", "shanebieber"), "Shane Bieber's Extension Called Off": ("extended", "shanebieber"),
+                 "Shane Bieber Deal Could Be Called Off": None, "Shane Bieber, Ty France Deals Called Off": None,
+                 "After Padres Deal Falls Through, Shane Bieber Seeks Team": None, "Somebody Else's Deal Falls Through": None}.items():
+    if R.called_off(title, {"shanebieber", "tyfrance"}) != w:
+        bad.append(("called off", title, R.called_off(title, {"shanebieber", "tyfrance"})))
+dl = lambda link, t, kind, team, name="A B", noted="", total=None, **k: dict(dict(link=link, time=t, updated=t, noted=noted, kind=kind, team=team, name=name, years=2 if total else None, total=total), **k)
+v1, v2 = dl("x", "1", "signed", "SD", noted="n1", total=9.0), dl("x", "5", "signed", "SF", noted="n2")
+for q in ([v1], [v2]), ([v2], [v1]):                                  # a corrected post wins in either order, and keeps its first time
+    z = R.merge_deals(*q)
+    if [(x["team"], x["time"], x["total"]) for x in z] != [("SF", "1", None)]:
+        bad.append(("a corrected post", z))
+if [x["total"] for x in R.merge_deals([dl("x", "1", "signed", "SD", noted="n1")], [dl("x", "1", "signed", "SD", total=9.0)])] != [9.0]:
+    bad.append(("terms found later must be kept",))
+same = R.merge_deals([v1], [dict(v1)])
+if same != [v1]:
+    bad.append(("an unchanged post must not change", same))
+off = dl("o", "3", "off", None, group="signed")
+now_ = lambda *d, ign=(): [(x["team"], x["time"]) for x in R.active(list(d), set(ign))]
+for got, w in [(now_(v1, dl("y", "2", "signed", "LAD")), [("LAD", "1")]), (now_(v1, off), []), (now_(v1, off, ign=["o"]), [("SD", "1")]),
+               (now_(v1, off, dl("z", "4", "signed", "NYM")), [("NYM", "4")]), (now_(v1, ign=["x"]), []),
+               (now_(v1, dict(off, group="traded")), [("SD", "1")])]:
+    if got != w:
+        bad.append(("what headlines say now", got, w))
 m = R.merge_deals([dict(link="a", time="1", years=None, total=None)], [dict(link="a", time="1", years=2, total=9.0), dict(link="b", time="0")])
 if [(x["link"], x.get("total")) for x in m] != [("b", None), ("a", 9.0)]:
     bad.append(("merging deals", m))

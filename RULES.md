@@ -43,3 +43,12 @@
     are found. If the post is unclear, no terms are used. Official data and `reported_moves.csv` still come first.
 15. Plans are now rebuilt automatically. That never changes the locked picks. The newest plans are tracked separately
     (`current.watch.json` -> `site/status.json`) only to switch off moves that can't happen. That tracking is never graded.
+
+## Added 2026-11-30 at 11:05 p.m. ET. The first grade (Myles Straw, 11:19 p.m.) came later and did not depend on these rules
+16. More headline wording now counts as a deal: "<Team> Trade <Player> To <Team>", "Reacquire", "<Team> Sign <Player> To ... Extension",
+    "<Team> Sign <Player> To ... Deal", "Add ... On Minor League Deals", and lists of players. Added after the wording "Yankees Trade José
+    Caballero To Mariners" was missed. None of the players in the headlines we had missed were locked picks.
+17. Corrections. The newest version of a post replaces older ones, and a later deal headline replaces an earlier one for the same player. The first
+    post time is always kept, so a correction can't get around rule 10. If a headline plainly says one known deal fell through or was called off,
+    that report no longer counts and the player goes back to "Available" or "Waiting" (guesses like "could fall through" never count).
+    Reports added by hand to `reported_trades.csv` count like the ones in `reported_moves.csv`. Official MLB data still always wins.

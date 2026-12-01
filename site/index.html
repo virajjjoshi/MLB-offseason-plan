@@ -55,6 +55,9 @@ select{font:16px Barlow,sans-serif;min-height:44px;padding:0 12px;background:var
 .move p{margin:3px 0}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%}
+.moves td:nth-child(n+2),.moves th:nth-child(n+2){text-align:left}
+.moves td{white-space:normal}
+.moves th,.moves td{padding-inline:6px}
 th,td{text-align:right;padding:8px 10px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums;white-space:nowrap}
 th:first-child,td:first-child{text-align:left;white-space:normal}
 thead th{border:0;font-size:14px;color:var(--soft);font-weight:500}
@@ -104,7 +107,7 @@ const DIV=['American League East','American League Central','American League Wes
 const K=[['now','Do nothing more','Now'],['real','Realistic plan','Real.'],['all','All-In plan','All-In']];
 const O=t=>[t.base,t.plans.realistic.odds,t.plans.allin.odds];
 const AUTO=location.hostname.endsWith('.github.io');
-let D=[],S=null,C=null,X=null,M=null;
+let D=[],S=null,C=null,X=null,M=null,V=null;
 const nick=a=>(D.find(t=>t.team===a)||{}).name||a;
 const when=t=>{const d=new Date(t);return isNaN(d)?'':d.toLocaleString('en-US',{timeZone:'America/New_York',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})+' ET'};
 const picker=cur=>`<label>Team <select id="team-picker"><option value="">Choose a team</option>${[...D].sort((a,b)=>a.name.localeCompare(b.name)).map(t=>`<option value="${esc(t.team)}"${t.team===cur?' selected':''}>${esc(t.name)}</option>`).join('')}</select></label>`;
@@ -121,7 +124,7 @@ function home(){
   <p>Two plans per team, using public payroll estimates and the players still available${M?` when we collected the data ${esc(when(M.data))}`:''}. Each was played out over 40,000 simulated seasons. The ${esc(fav.name)} have the best odds before any plan (${pc(fav.base.title)}). The ${esc(gain.name)} gain the most by going All-In: ${pc(gain.base.title)} to ${pc(gain.plans.allin.odds.title)}.</p>
   ${fresh()}<div class="bar">${picker('')}${legend()}</div>
   <div class="board">${DIV.map(d=>`<section><h2>${d.replace('American League','AL').replace('National League','NL')}</h2><div class="row hd"><span></span><span>0 to ${p0(max)}</span><span>Now</span><span>Real.</span><span>All-In</span></div>${D.filter(t=>t.div===d).sort((a,b)=>b.base.title-a.base.title).map(row).join('')}</section>`).join('')}</div>
-  <p class="small soft">World Series odds. “Now” means that team makes no more moves. In every column, the other 29 clubs get equal shares of the talent the remaining free agents would add. All 30 plans could not happen together. Pick a team to see its moves.</p></section>${reportcard()}${scorecard()}${how()}`;
+  <p class="small soft">World Series odds. “Now” means that team makes no more moves. In every column, the other 29 clubs get equal shares of the talent the remaining free agents would add. All 30 plans could not happen together. Pick a team to see its moves.</p></section>${latest()}${reportcard()}${scorecard()}${how()}`;
 }
 
 function how(){return `<section class="band deep" id="how"><h2>How the odds are made, and how well they hold up</h2><div class="cols"><div>
@@ -205,6 +208,22 @@ function fresh(){const checked=X&&X.updated||C&&C.updated;
   const out=D.filter(t=>['realistic','allin'].some(k=>t.plans[k].moves.some(x=>gone(x,t.team))));
   return `<p class="fresh" id="fresh">${M?`<strong>Plans rebuilt:</strong> ${esc(when(M.built))}. `:''}${checked?`<strong>Signings and trades last checked:</strong> <span id="sig-checked">${esc(when(checked))}</span>. `:''}${C&&C.news_checked?`<strong>News last checked:</strong> <span id="news-checked">${esc(when(C.news_checked))}</span>.`:''}${out.length?`<br><strong>New deals affect the plans for ${out.length} ${out.length===1?'team':'teams'}:</strong> ${out.map(t=>`<a href="#team-${esc(t.team)}">${esc(t.team)}</a>`).join(', ')}. Their pages show which moves can't happen and the updated odds. The odds below are for the original plans until they're rebuilt.`:''}</p>`}
 
+const VERB={signed:'signed',minor:'minor-league deal',traded:'trade',claimed:'waiver claim',released:'released',extended:'extension',off:'deal called off'};
+const PLANS={in:'In the plans',next:'Coming in the next rebuild',unknown:'Not in our player data'};
+function moveRows(L){return `<div class="scroll"><table class="moves"><thead><tr><th>Move</th><th>Date</th><th>Source</th><th>Plans</th></tr></thead><tbody>${L.map(v=>{
+  const club=a=>D.some(t=>t.team===a)?`<a href="#team-${esc(a)}">${esc(a)}</a>`:esc(a||'');
+  const where=v.kind==='released'?club(v.frm):v.frm&&v.to&&v.frm!==v.to?`${club(v.frm)} to ${club(v.to)}`:club(v.to||v.frm);
+  const d=new Date(v.date+'T12:00:00Z'),day=isNaN(d)?'':d.toLocaleDateString('en-US',{timeZone:'UTC',month:'short',day:'numeric'});
+  const src=/^https:\/\/www\.mlbtraderumors\.com\//.test(v.link||'')?`<a href="${esc(v.link)}">${esc(v.source)}</a>`:esc(v.source);
+  return `<tr><td><strong>${esc(v.name)}</strong><br><span class="small soft">${where?where+', ':''}${VERB[v.kind]||''}${v.total&&v.years?`, ${+v.years} year${v.years==1?'':'s'}, $${+v.total}M`:''}</span></td><td>${day}</td><td>${src}</td><td>${PLANS[v.plans]||''}</td></tr>`}).join('')}</tbody></table></div>`}
+function latest(team){if(!V||!V.moves||!V.moves.length)return '';
+  const L=team?V.moves.filter(v=>v.to===team||v.frm===team):V.moves,n=team?6:12;
+  if(!L.length)return '';
+  const wait=L.filter(v=>v.plans==='next').length;
+  return `<section class="band${team?"":" deep"}" id="moves"><h2>${team?'Latest moves by this team':'Latest moves around the league'}</h2>
+  <p class="small soft">Official moves come from MLB. Reported ones come from news reports, and MLB's record replaces them once it's posted. If a report changes or a deal falls through, the next rebuild corrects the plans. For a reported trade, players the headline doesn't name are added once MLB posts it.${wait?` <strong>${wait} ${wait===1?'move is':'moves are'} waiting for the next rebuild.</strong>`:''} Players marked “Not in our player data” are mostly prospects.</p>
+  ${moveRows(L.slice(0,n))}${L.length>n?`<details><summary>Show ${L.length-n} more</summary>${moveRows(L.slice(n))}</details>`:''}</section>`}
+
 function scorecard(){if(!S)return '';
   const f=S.forecasts,L=f.model,Y=f.last_year_only,Q=f['kalshi_2026-11-30'];
   const rows=Object.keys(L).sort((a,b)=>L[b].title-L[a].title);
@@ -258,6 +277,7 @@ function team(t){const o=O(t);
   app.innerHTML=`<section class="band"><p><a href="#board">All 30 teams</a></p><h1>${esc(t.name)}</h1><p>${esc(verdict(t))}</p><div class="bar">${picker(t.team)}<span class="soft">2026 record: ${esc(t.rec26)}</span></div>
   <div class="scroll"><table class="big"><thead><tr><th></th>${K.map(([k,l,sh])=>`<th><span class="key"><span class="dot" style="background:var(--${k})"></span><span class="long">${l}</span><span class="short">${sh}</span></span></th>`).join('')}</tr></thead><tbody>${r('Win the World Series',v=>pc(v.title))}${r('Make the playoffs',v=>p0(v.playoffs))}${r('Average wins',v=>Math.round(v.wins))}</tbody><tbody>${r('80% range of wins',v=>`${Math.round(v.p10)}–${Math.round(v.p90)}`)}${r('Win the division',v=>p0(v.division))}${r('Win the pennant',v=>p0(v.pennant))}</tbody></table></div></section>
   <section class="band deep"><h2>The two plans</h2><div class="cols">${plan(t,'realistic')}${plan(t,'allin')}</div></section>
+  ${latest(t.team)}
   <section class="band"><div class="cols"><div><h2>Already done this winter</h2>${t.done.length?`<ul>${t.done.map(x=>`<li>${esc(x.kind)} <strong>${esc(x.name)}</strong>${x.kind==='Signed'?(x.aav?`${x.years?`, ${x.years} ${x.years===1?'year':'years'}`:''}, about ${m(x.aav)} a year for tax`:', terms not public'):''}${x.note?` (${esc(x.note)})`:''}</li>`).join('')}</ul><p class="small soft">Major additions found in our sources, up to 12. They are already in every number above.</p>`:'<p>No major-league signing or trade pickup found in our sources.</p>'}</div>
   <div><h2>Hires</h2>${laa?`<p><strong>The Angels still need a manager.</strong> They declined Kurt Suzuki's option. Reports also say they have no general manager and a sale to Kroenke is pending. Filling the top baseball job first would let that person help choose the manager.</p><p>Opinion pieces have suggested <a href="https://clutchpoints.com/mlb/los-angeles-angels/angels-albert-pujols-manager-candidates-replace-kurt-suzuki">Albert Pujols and others</a>. We found no confirmed finalists.</p>`:`<p>${t.manager?`MLB lists <strong>${esc(t.manager)}</strong> as the manager for 2027, so the plans don't include a managerial hire.`:'MLB lists no 2027 manager.'}</p>`}<p class="small soft">No hire changes the odds. Past manager changes showed no effect clear enough to count. Other coaching and front-office jobs weren't reviewed.</p></div></div></section>${how()}`;
 }
@@ -278,15 +298,15 @@ app.addEventListener('focusin',e=>{const el=e.target.closest('[data-tip]');if(el
 app.addEventListener('focusout',()=>{tip.hidden=true});
 const card=fetch('scorecard.json').then(r=>r.ok?r.json():null).catch(()=>null);
 const rc=fetch('reportcard.json').then(r=>r.ok?r.json():null).catch(()=>null);
-const other=['status','meta'].map(n=>fetch(n+'.json').then(r=>r.ok?r.json():null).catch(()=>null));
-fetch('plans.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{D=d;S=await card;C=await rc;[X,M]=await Promise.all(other);addEventListener('hashchange',route);route();
+const other=['status','meta','moves'].map(n=>fetch(n+'.json').then(r=>r.ok?r.json():null).catch(()=>null));
+fetch('plans.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{D=d;S=await card;C=await rc;[X,M,V]=await Promise.all(other);addEventListener('hashchange',route);route();
   if(AUTO)setInterval(async()=>{if(document.hidden)return;
     try{const get=async n=>{const r=await fetch(n+'.json',{cache:'no-store'});if(!r.ok)throw 0;return r.json()};
-      const [n,x,mm]=await Promise.all(['reportcard','status','meta'].map(get));
+      const [n,x,mm,v]=await Promise.all(['reportcard','status','meta','moves'].map(get));
       const rebuilt=!M||mm.built!==M.built,nd=rebuilt?await get('plans'):D;
-      if(C&&X&&n.updated===C.updated&&x.updated===X.updated&&!rebuilt)return;
+      if(C&&X&&n.updated===C.updated&&x.updated===X.updated&&V&&v.updated===V.updated&&!rebuilt)return;
       const key=(c,s)=>c&&s&&JSON.stringify([c.free_agents,c.trades,c.news,s.free_agents,s.trades]);
-      const changed=rebuilt||key(n,x)!==key(C,X);C=n;X=x;M=mm;D=nd;
+      const changed=rebuilt||key(n,x)!==key(C,X)||JSON.stringify(v.moves)!==JSON.stringify(V&&V.moves);V=v;C=n;X=x;M=mm;D=nd;
       if(!changed){[['rc-checked',C.updated],['sig-checked',X.updated],['news-checked',C.news_checked]].forEach(([i,t])=>{const e=document.getElementById(i);if(e&&t)e.textContent=when(t)});return}
       const y=scrollY,o=[...document.querySelectorAll('details')].map(d=>d.open);route();document.querySelectorAll('details').forEach((d,i)=>{d.open=!!o[i]});scrollTo(0,y)}catch(e){}},600000)}).catch(()=>{app.innerHTML='<div class="band"><h1>Winter Title Board</h1><p>The team data did not load. Reload the page. On your own computer, open it through a local web server.</p></div>'});
 }
