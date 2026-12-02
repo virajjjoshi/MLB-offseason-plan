@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-02-0035",
+ "data_day": "2026-12-02-0133",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-01",
- "built": "2026-12-02T00:57:21-05:00",
+ "built": "2026-12-02T01:50:16-05:00",
  "typical_price": 0,
  "free_agents": {
   "621493": {
@@ -92,9 +92,6 @@
     "BAL": [
      "realistic"
     ],
-    "BOS": [
-     "allin"
-    ],
     "SEA": [
      "realistic"
     ]
@@ -109,14 +106,14 @@
     "BAL": [
      "realistic"
     ],
-    "BOS": [
+    "DET": [
      "allin"
     ],
-    "SF": [
+    "MIA": [
      "allin"
     ],
-    "WSH": [
-     "realistic"
+    "NYY": [
+     "allin"
     ]
    },
    "price": 12.4,
@@ -143,6 +140,34 @@
    "price": 40.6,
    "years": 4
   },
+  "663554": {
+   "name": "Casey Mize",
+   "war": 0.8,
+   "picks": {
+    "BOS": [
+     "allin"
+    ],
+    "STL": [
+     "allin"
+    ]
+   },
+   "price": 14.7,
+   "years": 1
+  },
+  "663903": {
+   "name": "Brady Singer",
+   "war": 0.6,
+   "picks": {
+    "BOS": [
+     "allin"
+    ],
+    "CIN": [
+     "realistic"
+    ]
+   },
+   "price": 10.9,
+   "years": 1
+  },
   "621111": {
    "name": "Walker Buehler",
    "war": 0.5,
@@ -161,10 +186,7 @@
     "CHC": [
      "allin"
     ],
-    "DET": [
-     "allin"
-    ],
-    "NYY": [
+    "SF": [
      "allin"
     ]
    },
@@ -186,17 +208,6 @@
     ]
    },
    "price": 15.1,
-   "years": 1
-  },
-  "663903": {
-   "name": "Brady Singer",
-   "war": 0.6,
-   "picks": {
-    "CIN": [
-     "realistic"
-    ]
-   },
-   "price": 10.4,
    "years": 1
   },
   "664040": {
@@ -286,6 +297,7 @@
      "allin"
     ],
     "WSH": [
+     "realistic",
      "allin"
     ]
    },
@@ -324,20 +336,6 @@
     ]
    },
    "price": 8.3,
-   "years": 1
-  },
-  "663554": {
-   "name": "Casey Mize",
-   "war": 0.8,
-   "picks": {
-    "MIA": [
-     "allin"
-    ],
-    "STL": [
-     "allin"
-    ]
-   },
-   "price": 14.7,
    "years": 1
   },
   "656427": {
@@ -3174,6 +3172,9 @@
   "gavinhollowell": [
    "CHC"
   ],
+  "hiromiitoh": [
+   "CHC"
+  ],
   "jacobwebb": [
    "CHC"
   ],
@@ -3196,9 +3197,6 @@
    "CHC"
   ],
   "julianaguiar": [
-   "CHC"
-  ],
-  "justindean": [
    "CHC"
   ],
   "justinsteele": [
@@ -3235,6 +3233,9 @@
    "CHC"
   ],
   "ryanrolison": [
+   "CHC"
+  ],
+  "ryanyarbrough": [
    "CHC"
   ],
   "ryanzeferjahn": [
@@ -3276,7 +3277,7 @@
   "chasepetty": [
    "CIN"
   ],
-  "chasesolesky": [
+  "colesulser": [
    "CIN"
   ],
   "connorphillips": [
@@ -3294,6 +3295,12 @@
   "ellydelacruz": [
    "CIN"
   ],
+  "enyeldelossantos": [
+   "CIN"
+  ],
+  "frankiemontas": [
+   "CIN"
+  ],
   "grahamashcraft": [
    "CIN"
   ],
@@ -3304,6 +3311,9 @@
    "CIN"
   ],
   "jjbleday": [
+   "CIN"
+  ],
+  "jimmyherget": [
    "CIN"
   ],
   "josefranco": [
@@ -3334,9 +3344,6 @@
    "CIN"
   ],
   "oswaldocabrera": [
-   "CIN"
-  ],
-  "paxtonschultz": [
    "CIN"
   ],
   "rhettlowder": [
@@ -3615,9 +3622,6 @@
   "branthurter": [
    "DET"
   ],
-  "brenanhanifee": [
-   "DET"
-  ],
   "brettcallahan": [
    "DET"
   ],
@@ -3769,6 +3773,9 @@
    "HOU"
   ],
   "evanreifert": [
+   "HOU"
+  ],
+  "garrettstallings": [
    "HOU"
   ],
   "haydenwesneski": [
@@ -4170,13 +4177,13 @@
   "luisperales": [
    "WSH"
   ],
-  "mattwaldron": [
-   "WSH"
-  ],
   "nasimnunez": [
    "WSH"
   ],
   "natefurman": [
+   "WSH"
+  ],
+  "nickpivetta": [
    "WSH"
   ],
   "orlandoribalta": [
@@ -4186,6 +4193,9 @@
    "WSH"
   ],
   "rileycornelio": [
+   "WSH"
+  ],
+  "taylorhearn": [
    "WSH"
   ],
   "travissykora": [
@@ -4464,9 +4474,6 @@
   "bryandelacruz": [
    "FA"
   ],
-  "enyeldelossantos": [
-   "CIN"
-  ],
   "chrisdevenski": [
    "FA"
   ],
@@ -4601,9 +4608,6 @@
   ],
   "paytonhenry": [
    "FA"
-  ],
-  "jimmyherget": [
-   "CIN"
   ],
   "enriquehernandez": [
    "FA"
@@ -4842,9 +4846,6 @@
   "tommypham": [
    "FA"
   ],
-  "nickpivetta": [
-   "WSH"
-  ],
   "zachpop": [
    "FA"
   ],
@@ -4935,6 +4936,9 @@
   "johnschreiber": [
    "FA"
   ],
+  "paxtonschultz": [
+   "CIN"
+  ],
   "connorseabold": [
    "FA"
   ],
@@ -4985,9 +4989,6 @@
   ],
   "tomoyukisugano": [
    "FA"
-  ],
-  "colesulser": [
-   "CIN"
   ],
   "eugeniosuarez": [
    "FA"
@@ -5090,9 +5091,6 @@
   ],
   "austinwynns": [
    "FA"
-  ],
-  "ryanyarbrough": [
-   "CHC"
   ],
   "kirbyyates": [
    "FA"
@@ -5258,15 +5256,6 @@
   ],
   "genesiscabrera": [
    "FA"
-  ],
-  "frankiemontas": [
-   "CIN"
-  ],
-  "hiromiitoh": [
-   "CHC"
-  ],
-  "taylorhearn": [
-   "WSH"
   ]
  },
  "extended": [

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T00:57:24-05:00",
- "built": "2026-12-02T00:57:21-05:00",
+ "updated": "2026-12-02T01:50:18-05:00",
+ "built": "2026-12-02T01:50:16-05:00",
  "moves": [
   {
    "date": "2026-12-01",
@@ -8,11 +8,11 @@
    "name": "Garrett Stallings",
    "frm": "MIL",
    "to": "HOU",
-   "source": "Reported",
+   "source": "Official",
    "years": null,
    "total": null,
    "link": "https://www.mlbtraderumors.com/2026/12/brewers-trade-garrett-stallings-to-astros.html",
-   "plans": "unknown",
+   "plans": "in",
    "time": "2026-12-02T04:59:51+00:00"
   },
   {
@@ -398,7 +398,7 @@
    "name": "Gavin Lux",
    "frm": null,
    "to": "CIN",
-   "source": "Reported",
+   "source": "Official",
    "years": null,
    "total": null,
    "link": "https://www.mlbtraderumors.com/2026/12/reds-re-sign-gavin-lux-minors.html",
@@ -411,7 +411,7 @@
    "name": "Zach Brzykcy",
    "frm": null,
    "to": "CIN",
-   "source": "Reported",
+   "source": "Official",
    "years": null,
    "total": null,
    "link": "https://www.mlbtraderumors.com/2026/12/reds-re-sign-gavin-lux-minors.html",
@@ -642,6 +642,19 @@
   {
    "date": "2026-12-01",
    "kind": "signed",
+   "name": "Taylor Hearn",
+   "frm": null,
+   "to": "WSH",
+   "source": "Official",
+   "years": 1,
+   "total": 2.5,
+   "link": "https://www.mlbtraderumors.com/2026/11/nationals-to-sign-taylor-hearn.html",
+   "plans": "in",
+   "time": "2026-11-30T21:59:56+00:00"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "signed",
    "name": "Matthew Boyd",
    "frm": null,
    "to": "TB",
@@ -705,34 +718,58 @@
   },
   {
    "date": "2026-12-01",
+   "kind": "signed",
+   "name": "Frankie Montas",
+   "frm": null,
+   "to": "CIN",
+   "source": "Official",
+   "years": 1,
+   "total": 5.0,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "signed",
+   "name": "Enyel De Los Santos",
+   "frm": null,
+   "to": "CIN",
+   "source": "Official",
+   "years": 1,
+   "total": 2.6,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "signed",
+   "name": "Cole Sulser",
+   "frm": null,
+   "to": "CIN",
+   "source": "Official",
+   "years": 1,
+   "total": 1.25,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "signed",
+   "name": "Jimmy Herget",
+   "frm": null,
+   "to": "CIN",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-12-01",
    "kind": "traded",
    "name": "Charlie Weber",
    "frm": "HOU",
    "to": "COL",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "unknown"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "traded",
-   "name": "Garrett Brewer",
-   "frm": "COL",
-   "to": "CWS",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "unknown"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "traded",
-   "name": "Kannon Kemp",
-   "frm": "SD",
-   "to": "BOS",
    "source": "Official",
    "years": null,
    "total": null,
@@ -754,6 +791,18 @@
   {
    "date": "2026-12-01",
    "kind": "traded",
+   "name": "Garrett Brewer",
+   "frm": "COL",
+   "to": "CWS",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "unknown"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "traded",
    "name": "Alex Conover",
    "frm": "SD",
    "to": "BOS",
@@ -766,6 +815,18 @@
   {
    "date": "2026-12-01",
    "kind": "traded",
+   "name": "Luis De Leon",
+   "frm": "HOU",
+   "to": "MIL",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "next"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "traded",
    "name": "Carson Seymour",
    "frm": "SF",
    "to": "TOR",
@@ -774,6 +835,18 @@
    "total": null,
    "link": null,
    "plans": "in"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "traded",
+   "name": "Kannon Kemp",
+   "frm": "SD",
+   "to": "BOS",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "unknown"
   },
   {
    "date": "2026-11-30",
@@ -972,19 +1045,6 @@
   },
   {
    "date": "2026-11-30",
-   "kind": "signed",
-   "name": "Taylor Hearn",
-   "frm": null,
-   "to": "WSH",
-   "source": "Reported",
-   "years": 1,
-   "total": 2.5,
-   "link": "https://www.mlbtraderumors.com/2026/11/nationals-to-sign-taylor-hearn.html",
-   "plans": "in",
-   "time": "2026-11-30T21:59:56+00:00"
-  },
-  {
-   "date": "2026-11-30",
    "kind": "extended",
    "name": "Drew Rasmussen",
    "frm": null,
@@ -1048,18 +1108,6 @@
   {
    "date": "2026-11-30",
    "kind": "signed",
-   "name": "Frankie Montas",
-   "frm": null,
-   "to": "CIN",
-   "source": "Reported",
-   "years": 1,
-   "total": 5.0,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "signed",
    "name": "Cedric Mullins",
    "frm": null,
    "to": "TEX",
@@ -1078,42 +1126,6 @@
    "source": "Official",
    "years": 1,
    "total": 3.25,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "signed",
-   "name": "Enyel De Los Santos",
-   "frm": null,
-   "to": "CIN",
-   "source": "Reported",
-   "years": 1,
-   "total": 2.6,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "signed",
-   "name": "Cole Sulser",
-   "frm": null,
-   "to": "CIN",
-   "source": "Reported",
-   "years": 1,
-   "total": 1.25,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "signed",
-   "name": "Griffin Canning",
-   "frm": null,
-   "to": "STL",
-   "source": "Official",
-   "years": null,
-   "total": null,
    "link": null,
    "plans": "in"
   },
@@ -1155,6 +1167,18 @@
   },
   {
    "date": "2026-11-30",
+   "kind": "signed",
+   "name": "Griffin Canning",
+   "frm": null,
+   "to": "STL",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-11-30",
    "kind": "claimed",
    "name": "Hayden Harris",
    "frm": "COL",
@@ -1176,6 +1200,30 @@
    "total": null,
    "link": null,
    "plans": "unknown"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "claimed",
+   "name": "José Tena",
+   "frm": "CLE",
+   "to": "ATL",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "claimed",
+   "name": "Philip Abner",
+   "frm": "WSH",
+   "to": "NYY",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
   },
   {
    "date": "2026-11-30",
@@ -1207,30 +1255,6 @@
    "name": "Robert Stock",
    "frm": "NYM",
    "to": "ATH",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "claimed",
-   "name": "José Tena",
-   "frm": "CLE",
-   "to": "ATL",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "claimed",
-   "name": "Philip Abner",
-   "frm": "WSH",
-   "to": "NYY",
    "source": "Official",
    "years": null,
    "total": null,
@@ -1276,18 +1300,6 @@
   {
    "date": "2026-11-29",
    "kind": "signed",
-   "name": "Jazz Chisholm Jr.",
-   "frm": null,
-   "to": "TOR",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "signed",
    "name": "Patrick Sandoval",
    "frm": null,
    "to": "COL",
@@ -1300,11 +1312,11 @@
   {
    "date": "2026-11-29",
    "kind": "signed",
-   "name": "Jimmy Herget",
+   "name": "Jazz Chisholm Jr.",
    "frm": null,
-   "to": "CIN",
-   "source": "Reported",
-   "years": 1,
+   "to": "TOR",
+   "source": "Official",
+   "years": null,
    "total": null,
    "link": null,
    "plans": "in"
