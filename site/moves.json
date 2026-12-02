@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T23:27:24-05:00",
- "built": "2026-12-01T23:10:42-05:00",
+ "updated": "2026-12-02T00:04:38-05:00",
+ "built": "2026-12-02T00:04:35-05:00",
  "moves": [
+  {
+   "date": "2026-12-01",
+   "kind": "traded",
+   "name": "Garrett Stallings",
+   "frm": "MIL",
+   "to": "HOU",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/brewers-trade-garrett-stallings-to-astros.html",
+   "plans": "next",
+   "time": "2026-12-02T04:59:51+00:00"
+  },
   {
    "date": "2026-12-01",
    "kind": "minor",
@@ -12,7 +25,7 @@
    "years": null,
    "total": null,
    "link": "https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-anthony-banda-to-minor-league-deal.html",
-   "plans": "next",
+   "plans": "in",
    "time": "2026-12-02T04:23:01+00:00"
   },
   {
@@ -109,19 +122,6 @@
   {
    "date": "2026-12-01",
    "kind": "traded",
-   "name": "Carson Seymour",
-   "frm": "TOR",
-   "to": "SF",
-   "source": "Reported",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/giants-trade-carson-seymour-blue-jays.html",
-   "plans": "next",
-   "time": "2026-12-02T00:47:21+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "traded",
    "name": "Jarren Duran",
    "frm": null,
    "to": "SD",
@@ -147,11 +147,24 @@
   },
   {
    "date": "2026-12-01",
+   "kind": "traded",
+   "name": "Carson Seymour",
+   "frm": "TOR",
+   "to": "SF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/giants-trade-carson-seymour-blue-jays.html",
+   "plans": "in",
+   "time": "2026-12-01T23:59:59-05:00"
+  },
+  {
+   "date": "2026-12-01",
    "kind": "signed",
    "name": "Michael Soroka",
    "frm": null,
    "to": "MIL",
-   "source": "Reported",
+   "source": "Official",
    "years": 1,
    "total": 16.5,
    "link": "https://www.mlbtraderumors.com/2026/12/brewers-to-sign-michael-soroka.html",
@@ -278,9 +291,9 @@
   {
    "date": "2026-12-01",
    "kind": "traded",
-   "name": "Nolan Hoffman",
-   "frm": "KC",
-   "to": "PIT",
+   "name": "Jack Brannigan",
+   "frm": "PIT",
+   "to": "KC",
    "source": "Official",
    "years": null,
    "total": null,
@@ -291,9 +304,9 @@
   {
    "date": "2026-12-01",
    "kind": "traded",
-   "name": "Jack Brannigan",
-   "frm": "PIT",
-   "to": "KC",
+   "name": "Nolan Hoffman",
+   "frm": "KC",
+   "to": "PIT",
    "source": "Official",
    "years": null,
    "total": null,

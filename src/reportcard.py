@@ -894,7 +894,8 @@ def status(deals):
 def notify(news):
     msg = (", ".join(f"{n['name']}: {n['after']}" for n in news[:3]) + (f" and {len(news) - 3} more" if len(news) > 3 else "")) \
         .replace("\\", "").replace('"', "'")
-    subprocess.run(["/usr/bin/osascript", "-e", f'display notification "{msg}" with title "MLB report card updated"'], check=False)
+    if os.path.exists("/usr/bin/osascript"):
+        subprocess.run(["/usr/bin/osascript", "-e", f'display notification "{msg}" with title "MLB report card updated"'], check=False)
 
 
 if __name__ == "__main__":
