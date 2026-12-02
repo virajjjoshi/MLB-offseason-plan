@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T05:37:32+00:00",
- "built": "2026-12-02T05:37:31+00:00",
+ "updated": "2026-12-02T00:57:24-05:00",
+ "built": "2026-12-02T00:57:21-05:00",
  "moves": [
   {
    "date": "2026-12-01",
@@ -38,8 +38,21 @@
    "years": null,
    "total": null,
    "link": "https://www.mlbtraderumors.com/2026/12/rockies-trade-jeff-criswell-to-astros.html",
-   "plans": "unknown",
+   "plans": "in",
    "time": "2026-12-02T03:04:18+00:00"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "signed",
+   "name": "Ryan Yarbrough",
+   "frm": null,
+   "to": "CHC",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-ryan-yarbrough.html",
+   "plans": "in",
+   "time": "2026-12-02T02:35:55+00:00"
   },
   {
    "date": "2026-12-01",
@@ -60,7 +73,7 @@
    "name": "Nick Pivetta",
    "frm": null,
    "to": "WSH",
-   "source": "Reported",
+   "source": "Official",
    "years": 1,
    "total": 10.0,
    "link": "https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html",
@@ -352,6 +365,19 @@
    "link": "https://www.mlbtraderumors.com/2026/12/padres-re-sign-michael-king.html",
    "plans": "in",
    "time": "2026-12-01T19:15:23+00:00"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "signed",
+   "name": "Hiromi Itoh",
+   "frm": null,
+   "to": "CHC",
+   "source": "Official",
+   "years": 1,
+   "total": 8.0,
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html",
+   "plans": "in",
+   "time": "2026-12-01T18:57:40+00:00"
   },
   {
    "date": "2026-12-01",
@@ -680,14 +706,14 @@
   {
    "date": "2026-12-01",
    "kind": "traded",
-   "name": "Carson Seymour",
-   "frm": "SF",
-   "to": "TOR",
+   "name": "Charlie Weber",
+   "frm": "HOU",
+   "to": "COL",
    "source": "Official",
    "years": null,
    "total": null,
    "link": null,
-   "plans": "in"
+   "plans": "unknown"
   },
   {
    "date": "2026-12-01",
@@ -695,6 +721,18 @@
    "name": "Garrett Brewer",
    "frm": "COL",
    "to": "CWS",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "unknown"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "traded",
+   "name": "Kannon Kemp",
+   "frm": "SD",
+   "to": "BOS",
    "source": "Official",
    "years": null,
    "total": null,
@@ -728,26 +766,14 @@
   {
    "date": "2026-12-01",
    "kind": "traded",
-   "name": "Charlie Weber",
-   "frm": "HOU",
-   "to": "COL",
+   "name": "Carson Seymour",
+   "frm": "SF",
+   "to": "TOR",
    "source": "Official",
    "years": null,
    "total": null,
    "link": null,
-   "plans": "unknown"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "traded",
-   "name": "Kannon Kemp",
-   "frm": "SD",
-   "to": "BOS",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "unknown"
+   "plans": "in"
   },
   {
    "date": "2026-11-30",
@@ -1226,19 +1252,6 @@
   {
    "date": "2026-11-29",
    "kind": "signed",
-   "name": "Ryan Yarbrough",
-   "frm": null,
-   "to": "CHC",
-   "source": "Reported",
-   "years": 1,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-ryan-yarbrough.html",
-   "plans": "in",
-   "time": "2026-12-02T02:35:55+00:00"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "signed",
    "name": "Gary Sánchez",
    "frm": null,
    "to": "MIA",
@@ -1379,19 +1392,6 @@
    "total": null,
    "link": null,
    "plans": "in"
-  },
-  {
-   "date": "2026-11-27",
-   "kind": "signed",
-   "name": "Hiromi Itoh",
-   "frm": null,
-   "to": "CHC",
-   "source": "Reported",
-   "years": 1,
-   "total": 8.0,
-   "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html",
-   "plans": "in",
-   "time": "2026-12-01T18:57:40+00:00"
   },
   {
    "date": "2026-11-27",

@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-02-0519",
+ "data_day": "2026-12-02-0035",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-01",
- "built": "2026-12-02T05:37:31+00:00",
+ "built": "2026-12-02T00:57:21-05:00",
  "typical_price": 0,
  "free_agents": {
   "621493": {
@@ -2526,6 +2526,9 @@
   "michaelrucker": [
    "NYY"
   ],
+  "paulblackburn": [
+   "NYY"
+  ],
   "philipabner": [
    "NYY"
   ],
@@ -3780,6 +3783,9 @@
   "jacksonnezuh": [
    "HOU"
   ],
+  "jeffcriswell": [
+   "HOU"
+  ],
   "jeremypena": [
    "HOU"
   ],
@@ -4376,9 +4382,6 @@
   ],
   "stewardberroa": [
    "FA"
-  ],
-  "paulblackburn": [
-   "NYY"
   ],
   "codybolton": [
    "FA"
