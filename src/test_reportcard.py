@@ -162,6 +162,15 @@ for body, who, w in [
         ("<p>The Mets added a one-year deal with Joe Smith and will pay Al Jones $5MM.</p>", "Joe Smith", (None, None))]:
     if R.split_terms(body, who, {"aljones": ["NYM"]}) != w:
         bad.append(("split terms", who, R.split_terms(body, who, {"aljones": ["NYM"]})))
+# rule 22: the Seymour swap was read after rosters moved him, which sent him back
+old = [dict(kind="traded", name="Carson Seymour", team="TOR", frm="SF", noted="1"), dict(kind="traded", name="Carson Seymour", team="SF", frm="TOR", noted="2")]
+for d, w in [(("traded", "SF", "Carson Seymour", "TOR"), ("traded", "TOR", "Carson Seymour", "SF")),
+             (("traded", "TOR", "Carson Seymour", "SF"), ("traded", "TOR", "Carson Seymour", "SF")),
+             (("traded", "NYY", "Carson Seymour", "TOR"), ("traded", "NYY", "Carson Seymour", "TOR")),
+             (("traded", "SF", "Brendan Cellucci", "TOR"), ("traded", "SF", "Brendan Cellucci", "TOR")),
+             (("signed", "SF", "Carson Seymour", None), ("signed", "SF", "Carson Seymour", None))]:
+    if R.unreverse(d, old) != w:
+        bad.append(("a later version reversed a trade", d, R.unreverse(d, old)))
 angels = "<p>signed Will Benson, Bailey Falter and Zack Short. Like Falter, he left Cincinnati. Benson ran. Falter, Short</p>"
 for title, body, w in [
         ("Yankees Trade José Caballero To Mariners", "", [("traded", "SEA", "José Caballero", "NYY")]),

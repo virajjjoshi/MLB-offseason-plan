@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-01-2342",
+ "data_day": "2026-12-02-0519",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-01",
- "built": "2026-12-02T00:04:35-05:00",
+ "built": "2026-12-02T05:37:31+00:00",
  "typical_price": 0,
  "free_agents": {
   "621493": {
@@ -1031,6 +1031,9 @@
   "jakecronenworth": [
    "SD"
   ],
+  "jarrenduran": [
+   "SD"
+  ],
   "jasebowen": [
    "SD"
   ],
@@ -1235,13 +1238,13 @@
   "bodavidson": [
    "SF"
   ],
+  "brendancellucci": [
+   "SF"
+  ],
   "bryceeldridge": [
    "SF"
   ],
   "camilodoval": [
-   "SF"
-  ],
-  "carsonseymour": [
    "SF"
   ],
   "carsonwhisenhunt": [
@@ -1728,13 +1731,13 @@
   "braydonfisher": [
    "TOR"
   ],
-  "brendancellucci": [
-   "SF"
-  ],
   "brendonlittle": [
    "TOR"
   ],
   "brettbateman": [
+   "TOR"
+  ],
+  "carsonseymour": [
    "TOR"
   ],
   "chaddallas": [
@@ -2604,9 +2607,6 @@
   "garrettmitchell": [
    "MIL"
   ],
-  "garrettstallings": [
-   "MIL"
-  ],
   "grantanderson": [
    "MIL"
   ],
@@ -2638,6 +2638,9 @@
    "MIL"
   ],
   "matthewwood": [
+   "MIL"
+  ],
+  "michaelsoroka": [
    "MIL"
   ],
   "quinnpriester": [
@@ -3065,9 +3068,6 @@
   ],
   "jakebennett": [
    "BOS"
-  ],
-  "jarrenduran": [
-   "SD"
   ],
   "jedixsonpaez": [
    "BOS"
@@ -5264,9 +5264,6 @@
   ],
   "taylorhearn": [
    "WSH"
-  ],
-  "michaelsoroka": [
-   "MIL"
   ]
  },
  "extended": [

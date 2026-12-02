@@ -80,3 +80,8 @@
     guaranteed money, worth, salary or what he will earn. Sentences about bonuses, incentives, options, buyouts, posting fees or signing bonuses don't count.
     **Test before use** on every saved story: the three hand-entered cases (Laureano, Fairbanks, Kimbrel) are checked, every terms result that
     already exists must stay the same, and every new result is checked by hand against the story. Any wrong result = not installed.
+
+## Added 2026-12-02 about 12:10 AM ET. No locked pick or grade was affected
+22. Once a story has said which way a player went in a trade, a later version of the same story can't reverse it. "Blue Jays, Giants Swap
+    Carson Seymour For Brendan Cellucci" was read after our rosters had already moved Seymour, so it sent him back to San Francisco. A "swap"
+    headline doesn't say who went where, so we used rosters to decide. Seymour's trade (Giants to Blue Jays) was added by hand.

@@ -348,6 +348,15 @@ def split_terms(body, who, teams):
     return (y,t) if 1<=y<=15 and .7<=t/y<=80 else (None,None)
 
 
+def unreverse(d, prev):
+    """(kind, club, player, old club), using the earliest saved direction if this reading sends the player the opposite way (rule 22)."""
+    kind, club, who, frm = d
+    for x in sorted(prev, key=lambda x: x.get("noted", "")):
+        if kind == "traded" and x["kind"] == "traded" and norm(x["name"]) == norm(who):
+            return (kind, x["team"], who, x["frm"]) if (x["team"], x["frm"]) == (frm, club) else d
+    return d
+
+
 def merge_deals(*lists):
     """Newest version of each post wins, so a corrected headline replaces the old one. The first post time is kept (rule 10)."""
     posts = {}
@@ -476,6 +485,7 @@ def headlines(L):
         was_minor = lv is None and any(x["kind"] == "minor" and x["title"] == title for x in prev)
         if lv == "minor" or was_minor:                           # an update that doesn't say keeps the earlier answer
             found = [("minor" if k == "signed" else k, *rest) for k, *rest in found]
+        found = [unreverse(d, prev) for d in found]               # rule 22: a later version never reverses who went where
         if any(x["kind"] == "traded" for x in prev) and all(x["title"] == title for x in prev):
             fresh += [dict(x, updated=when) for x in prev]      # rosters may have changed since, so keep who went where
             continue
