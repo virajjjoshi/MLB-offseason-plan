@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-02-1249",
+ "data_day": "2026-12-02-1515",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-01",
- "built": "2026-12-02T13:13:58-05:00",
+ "built": "2026-12-02T15:35:17-05:00",
  "typical_price": 0,
  "free_agents": {
   "621493": {
@@ -220,9 +220,6 @@
    "war": 0.7,
    "picks": {
     "CIN": [
-     "realistic"
-    ],
-    "COL": [
      "realistic"
     ],
     "MIL": [
@@ -4363,9 +4360,6 @@
   "jihwanbae": [
    "FA"
   ],
-  "josebarrero": [
-   "FA"
-  ],
   "osleivisbasabe": [
    "FA"
   ],
@@ -4379,9 +4373,6 @@
    "FA"
   ],
   "valentebellozo": [
-   "FA"
-  ],
-  "stewardberroa": [
    "FA"
   ],
   "codybolton": [
@@ -4414,16 +4405,10 @@
   "christiancairo": [
    "TOR"
   ],
-  "jaircamargo": [
-   "FA"
-  ],
   "dazcameron": [
    "FA"
   ],
   "jeimercandelario": [
-   "FA"
-  ],
-  "eibersoncastellano": [
    "FA"
   ],
   "tsungchecheng": [
@@ -4442,12 +4427,6 @@
    "FA"
   ],
   "nestorcortes": [
-   "FA"
-  ],
-  "tomcosgrove": [
-   "FA"
-  ],
-  "jakecousins": [
    "FA"
   ],
   "jpcrawford": [
@@ -4471,9 +4450,6 @@
   "lukedotson": [
    "BOS"
   ],
-  "oliverdunn": [
-   "FA"
-  ],
   "eliasdiaz": [
    "FA"
   ],
@@ -4486,9 +4462,6 @@
   "zacheflin": [
    "FA"
   ],
-  "dietrichenns": [
-   "FA"
-  ],
   "joseespada": [
    "FA"
   ],
@@ -4496,9 +4469,6 @@
    "FA"
   ],
   "joeyestes": [
-   "FA"
-  ],
-  "carlosestevez": [
    "FA"
   ],
   "stuartfairchild": [
@@ -4552,13 +4522,7 @@
   "nolangorman": [
    "FA"
   ],
-  "anthonygose": [
-   "FA"
-  ],
   "brusdargraterol": [
-   "FA"
-  ],
-  "tristangray": [
    "FA"
   ],
   "josiahgray": [
@@ -4571,9 +4535,6 @@
    "FA"
   ],
   "erichaase": [
-   "FA"
-  ],
-  "ianhamilton": [
    "FA"
   ],
   "chasehampton": [
@@ -4609,9 +4570,6 @@
   "rhyshoskins": [
    "FA"
   ],
-  "andyibanez": [
-   "FA"
-  ],
   "raiseliglesias": [
    "FA"
   ],
@@ -4636,9 +4594,6 @@
   "piercejohnson": [
    "FA"
   ],
-  "gregjones": [
-   "FA"
-  ],
   "edouardjulien": [
    "FA"
   ],
@@ -4661,9 +4616,6 @@
    "FA"
   ],
   "carsonkelly": [
-   "FA"
-  ],
-  "buddykennedy": [
    "FA"
   ],
   "johnking": [
@@ -4705,9 +4657,6 @@
   "codylaweryson": [
    "FA"
   ],
-  "justinlawrence": [
-   "FA"
-  ],
   "markleiter": [
    "FA"
   ],
@@ -4744,9 +4693,6 @@
   "sethmartinez": [
    "FA"
   ],
-  "omarmartinez": [
-   "FA"
-  ],
   "jorgemateo": [
    "FA"
   ],
@@ -4762,13 +4708,7 @@
   "jeffmcneil": [
    "FA"
   ],
-  "nickmears": [
-   "FA"
-  ],
   "jakemeyers": [
-   "FA"
-  ],
-  "owenmiller": [
    "FA"
   ],
   "hobymilner": [
@@ -4798,9 +4738,6 @@
   "ryanmountcastle": [
    "FA"
   ],
-  "noahmurdock": [
-   "FA"
-  ],
   "germanmarquez": [
    "FA"
   ],
@@ -4820,9 +4757,6 @@
    "FA"
   ],
   "cristianpache": [
-   "FA"
-  ],
-  "thomaspannone": [
    "FA"
   ],
   "kyrenparis": [
@@ -4849,9 +4783,6 @@
   "josequintana": [
    "FA"
   ],
-  "maxrajcic": [
-   "FA"
-  ],
   "brooksraley": [
    "FA"
   ],
@@ -4865,9 +4796,6 @@
    "FA"
   ],
   "anthonyrendon": [
-   "FA"
-  ],
-  "luisrengifo": [
    "FA"
   ],
   "trevorrichards": [
@@ -4904,9 +4832,6 @@
    "FA"
   ],
   "joeross": [
-   "FA"
-  ],
-  "andrewsaalfrank": [
    "FA"
   ],
   "aaronsabato": [
@@ -4969,9 +4894,6 @@
   "trevorstephan": [
    "FA"
   ],
-  "chadstevens": [
-   "FA"
-  ],
   "garrettstubbs": [
    "FA"
   ],
@@ -5020,12 +4942,6 @@
   "luisurias": [
    "FA"
   ],
-  "georgevalera": [
-   "FA"
-  ],
-  "cjvaneyk": [
-   "FA"
-  ],
   "justinverlander": [
    "FA"
   ],
@@ -5045,9 +4961,6 @@
    "FA"
   ],
   "taylorward": [
-   "FA"
-  ],
-  "rowanwick": [
    "FA"
   ],
   "joeywiemer": [
@@ -5083,9 +4996,6 @@
   "robzastryzny": [
    "FA"
   ],
-  "tylerzuber": [
-   "FA"
-  ],
   "guillozuniga": [
    "FA"
   ],
@@ -5116,9 +5026,6 @@
   "ramonurias": [
    "FA"
   ],
-  "leojimenez": [
-   "FA"
-  ],
   "pauldejong": [
    "FA"
   ],
@@ -5135,9 +5042,6 @@
    "FA"
   ],
   "alexverdugo": [
-   "FA"
-  ],
-  "tjfriedl": [
    "FA"
   ],
   "miketauchman": [
@@ -5222,9 +5126,6 @@
    "FA"
   ],
   "lukejackson": [
-   "FA"
-  ],
-  "joseleclerc": [
    "FA"
   ],
   "tommykahnle": [
