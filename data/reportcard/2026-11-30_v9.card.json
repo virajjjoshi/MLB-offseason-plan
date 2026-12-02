@@ -1,7 +1,7 @@
 {
  "name": "2026-11-30_v9",
  "locked_at": "2026-11-30T17:39:37-05:00",
- "updated": "2026-12-02T05:58:39+00:00",
+ "updated": "2026-12-02T20:36:25+00:00",
  "typical_price": 10.0,
  "summary": {
   "team": {
@@ -433,12 +433,12 @@
    "our_price": 4.7,
    "our_years": 1,
    "picks": {},
-   "status": "Available",
-   "team": null,
+   "status": "Minor-league deal",
+   "team": "SD",
    "years": null,
    "total": null,
-   "source": null,
-   "date": null
+   "source": "official",
+   "date": "2026-12-01"
   },
   {
    "pid": "663903",
@@ -1194,6 +1194,13 @@
  ],
  "log": [
   {
+   "time": "2026-12-02T20:36:25+00:00",
+   "name": "Luis Rengifo",
+   "before": "Available",
+   "after": "Minor-league deal SD",
+   "source": "official"
+  },
+  {
    "time": "2026-12-02T05:58:39+00:00",
    "name": "Nick Pivetta",
    "before": "Signed WSH",
@@ -1306,7 +1313,7 @@
    "source": null
   }
  ],
- "news_checked": "2026-12-02T05:58:39+00:00",
+ "news_checked": "2026-12-02T20:36:25+00:00",
  "news": [
   {
    "link": "https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html",
