@@ -67,3 +67,8 @@
     Both grades are removed until his own terms are found. Our pick was $5.4M for 1 year, so removing the price miss helps us and removing the
     length hit hurts us. **This rule was written after seeing that grade.** On 30 single-player deals in saved posts, it changed only his terms.
     Terms found to belong to someone else are also dropped where they were saved. No picks or grading ranges changed.
+
+## Added 2026-12-01 about 2:25 PM ET. No locked pick or grade was affected
+20. A "<Team> To Sign <Player>" headline can be about a minor-league deal ("Pirates To Sign Yohel Pozo, Patrick Monteverde"). If the story's first
+    sentence says minor-league deal, and doesn't mention a major-league deal or a dollar amount, it counts as one. With the same headline, a later
+    version that doesn't say keeps that answer. In saved posts this changed 3 of 30 signing stories, and all 3 were minor-league deals.

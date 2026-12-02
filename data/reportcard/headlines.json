@@ -22,5 +22,69 @@
   "kind": "signed",
   "team": "KC",
   "player": "mylesstraw"
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/red-sox-to-sign-aaron-civale.html",
+  "title": "Red Sox To Sign Aaron Civale",
+  "time": "2026-12-01T14:03:01+00:00",
+  "kind": "signed",
+  "team": "BOS",
+  "player": "aaroncivale"
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/phillies-talks-sign-ramon-laureano.html",
+  "title": "Phillies To Sign Ramón Laureano",
+  "time": "2026-12-01T14:57:24+00:00",
+  "kind": "signed",
+  "team": "PHI",
+  "player": "ramonlaureano"
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/blue-jays-interested-in-ian-happ.html",
+  "title": "Blue Jays Interested In Ian Happ",
+  "time": "2026-12-01T20:40:56+00:00",
+  "kind": "mention",
+  "team": null,
+  "player": "ianhapp"
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/multiple-teams-interested-in-sean-newcomb.html",
+  "title": "Multiple Teams Interested In Sean Newcomb",
+  "time": "2026-12-01T21:15:44+00:00",
+  "kind": "mention",
+  "team": null,
+  "player": "seannewcomb"
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/phillies-to-sign-gleyber-torres.html",
+  "title": "Phillies Sign Gleyber Torres",
+  "time": "2026-12-01T22:01:26+00:00",
+  "kind": "signed",
+  "team": "PHI",
+  "player": "gleybertorres"
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/brewers-to-sign-michael-soroka.html",
+  "title": "Brewers To Sign Michael Soroka",
+  "time": "2026-12-01T23:55:39+00:00",
+  "kind": "signed",
+  "team": "MIL",
+  "player": "michaelsoroka"
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/raisel-iglesias-rumors-tigers-braves-mets-phillies.html",
+  "title": "Tigers, Mets, Braves Among Teams Pursuing Raisel Iglesias",
+  "time": "2026-12-02T00:08:03+00:00",
+  "kind": "mention",
+  "team": null,
+  "player": "raiseliglesias"
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html",
+  "title": "Nationals To Sign Nick Pivetta",
+  "time": "2026-12-02T02:21:11+00:00",
+  "kind": "signed",
+  "team": "WSH",
+  "player": "nickpivetta"
  }
 ]

@@ -1,7 +1,8 @@
 # Winter Title Board
 
 What should each MLB team do this winter to win the 2027 World Series? Each team has a Realistic plan and an All-In plan,
-each tested over 40,000 simulated seasons. This is a free fan project and is not affiliated with MLB or any club.
+each tested over 40,000 simulated seasons. Every team also gets a label (Go for it, Improve but don't go all in, or Build for later),
+its biggest needs, and backup options when any fit the rules. This is a free fan project and is not affiliated with MLB or any club.
 
 ## Report card
 The picks were saved on November 30, 2026 at 5:39 p.m. ET. They can't be changed without failing their checksum, so we can't

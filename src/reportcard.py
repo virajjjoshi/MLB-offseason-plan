@@ -92,7 +92,7 @@ LABOR = re.compile(r"\b(?:CBA|Collective Bargaining|Lockout|Luxury Tax|Competiti
 HAPPENED = re.compile(r"\b(?:agree(?:s|d|ment)?|reach(?:es|ed)?|ratif\w+|announce\w*|begins?|begun|institut\w+|implement\w*|lift(?:s|ed)?|ends?|ended|"
                       r"approve\w*|tentative|locks out|locked out)\b", re.I)
 GUESS = re.compile(r"\b(?:could|may|might|if|possib\w+|potential|likely|unlikely|expected|prepar\w+|propos\w+|rejects?|until|before|pre-lockout|"
-                   r"when|how|what|poll|opener|podcast|notes|latest|talks|closer|not|no|without|far|hopes?|fears?)\b|\?", re.I)
+                   r"how|what|poll|opener|podcast|notes|latest|talks|closer|not|no|without|far|hopes?|fears?)\b|\?", re.I)
 
 
 def labor_news(title):
@@ -310,6 +310,18 @@ def own_terms(text, body, who, teams):
     return terms_in("\n".join(keep))
 
 
+MINOR = re.compile(r"\bminor[ -]league (?:deals?|contracts?|agreements?|pacts?)\b|\b(?:deals?|contracts?) (?:to|on|with) (?:a )?minors?\b", re.I)
+MAJOR = re.compile(r"\b(?:major|big)[ -]league (?:deals?|contracts?|agreements?|pacts?)\b|\$\d", re.I)
+
+
+def level(body):
+    """"minor" or "major" when a story's first sentence says so, else None (rule 20). "Pirates To Sign Yohel Pozo" was a minor-league deal."""
+    t = re.sub(r"^(?:(?:today|(?:jan|feb|mar|apr|may|june?|july?|aug|sept?|oct|nov|dec)[a-z]*\.? \d+)(?:, \d+:\d\d ?[ap]m)?|\d+:\d\d ?[ap]m)"
+               r"(?: C[DS]?T)?: *", "", plain(body).strip(), flags=re.I)
+    x = re.split(r"(?<!Jr\.)(?<!St\.)(?<=[\w)%]\.)\s+(?=[A-Z])|\n+", t)[0]
+    return "major" if MAJOR.search(x) else "minor" if MINOR.search(x) and not PAST.search(x) else None
+
+
 def merge_deals(*lists):
     """Newest version of each post wins, so a corrected headline replaces the old one. The first post time is kept (rule 10)."""
     posts = {}
@@ -434,6 +446,10 @@ def headlines(L):
         base = dict(link=link, title=title, time=when, updated=when, noted=now)
         found = deals_in(title, body, teams)
         prev = stored.get(link, [])
+        lv = level(body)
+        was_minor = lv is None and any(x["kind"] == "minor" and x["title"] == title for x in prev)
+        if lv == "minor" or was_minor:                           # an update that doesn't say keeps the earlier answer
+            found = [("minor" if k == "signed" else k, *rest) for k, *rest in found]
         if any(x["kind"] == "traded" for x in prev) and all(x["title"] == title for x in prev):
             fresh += [dict(x, updated=when) for x in prev]      # rosters may have changed since, so keep who went where
             continue
@@ -465,6 +481,8 @@ def headlines(L):
         if off:
             fresh.append(dict(base, kind="off", group=off[0], team=None, name=known[off[1]], years=None, total=None))
         c = classify(title, names)
+        if c and c[0] == "signed" and (lv == "minor" or was_minor):
+            c = ("minor", *c[1:])
         if c and link not in seen:
             H.append(dict(link=link, title=title, time=parsedate_to_datetime(i.findtext("pubDate")).isoformat(),
                           kind=c[0], team=c[1], player=c[2]))

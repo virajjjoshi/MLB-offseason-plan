@@ -140,6 +140,15 @@ for text, body, who, known_, w in [
         ("It's a six-year, $83MM agreement, per Jon Heyman of the New York Post.", br("Mason Miller"), "Mason Miller", {"masonmiller": ["SD"]}, (6, 83.0))]:
     if R.own_terms(text, body, who, known_) != w:
         bad.append(("own terms", text, R.own_terms(text, body, who, known_)))
+for text, w in {"<p>The Pirates have added a pair of players on minor league agreements.</p><p>Catcher Yohel Pozo is next.</p>": "minor",
+                "<p>TODAY: Barnes re-signed with the Dodgers on a new minor league deal, according to MLB.com.</p>": "minor",
+                "<p>Dec. 1, 9:40am: He signed a minor league deal.</p>": "minor",
+                "<p>The Rays are signing Jeffrey Springs on a one-year, $4MM deal.</p><p>They also have minor league deals.</p>": "major",
+                "<p>The Pirates are signing Connor Wong to a major league deal.</p>": "major",
+                "<p>Pittsburgh has officially announced the signing.</p><p>He had a minor league deal.</p>": None,
+                "<p>The Cubs signed Joe Smith, who was on a minor league deal last year.</p>": None, "": None}.items():
+    if R.level(text) != w:
+        bad.append(("minor or major league", text, R.level(text)))
 angels = "<p>signed Will Benson, Bailey Falter and Zack Short. Like Falter, he left Cincinnati. Benson ran. Falter, Short</p>"
 for title, body, w in [
         ("Yankees Trade José Caballero To Mariners", "", [("traded", "SEA", "José Caballero", "NYY")]),
