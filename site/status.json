@@ -1,6 +1,6 @@
 {
- "built": "2026-12-02T01:50:16-05:00",
- "updated": "2026-12-02T01:50:18-05:00",
+ "built": "2026-12-02T02:38:11-05:00",
+ "updated": "2026-12-02T02:38:13-05:00",
  "free_agents": [
   {
    "pid": "621493",
@@ -10,8 +10,8 @@
    "source": null
   },
   {
-   "pid": "608348",
-   "name": "Carson Kelly",
+   "pid": "641487",
+   "name": "J.P. Crawford",
    "status": "Available",
    "team": null,
    "source": null
@@ -80,15 +80,8 @@
    "source": null
   },
   {
-   "pid": "641487",
-   "name": "J.P. Crawford",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "664040",
-   "name": "Brandon Lowe",
+   "pid": "656427",
+   "name": "Jack Flaherty",
    "status": "Available",
    "team": null,
    "source": null
@@ -108,13 +101,6 @@
    "source": null
   },
   {
-   "pid": "663757",
-   "name": "Trent Grisham",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
    "pid": "656794",
    "name": "Sean Newcomb",
    "status": "Available",
@@ -129,6 +115,27 @@
    "source": null
   },
   {
+   "pid": "643446",
+   "name": "Jeff McNeil",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "664040",
+   "name": "Brandon Lowe",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "608348",
+   "name": "Carson Kelly",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
    "pid": "543807",
    "name": "George Springer",
    "status": "Available",
@@ -136,15 +143,8 @@
    "source": null
   },
   {
-   "pid": "656427",
-   "name": "Jack Flaherty",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "607536",
-   "name": "Kyle Freeland",
+   "pid": "663757",
+   "name": "Trent Grisham",
    "status": "Available",
    "team": null,
    "source": null
@@ -189,13 +189,6 @@
   {
    "pid": "680869",
    "name": "Zack Gelof",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "669364",
-   "name": "Xavier Edwards",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -257,6 +250,13 @@
    "source": null
   },
   {
+   "pid": "669364",
+   "name": "Xavier Edwards",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
    "pid": "672515",
    "name": "Gabriel Moreno",
    "status": "Waiting",
@@ -294,13 +294,6 @@
   {
    "pid": "686527",
    "name": "Dominic Canzone",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "665833",
-   "name": "Oneil Cruz",
    "status": "Waiting",
    "team": null,
    "source": null
