@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-02-0825",
+ "data_day": "2026-12-02-1249",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-01",
- "built": "2026-12-02T08:47:16-05:00",
+ "built": "2026-12-02T13:13:58-05:00",
  "typical_price": 0,
  "free_agents": {
   "621493": {
@@ -98,7 +98,7 @@
     "SF": [
      "realistic"
     ],
-    "WSH": [
+    "STL": [
      "allin"
     ]
    },
@@ -119,7 +119,8 @@
      "realistic"
     ],
     "SF": [
-     "realistic"
+     "realistic",
+     "allin"
     ]
    },
    "price": 12.3,
@@ -154,9 +155,6 @@
      "allin"
     ],
     "CWS": [
-     "allin"
-    ],
-    "STL": [
      "allin"
     ]
    },
@@ -193,9 +191,6 @@
      "allin"
     ],
     "NYY": [
-     "allin"
-    ],
-    "SF": [
      "allin"
     ]
    },
@@ -293,15 +288,25 @@
    "price": 10.1,
    "years": 1
   },
-  "643446": {
-   "name": "Jeff McNeil",
-   "war": 0.6,
+  "543807": {
+   "name": "George Springer",
+   "war": 0.8,
    "picks": {
     "HOU": [
      "realistic"
+    ],
+    "LAA": [
+     "realistic"
+    ],
+    "NYY": [
+     "realistic",
+     "allin"
+    ],
+    "STL": [
+     "realistic"
     ]
    },
-   "price": 6.2,
+   "price": 8.2,
    "years": 1
   },
   "664040": {
@@ -342,24 +347,6 @@
    "price": 12.0,
    "years": 2
   },
-  "543807": {
-   "name": "George Springer",
-   "war": 0.8,
-   "picks": {
-    "LAA": [
-     "realistic"
-    ],
-    "NYY": [
-     "realistic",
-     "allin"
-    ],
-    "STL": [
-     "realistic"
-    ]
-   },
-   "price": 8.2,
-   "years": 1
-  },
   "663757": {
    "name": "Trent Grisham",
    "war": 1.4,
@@ -376,6 +363,17 @@
     ]
    },
    "price": 18.9,
+   "years": 1
+  },
+  "607536": {
+   "name": "Kyle Freeland",
+   "war": 0.6,
+   "picks": {
+    "WSH": [
+     "allin"
+    ]
+   },
+   "price": 11.5,
    "years": 1
   }
  },
@@ -412,7 +410,7 @@
     "HOU": [
      "allin"
     ],
-    "KC": [
+    "TOR": [
      "allin"
     ]
    },
@@ -442,9 +440,6 @@
      "allin"
     ],
     "LAD": [
-     "allin"
-    ],
-    "TOR": [
      "allin"
     ]
    },
@@ -480,7 +475,8 @@
      "realistic"
     ],
     "KC": [
-     "realistic"
+     "realistic",
+     "allin"
     ],
     "PHI": [
      "realistic"
@@ -626,7 +622,8 @@
      "allin"
     ],
     "DET": [
-     "realistic"
+     "realistic",
+     "allin"
     ],
     "STL": [
      "allin"
@@ -643,9 +640,6 @@
    "war": 2.5,
    "picks": {
     "COL": [
-     "allin"
-    ],
-    "DET": [
      "allin"
     ],
     "MIN": [
@@ -5039,9 +5033,6 @@
    "FA"
   ],
   "christianvazquez": [
-   "FA"
-  ],
-  "kenwaldichuk": [
    "FA"
   ],
   "mattwallner": [
