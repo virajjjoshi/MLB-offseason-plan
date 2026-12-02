@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T02:38:14-05:00",
- "built": "2026-12-02T02:38:11-05:00",
+ "updated": "2026-12-02T08:47:18-05:00",
+ "built": "2026-12-02T08:47:16-05:00",
  "moves": [
   {
    "date": "2026-12-01",
@@ -242,7 +242,7 @@
    "name": "Pete Fairbanks",
    "frm": null,
    "to": "STL",
-   "source": "Reported",
+   "source": "Official",
    "years": 1,
    "total": 4.0,
    "link": "https://www.mlbtraderumors.com/2026/12/cardinals-to-sign-pete-fairbanks.html",
@@ -767,6 +767,30 @@
   {
    "date": "2026-12-01",
    "kind": "traded",
+   "name": "Kannon Kemp",
+   "frm": "SD",
+   "to": "BOS",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "unknown"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "traded",
+   "name": "Ryan Lynch",
+   "frm": "SD",
+   "to": "BOS",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "unknown"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "traded",
    "name": "Alex Conover",
    "frm": "SD",
    "to": "BOS",
@@ -791,26 +815,14 @@
   {
    "date": "2026-12-01",
    "kind": "traded",
-   "name": "Charlie Weber",
+   "name": "Luis De Leon",
    "frm": "HOU",
-   "to": "COL",
+   "to": "MIL",
    "source": "Official",
    "years": null,
    "total": null,
    "link": null,
-   "plans": "unknown"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "traded",
-   "name": "Kannon Kemp",
-   "frm": "SD",
-   "to": "BOS",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "unknown"
+   "plans": "next"
   },
   {
    "date": "2026-12-01",
@@ -827,26 +839,14 @@
   {
    "date": "2026-12-01",
    "kind": "traded",
-   "name": "Ryan Lynch",
-   "frm": "SD",
-   "to": "BOS",
+   "name": "Charlie Weber",
+   "frm": "HOU",
+   "to": "COL",
    "source": "Official",
    "years": null,
    "total": null,
    "link": null,
    "plans": "unknown"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "traded",
-   "name": "Luis De Leon",
-   "frm": "HOU",
-   "to": "MIL",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "next"
   },
   {
    "date": "2026-11-30",
