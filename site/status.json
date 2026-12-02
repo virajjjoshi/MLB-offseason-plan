@@ -1,6 +1,6 @@
 {
- "built": "2026-12-01T22:15:45-05:00",
- "updated": "2026-12-01T22:15:47-05:00",
+ "built": "2026-12-01T23:10:42-05:00",
+ "updated": "2026-12-01T23:10:44-05:00",
  "free_agents": [
   {
    "pid": "621493",
@@ -294,6 +294,13 @@
   {
    "pid": "686527",
    "name": "Dominic Canzone",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "665833",
+   "name": "Oneil Cruz",
    "status": "Waiting",
    "team": null,
    "source": null

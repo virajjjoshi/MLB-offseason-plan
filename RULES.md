@@ -72,3 +72,11 @@
 20. A "<Team> To Sign <Player>" headline can be about a minor-league deal ("Pirates To Sign Yohel Pozo, Patrick Monteverde"). If the story's first
     sentence says minor-league deal, and doesn't mention a major-league deal or a dollar amount, it counts as one. With the same headline, a later
     version that doesn't say keeps that answer. In saved posts this changed 3 of 30 signing stories, and all 3 were minor-league deals.
+
+## Written 2026-12-01 about 10:50 PM ET, before any of this code or its results
+21. Terms split across sentences ("agreed to a one-year contract ... Fairbanks will earn $4MM"). Only when rule 14/19 finds no terms. Only the
+    story's first paragraph (the newest dated update, if any), and only sentences that name no other player and aren't about an earlier deal.
+    Length: exactly one "N-year" or "one-year" phrase about a deal, contract, pact or agreement. Money: exactly one dollar amount in a sentence about
+    guaranteed money, worth, salary or what he will earn. Sentences about bonuses, incentives, options, buyouts, posting fees or signing bonuses don't count.
+    **Test before use** on every saved story: the three hand-entered cases (Laureano, Fairbanks, Kimbrel) are checked, every terms result that
+    already exists must stay the same, and every new result is checked by hand against the story. Any wrong result = not installed.

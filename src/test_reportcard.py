@@ -149,6 +149,19 @@ for text, w in {"<p>The Pirates have added a pair of players on minor league agr
                 "<p>The Cubs signed Joe Smith, who was on a minor league deal last year.</p>": None, "": None}.items():
     if R.level(text) != w:
         bad.append(("minor or major league", text, R.level(text)))
+for body, who, w in [
+        ("<p>The Cardinals officially announced their one-year contract with right-handed reliever Pete Fairbanks. It's reportedly a $4MM guarantee "
+         "for the client. Fairbanks can make an additional $10MM in performance bonuses.</p>", "Pete Fairbanks", (1, 4.0)),
+        ("<p>The Rangers announced a three-year deal with starter Shota Imanaga that includes a mutual option for 2030. The client is reportedly "
+         "guaranteed $51MM.</p>", "Shota Imanaga", (3, 51.0)),
+        ("<p>Craig Kimbrel has agreed to a major league contract. The deal is worth $1.5MM. He could earn up to $1.5MM more in bonuses.</p>", "Craig Kimbrel", (None, None)),
+        ("<p>Dec. 1, 9:40am: Laureano is guaranteed $10MM.</p><p>Nov. 30: The Phillies agreed to a one-year, $12MM contract with Daulton Varsho.</p>",
+         "Ramón Laureano", (None, None)),
+        ("<p>He agreed to a one-year deal. Last winter he signed a two-year, $20MM contract. He'll earn $5MM.</p>", "A Guy", (1, 5.0)),
+        ("<p>He agreed to a one-year deal worth $5MM, and there's a $7MM club option.</p>", "A Guy", (None, None)),
+        ("<p>The Mets added a one-year deal with Joe Smith and will pay Al Jones $5MM.</p>", "Joe Smith", (None, None))]:
+    if R.split_terms(body, who, {"aljones": ["NYM"]}) != w:
+        bad.append(("split terms", who, R.split_terms(body, who, {"aljones": ["NYM"]})))
 angels = "<p>signed Will Benson, Bailey Falter and Zack Short. Like Falter, he left Cincinnati. Benson ran. Falter, Short</p>"
 for title, body, w in [
         ("Yankees Trade José Caballero To Mariners", "", [("traded", "SEA", "José Caballero", "NYY")]),

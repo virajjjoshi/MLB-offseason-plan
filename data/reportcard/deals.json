@@ -829,13 +829,26 @@
  },
  {
   "link": "https://www.mlbtraderumors.com/2026/12/giants-trade-carson-seymour-blue-jays.html",
-  "title": "Blue Jays To Acquire Carson Seymour From Giants",
+  "title": "Blue Jays, Giants Swap Carson Seymour For Brendan Cellucci",
   "time": "2026-12-02T00:47:21+00:00",
-  "updated": "2026-12-02T00:47:21+00:00",
-  "noted": "2026-12-02T00:55:16+00:00",
+  "updated": "2026-12-02T01:41:21+00:00",
+  "noted": "2026-12-02T04:10:43+00:00",
   "kind": "traded",
   "team": "TOR",
   "frm": "SF",
+  "name": "Brendan Cellucci",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/giants-trade-carson-seymour-blue-jays.html",
+  "title": "Blue Jays, Giants Swap Carson Seymour For Brendan Cellucci",
+  "time": "2026-12-02T00:47:21+00:00",
+  "updated": "2026-12-02T01:41:21+00:00",
+  "noted": "2026-12-02T04:10:43+00:00",
+  "kind": "traded",
+  "team": "SF",
+  "frm": "TOR",
   "name": "Carson Seymour",
   "years": null,
   "total": null
@@ -928,6 +941,21 @@
   "team": "HOU",
   "frm": "COL",
   "name": "Jeff Criswell",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "espn:2026-12-01:traded:SF:brendancellucci",
+  "title": "ESPN: Activated 2B Charles McAdoo, OF Brett Bateman and C Brandon Valenzuela. Acquired RHP Carson Seymour from San Francisco in exchange for LHP B",
+  "time": "2026-12-02T03:46:42+00:00",
+  "updated": "2026-12-02T03:46:42+00:00",
+  "noted": "2026-12-02T03:46:42+00:00",
+  "date": "2026-12-01",
+  "src": "ESPN",
+  "kind": "traded",
+  "team": "SF",
+  "frm": "TOR",
+  "name": "Brendan Cellucci",
   "years": null,
   "total": null
  }

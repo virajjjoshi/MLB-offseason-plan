@@ -322,6 +322,32 @@ def level(body):
     return "major" if MAJOR.search(x) else "minor" if MINOR.search(x) and not PAST.search(x) else None
 
 
+SPLIT_YR = re.compile(r"\b(" + "|".join(NUM) + r"|\d{1,2})-year\b(?=[^.]{0,40}\b(?:deal|contract|pact|agreement|extension)\b)", re.I)
+SPLIT_MONEY = re.compile(r"\$(\d+(?:\.\d+)?)MM\b")
+SPLIT_PAY = re.compile(r"\b(?:guarantee[ds]?|worth|salary|earn|earns|will be paid|will make|valued at|for)\b",re.I)
+SPLIT_SIDE = re.compile(r"\b(?:bonus(?:es)?|incentives?|options?|buyout|posting fee|escalators?|opt-outs?|could (?:make|earn) (?:an )?additional|up to|max(?:imum)?)\b",re.I)
+SPLIT_DATE = r"(?:(?:today|(?:jan|feb|mar|apr|may|june?|july?|aug|sept?|oct|nov|dec)[a-z]*\.? \d+)(?:, \d+:\d\d ?[ap]m)?|\d+:\d\d ?[ap]m)(?: C[DS]?T)?:"
+def first_par(body):
+    paras=[p.strip() for p in re.split(r"</p>|\n\s*\n",body or "") if plain(p).strip()]
+    return plain(paras[0]).strip() if paras else ""
+def split_terms(body, who, teams):
+    """(years, total) from terms split across sentences of the first paragraph (rule 21). Fairbanks: "one-year contract ... $4MM guarantee"."""
+    p=re.sub(r"^"+SPLIT_DATE+r" *","",first_par(body),flags=re.I)
+    me=norm(who); last=lambda n: re.sub(r" (?:Jr\.|Sr\.|II|III)$","",n).split()[-1]
+    linked=[plain(x).strip() for x in re.findall(r"<strong>\s*<a [^>]*baseball-reference[^>]*>(.*?)</a>",body or "",re.S)]
+    sur={last(n) for n in linked if n and norm(n)!=me}-{last(who)}
+    keep=[]
+    for x in re.split(r"(?<!Jr\.)(?<!St\.)(?<=[\w)%]\.)\s+(?=[A-Z])",p):
+        n=norm(x)
+        if PAST.search(x) or any(re.search(rf"\b{re.escape(w)}\b",x) for w in sur) or any(len(k)>7 and k in n and k not in me and me not in k for k in teams): continue
+        keep.append(x)
+    ys={(NUM.get(m.lower()) or int(m)) for x in keep for m in SPLIT_YR.findall(x)}
+    ms={float(m) for x in keep if SPLIT_PAY.search(x) and not SPLIT_SIDE.search(x) for m in SPLIT_MONEY.findall(x)}
+    if len(ys)!=1 or len(ms)!=1: return None,None
+    y,t=ys.pop(),ms.pop()
+    return (y,t) if 1<=y<=15 and .7<=t/y<=80 else (None,None)
+
+
 def merge_deals(*lists):
     """Newest version of each post wins, so a corrected headline replaces the old one. The first post time is kept (rule 10)."""
     posts = {}
@@ -456,6 +482,8 @@ def headlines(L):
         for kind, club, who, frm in found:
             text = i.findtext("description") if kind in ("signed", "extended") and len(found) == 1 else ""
             y, tot = own_terms(text, body, who, teams)
+            if text and tot is None:
+                y, tot = split_terms(body, who, teams)
             loose = list(terms_in(text))                        # what the old rule would have saved
             at = teams.get(norm(who), [])
             frm = frm or (at[0] if kind == "traded" and len(at) == 1 and at[0] not in (club, "FA") else None)
