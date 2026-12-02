@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-01T23:10:44-05:00",
+ "updated": "2026-12-01T23:27:24-05:00",
  "built": "2026-12-01T23:10:42-05:00",
  "moves": [
+  {
+   "date": "2026-12-01",
+   "kind": "minor",
+   "name": "Anthony Banda",
+   "frm": null,
+   "to": "AZ",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-anthony-banda-to-minor-league-deal.html",
+   "plans": "next",
+   "time": "2026-12-02T04:23:01+00:00"
+  },
   {
    "date": "2026-12-01",
    "kind": "traded",

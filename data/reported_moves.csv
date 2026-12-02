@@ -10,12 +10,12 @@ Kevin Gausman,DET,1,25,pending physical,ESPN 2026-11-25
 Tyrone Taylor,CWS,2,17,agreed,ESPN 2026-11-24
 Griffin Canning,STL,1,,agreed; terms not reported,ESPN 2026-11-28
 Edmundo Sosa,MIN,2,17.5,agreed,MLB Trade Rumors 2026-11-30
-Ty France,SD,,,reported; terms not reported,MLB.com 2026-11-29
+Ty France,SD,6,45,reported; terms not reported,MLB.com 2026-11-29; terms from https://www.mlbtraderumors.com/2026/12/padres-close-to-agreement-with-ty-france.html
 Cedric Mullins,TEX,1,3.75,official,CBS 2026-11-30
 Luke Raley,TEX,1,3.25,official,MLBTR 2026-11-30
-Shane Bieber,SD,,,reported; terms not reported,MLB.com 2026-11-29
+Shane Bieber,SD,1,6,reported; terms not reported,MLB.com 2026-11-29; terms from https://www.mlbtraderumors.com/2026/12/padres-to-sign-shane-bieber.html
 Frankie Montas,CIN,1,5,agreed (plus incentives),CBS 2026-11-30
-Hiromi Itoh,CHC,,,reported; terms not reported,ESPN 2026-11-27
+Hiromi Itoh,CHC,1,8,reported; terms not reported,ESPN 2026-11-27; terms from https://www.mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html
 Jimmy Herget,CIN,1,,reported; terms not reported,MLB.com 2026-11-29
 Enyel De Los Santos,CIN,1,2.6,agreed,CBS 2026-11-30
 Ryan Yarbrough,CHC,1,,reported; terms not reported,MLB.com 2026-11-29
@@ -39,9 +39,12 @@ Daulton Varsho,PHI,1,12,agreed,MLBTR 2026-11-30 (Gelb)
 Clay Holmes,LAD,2,34,agreed,ESPN + MLBTR 2026-11-30
 Paul Blackburn,NYY,2,12,agreed,MLBTR 2026-11-30 (Castillo)
 Matthew Boyd,TB,1,13,agreed,ESPN + MLBTR 2026-11-30
+Ramón Laureano,PHI,1,10,"agreed, pending a physical",2026-12-01: $10M guaranteed (Nightengale via MLB Trade Rumors); one year (Heyman via 97.3 ESPN)
+Craig Kimbrel,KC,1,1.5,"agreed, major-league contract",2026-12-01: $1.5M (Feinsand via MLB Trade Rumors); one year (Heyman via Rotowire and NBC Sports)
+Pete Fairbanks,STL,1,4,"agreed, pending a physical","2026-12-01: one year (Katie Woo), $4M (Jeff Passan), via MLB Trade Rumors"
 Pavin Smith,OFF,,,reported minor-league deal (CIN),auto: https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html
 Taylor Hearn,WSH,1,2.5,agreed,auto: https://www.mlbtraderumors.com/2026/11/nationals-to-sign-taylor-hearn.html
-Gleyber Torres,PHI,1,12,agreed,auto: https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html
+Gleyber Torres,PHI,1,12,agreed,auto: https://www.mlbtraderumors.com/2026/12/phillies-to-sign-gleyber-torres.html
 Zack Littell,OFF,,,reported minor-league deal (TB),auto: https://www.mlbtraderumors.com/2026/11/rays-sign-zack-littell-to-minors-contract.html
 Riley Thompson,NYM,2,7,agreed,auto: https://www.mlbtraderumors.com/2026/11/mets-to-sign-riley-thompson.html
 Jonathan Hernández,OFF,,,reported minor-league deal (AZ),auto: https://www.mlbtraderumors.com/2026/11/d-backs-lamonte-wade-jr-agree-to-minor-league-deal.html
@@ -50,5 +53,19 @@ Bailey Falter,OFF,,,reported minor-league deal (LAA),auto: https://www.mlbtrader
 Zack Short,OFF,,,reported minor-league deal (LAA),auto: https://www.mlbtraderumors.com/2026/11/angels-sign-will-benson-bailey-falter-zack-short.html
 Carson Palmquist,OFF,,,reported minor-league deal (WSH),auto: https://www.mlbtraderumors.com/2026/11/nationals-re-sign-carson-palmquist-to-minors-contract.html
 Myles Straw,KC,1,4.5,agreed,auto: https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html
-Jeffrey Springs,TB,1,4,agreed,auto: https://www.mlbtraderumors.com/2026/11/rays-to-sign-jeffrey-springs.html
+Jeffrey Springs,TB,1,4,agreed,auto: https://www.mlbtraderumors.com/2026/12/rays-to-sign-jeffrey-springs.html
 Dylan Ross,OFF,,,reported minor-league deal (DET),auto: https://www.mlbtraderumors.com/2026/11/tigers-sign-dylan-ross-to-minor-league-deal.html
+Aaron Civale,BOS,1,4,agreed,auto: https://www.mlbtraderumors.com/2026/12/red-sox-to-sign-aaron-civale.html
+Randal Grichuk,MIA,1,5,agreed,auto: https://www.mlbtraderumors.com/2026/12/marlins-sign-randal-grichuk.html
+Patrick Monteverde,OFF,,,reported minor-league deal (PIT),auto: https://www.mlbtraderumors.com/2026/12/pirates-to-sign-yohel-pozo-patrick-monteverde.html
+Yohel Pozo,OFF,,,reported minor-league deal (PIT),auto: https://www.mlbtraderumors.com/2026/12/pirates-to-sign-yohel-pozo-patrick-monteverde.html
+Gavin Lux,OFF,,,reported minor-league deal (CIN),auto: https://www.mlbtraderumors.com/2026/12/reds-re-sign-gavin-lux-minors.html
+Zach Brzykcy,OFF,,,reported minor-league deal (CIN),auto: https://www.mlbtraderumors.com/2026/12/reds-re-sign-gavin-lux-minors.html
+Yoán Moncada,OFF,,,reported minor-league deal (CHC),auto: https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html
+Victor Robles,OFF,,,reported minor-league deal (NYY),auto: https://www.mlbtraderumors.com/2026/12/yankees-victor-robles-agree-to-minor-league-deal.html
+Taylor Trammell,OFF,,,reported minor-league deal (ATL),auto: https://www.mlbtraderumors.com/2026/12/braves-taylor-trammell-agree-to-minor-league-deal.html
+Michael Soroka,MIL,1,16.5,agreed,auto: https://www.mlbtraderumors.com/2026/12/brewers-to-sign-michael-soroka.html
+Davis Schneider,OFF,,,reported minor-league deal (DET),auto: https://www.mlbtraderumors.com/2026/12/tigers-sign-davis-schneider-to-minors-deal.html
+Ethan Roberts,OFF,,,reported minor-league deal (NYM),auto: https://www.mlbtraderumors.com/2026/12/mets-ethan-roberts-agree-to-minor-league-deal.html
+Nick Pivetta,WSH,1,10,agreed,auto: https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html
+Albert Suárez,OFF,,,reported minor-league deal (TB),auto: https://www.mlbtraderumors.com/2026/12/rays-sign-albert-suarez-pitcher-orioles.html
