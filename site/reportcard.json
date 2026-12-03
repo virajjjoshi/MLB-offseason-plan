@@ -1,7 +1,7 @@
 {
  "name": "2026-11-30_v9",
  "locked_at": "2026-11-30T17:39:37-05:00",
- "updated": "2026-12-02T20:36:25+00:00",
+ "updated": "2026-12-03T04:16:12+00:00",
  "typical_price": 10.0,
  "summary": {
   "team": {
@@ -1313,8 +1313,16 @@
    "source": null
   }
  ],
- "news_checked": "2026-12-02T20:36:25+00:00",
+ "news_checked": "2026-12-03T04:16:12+00:00",
  "news": [
+  {
+   "link": "https://www.mlbtraderumors.com/2026/12/the-latest-on-a-brandon-lowe-pirates-reunion.html",
+   "title": "The Latest On A Brandon Lowe/Pirates Reunion",
+   "time": "2026-12-03T02:57:40+00:00",
+   "kind": "mention",
+   "team": null,
+   "player": "brandonlowe"
+  },
   {
    "link": "https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html",
    "title": "Nationals To Sign Nick Pivetta",

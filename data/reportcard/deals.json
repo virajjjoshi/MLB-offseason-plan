@@ -1051,5 +1051,44 @@
   "name": "Tristan Gray",
   "years": null,
   "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/athletics-sign-george-valera-to-minor-league-deal.html",
+  "title": "Athletics Sign George Valera To Minor League Deal",
+  "time": "2026-12-02T23:45:15+00:00",
+  "updated": "2026-12-02T23:45:15+00:00",
+  "noted": "2026-12-03T04:16:12+00:00",
+  "kind": "minor",
+  "team": "ATH",
+  "frm": null,
+  "name": "George Valera",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/yankees-greg-jones-agree-to-minor-league-deal.html",
+  "title": "Yankees, Greg Jones Agree To Minor League Deal",
+  "time": "2026-12-03T01:21:19+00:00",
+  "updated": "2026-12-03T01:21:19+00:00",
+  "noted": "2026-12-03T04:16:12+00:00",
+  "kind": "minor",
+  "team": "NYY",
+  "frm": null,
+  "name": "Greg Jones",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/npbs-chunichi-dragons-re-sign-kyle-muller.html",
+  "title": "NPB’s Chunichi Dragons Re-Sign Kyle Muller",
+  "time": "2026-12-03T04:02:44+00:00",
+  "updated": "2026-12-03T04:02:44+00:00",
+  "noted": "2026-12-03T04:16:12+00:00",
+  "kind": "abroad",
+  "team": "OFF",
+  "frm": null,
+  "name": "Kyle Muller",
+  "years": null,
+  "total": null
  }
 ]
