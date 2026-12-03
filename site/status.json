@@ -1,24 +1,17 @@
 {
- "built": "2026-12-02T15:35:17-05:00",
- "updated": "2026-12-02T15:35:19-05:00",
+ "built": "2026-12-03T08:18:41+00:00",
+ "updated": "2026-12-03T08:18:42+00:00",
  "free_agents": [
+  {
+   "pid": "656427",
+   "name": "Jack Flaherty",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
   {
    "pid": "621493",
    "name": "Taylor Ward",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "641487",
-   "name": "J.P. Crawford",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "664023",
-   "name": "Ian Happ",
    "status": "Available",
    "team": null,
    "source": null
@@ -31,15 +24,22 @@
    "source": null
   },
   {
-   "pid": "605135",
-   "name": "Chris Bassitt",
+   "pid": "641927",
+   "name": "Bailey Ober",
    "status": "Available",
    "team": null,
    "source": null
   },
   {
-   "pid": "605540",
-   "name": "Brandon Woodruff",
+   "pid": "592866",
+   "name": "Trevor Williams",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "663757",
+   "name": "Trent Grisham",
    "status": "Available",
    "team": null,
    "source": null
@@ -59,8 +59,71 @@
    "source": null
   },
   {
-   "pid": "663903",
-   "name": "Brady Singer",
+   "pid": "607536",
+   "name": "Kyle Freeland",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "664023",
+   "name": "Ian Happ",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "605135",
+   "name": "Chris Bassitt",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "605540",
+   "name": "Brandon Woodruff",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "664040",
+   "name": "Brandon Lowe",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "641487",
+   "name": "J.P. Crawford",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "656794",
+   "name": "Sean Newcomb",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "628452",
+   "name": "Raisel Iglesias",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "608348",
+   "name": "Carson Kelly",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "543807",
+   "name": "George Springer",
    "status": "Available",
    "team": null,
    "source": null
@@ -80,77 +143,28 @@
    "source": null
   },
   {
-   "pid": "656427",
-   "name": "Jack Flaherty",
+   "pid": "553993",
+   "name": "Eugenio Suárez",
    "status": "Available",
    "team": null,
    "source": null
   },
   {
-   "pid": "663616",
-   "name": "Trevor Larnach",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "628452",
-   "name": "Raisel Iglesias",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "656794",
-   "name": "Sean Newcomb",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "592866",
-   "name": "Trevor Williams",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "543807",
-   "name": "George Springer",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "664040",
-   "name": "Brandon Lowe",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "608348",
-   "name": "Carson Kelly",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "663757",
-   "name": "Trent Grisham",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "607536",
-   "name": "Kyle Freeland",
+   "pid": "643446",
+   "name": "Jeff McNeil",
    "status": "Available",
    "team": null,
    "source": null
   }
  ],
  "trades": [
+  {
+   "pid": "657277",
+   "name": "Logan Webb",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
   {
    "pid": "676917",
    "name": "Cade Cavalli",
@@ -166,8 +180,8 @@
    "source": null
   },
   {
-   "pid": "670764",
-   "name": "Taylor Walls",
+   "pid": "665161",
+   "name": "Jeremy Peña",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -187,8 +201,8 @@
    "source": null
   },
   {
-   "pid": "680869",
-   "name": "Zack Gelof",
+   "pid": "672282",
+   "name": "Reid Detmers",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -201,15 +215,15 @@
    "source": null
   },
   {
-   "pid": "669022",
-   "name": "MacKenzie Gore",
+   "pid": "693433",
+   "name": "Bryan Woo",
    "status": "Waiting",
    "team": null,
    "source": null
   },
   {
-   "pid": "665161",
-   "name": "Jeremy Peña",
+   "pid": "669022",
+   "name": "MacKenzie Gore",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -222,15 +236,15 @@
    "source": null
   },
   {
-   "pid": "693433",
-   "name": "Bryan Woo",
+   "pid": "669364",
+   "name": "Xavier Edwards",
    "status": "Waiting",
    "team": null,
    "source": null
   },
   {
-   "pid": "672282",
-   "name": "Reid Detmers",
+   "pid": "694384",
+   "name": "Nolan Schanuel",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -250,8 +264,8 @@
    "source": null
   },
   {
-   "pid": "669364",
-   "name": "Xavier Edwards",
+   "pid": "680869",
+   "name": "Zack Gelof",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -264,6 +278,13 @@
    "source": null
   },
   {
+   "pid": "686613",
+   "name": "Hunter Brown",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
    "pid": "686469",
    "name": "Vinnie Pasquantino",
    "status": "Waiting",
@@ -271,15 +292,15 @@
    "source": null
   },
   {
-   "pid": "694384",
-   "name": "Nolan Schanuel",
+   "pid": "665833",
+   "name": "Oneil Cruz",
    "status": "Waiting",
    "team": null,
    "source": null
   },
   {
-   "pid": "686613",
-   "name": "Hunter Brown",
+   "pid": "670764",
+   "name": "Taylor Walls",
    "status": "Waiting",
    "team": null,
    "source": null
