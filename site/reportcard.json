@@ -1,7 +1,7 @@
 {
  "name": "2026-11-30_v9",
  "locked_at": "2026-11-30T17:39:37-05:00",
- "updated": "2026-12-03T04:16:12+00:00",
+ "updated": "2026-12-04T01:55:37+00:00",
  "typical_price": 10.0,
  "summary": {
   "team": {
@@ -1313,8 +1313,16 @@
    "source": null
   }
  ],
- "news_checked": "2026-12-03T04:16:12+00:00",
+ "news_checked": "2026-12-04T01:55:37+00:00",
  "news": [
+  {
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-sign-luis-rengifo-tj-friedl-sauryn-lao-to-minor-league-deals.html",
+   "title": "Padres Sign Luis Rengifo, TJ Friedl, Sauryn Lao To Minor League Deals",
+   "time": "2026-12-03T23:20:03+00:00",
+   "kind": "minor",
+   "team": "SD",
+   "player": "luisrengifo"
+  },
   {
    "link": "https://www.mlbtraderumors.com/2026/12/the-latest-on-a-brandon-lowe-pirates-reunion.html",
    "title": "The Latest On A Brandon Lowe/Pirates Reunion",
@@ -1402,14 +1410,6 @@
    "kind": "mention",
    "team": null,
    "player": "ramonlaureano"
-  },
-  {
-   "link": "https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html",
-   "title": "Phillies To Sign Gleyber Torres",
-   "time": "2026-11-30T22:38:26+00:00",
-   "kind": "signed",
-   "team": "PHI",
-   "player": "gleybertorres"
   }
  ]
 }

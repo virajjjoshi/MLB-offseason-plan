@@ -94,5 +94,13 @@
   "kind": "mention",
   "team": null,
   "player": "brandonlowe"
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/padres-sign-luis-rengifo-tj-friedl-sauryn-lao-to-minor-league-deals.html",
+  "title": "Padres Sign Luis Rengifo, TJ Friedl, Sauryn Lao To Minor League Deals",
+  "time": "2026-12-03T23:20:03+00:00",
+  "kind": "minor",
+  "team": "SD",
+  "player": "luisrengifo"
  }
 ]
