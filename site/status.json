@@ -1,10 +1,10 @@
 {
- "built": "2026-12-04T07:27:12+00:00",
- "updated": "2026-12-04T07:27:14+00:00",
+ "built": "2026-12-04T13:23:51-05:00",
+ "updated": "2026-12-04T13:23:53-05:00",
  "free_agents": [
   {
-   "pid": "656427",
-   "name": "Jack Flaherty",
+   "pid": "663757",
+   "name": "Trent Grisham",
    "status": "Available",
    "team": null,
    "source": null
@@ -38,8 +38,8 @@
    "source": null
   },
   {
-   "pid": "663757",
-   "name": "Trent Grisham",
+   "pid": "656427",
+   "name": "Jack Flaherty",
    "status": "Available",
    "team": null,
    "source": null
@@ -59,8 +59,8 @@
    "source": null
   },
   {
-   "pid": "621111",
-   "name": "Walker Buehler",
+   "pid": "592662",
+   "name": "Robbie Ray",
    "status": "Available",
    "team": null,
    "source": null
@@ -80,22 +80,15 @@
    "source": null
   },
   {
-   "pid": "663616",
-   "name": "Trevor Larnach",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "663903",
-   "name": "Brady Singer",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
    "pid": "664040",
    "name": "Brandon Lowe",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "663616",
+   "name": "Trevor Larnach",
    "status": "Available",
    "team": null,
    "source": null
@@ -129,8 +122,8 @@
    "source": null
   },
   {
-   "pid": "592662",
-   "name": "Robbie Ray",
+   "pid": "641927",
+   "name": "Bailey Ober",
    "status": "Available",
    "team": null,
    "source": null
@@ -143,8 +136,15 @@
    "source": null
   },
   {
-   "pid": "643446",
-   "name": "Jeff McNeil",
+   "pid": "553993",
+   "name": "Eugenio Suárez",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "663903",
+   "name": "Brady Singer",
    "status": "Available",
    "team": null,
    "source": null
@@ -194,8 +194,8 @@
    "source": null
   },
   {
-   "pid": "672282",
-   "name": "Reid Detmers",
+   "pid": "680869",
+   "name": "Zack Gelof",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -208,13 +208,6 @@
    "source": null
   },
   {
-   "pid": "693433",
-   "name": "Bryan Woo",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
    "pid": "669127",
    "name": "Shea Langeliers",
    "status": "Waiting",
@@ -222,8 +215,15 @@
    "source": null
   },
   {
-   "pid": "669364",
-   "name": "Xavier Edwards",
+   "pid": "693433",
+   "name": "Bryan Woo",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "672282",
+   "name": "Reid Detmers",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -250,8 +250,8 @@
    "source": null
   },
   {
-   "pid": "680869",
-   "name": "Zack Gelof",
+   "pid": "669364",
+   "name": "Xavier Edwards",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -287,13 +287,6 @@
   {
    "pid": "669022",
    "name": "MacKenzie Gore",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "677649",
-   "name": "Ezequiel Duran",
    "status": "Waiting",
    "team": null,
    "source": null
