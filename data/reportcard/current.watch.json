@@ -1,28 +1,24 @@
 {
  "name": "current",
- "data_day": "2026-12-05-0105",
+ "data_day": "2026-12-05-1216",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-04",
- "built": "2026-12-05T01:25:55+00:00",
+ "built": "2026-12-05T12:36:50+00:00",
  "typical_price": 0,
  "free_agents": {
-  "663757": {
-   "name": "Trent Grisham",
-   "war": 1.4,
+  "656427": {
+   "name": "Jack Flaherty",
+   "war": 1.1,
    "picks": {
     "ATH": [
      "allin"
     ],
-    "KC": [
-     "realistic",
-     "allin"
-    ],
-    "MIA": [
+    "WSH": [
      "allin"
     ]
    },
-   "price": 18.5,
-   "years": 1
+   "price": 18.2,
+   "years": 2
   },
   "621493": {
    "name": "Taylor Ward",
@@ -32,17 +28,18 @@
      "realistic",
      "allin"
     ],
-    "PHI": [
-     "allin"
-    ],
-    "SF": [
+    "MIA": [
      "allin"
     ],
     "STL": [
      "allin"
+    ],
+    "TOR": [
+     "realistic",
+     "allin"
     ]
    },
-   "price": 15.2,
+   "price": 15.5,
    "years": 2
   },
   "605540": {
@@ -52,18 +49,18 @@
     "AZ": [
      "realistic"
     ],
-    "SEA": [
+    "CWS": [
+     "allin"
+    ],
+    "NYY": [
      "allin"
     ],
     "SF": [
      "realistic",
      "allin"
-    ],
-    "STL": [
-     "allin"
     ]
    },
-   "price": 12.2,
+   "price": 12.1,
    "years": 1
   },
   "642397": {
@@ -74,10 +71,10 @@
      "realistic",
      "allin"
     ],
-    "CHC": [
+    "CWS": [
      "allin"
     ],
-    "KC": [
+    "TEX": [
      "allin"
     ],
     "WSH": [
@@ -94,40 +91,39 @@
     "AZ": [
      "allin"
     ],
+    "COL": [
+     "allin"
+    ],
     "CWS": [
      "allin"
     ],
-    "TEX": [
-     "allin"
-    ],
-    "WSH": [
+    "STL": [
      "allin"
     ]
    },
    "price": 10.1,
    "years": 1
   },
-  "656427": {
-   "name": "Jack Flaherty",
-   "war": 1.1,
+  "663757": {
+   "name": "Trent Grisham",
+   "war": 1.4,
    "picks": {
     "BAL": [
      "realistic"
     ],
-    "SF": [
+    "KC": [
+     "realistic",
+     "allin"
+    ],
+    "STL": [
      "allin"
     ],
     "TOR": [
-     "realistic",
-     "allin"
-    ],
-    "WSH": [
-     "realistic",
      "allin"
     ]
    },
    "price": 18.4,
-   "years": 2
+   "years": 1
   },
   "668227": {
    "name": "Randy Arozarena",
@@ -137,17 +133,18 @@
      "allin"
     ],
     "CHC": [
+     "realistic",
+     "allin"
+    ],
+    "CIN": [
      "allin"
     ],
     "LAA": [
      "realistic",
      "allin"
-    ],
-    "TOR": [
-     "allin"
     ]
    },
-   "price": 39.4,
+   "price": 39.1,
    "years": 4
   },
   "663554": {
@@ -157,14 +154,18 @@
     "BOS": [
      "allin"
     ],
-    "SEA": [
-     "realistic"
-    ],
-    "TB": [
+    "CHC": [
      "allin"
+    ],
+    "SEA": [
+     "realistic",
+     "allin"
+    ],
+    "WSH": [
+     "realistic"
     ]
    },
-   "price": 14.4,
+   "price": 14.3,
    "years": 1
   },
   "592662": {
@@ -174,26 +175,17 @@
     "BOS": [
      "allin"
     ],
-    "LAA": [
-     "realistic"
-    ],
-    "NYY": [
-     "allin"
-    ],
-    "SF": [
+    "NYM": [
      "allin"
     ]
    },
-   "price": 11.2,
+   "price": 11.1,
    "years": 1
   },
   "664023": {
    "name": "Ian Happ",
    "war": 2.0,
    "picks": {
-    "CHC": [
-     "realistic"
-    ],
     "CIN": [
      "realistic"
     ],
@@ -202,116 +194,28 @@
     ],
     "LAA": [
      "allin"
-    ]
-   },
-   "price": 26.1,
-   "years": 2
-  },
-  "605135": {
-   "name": "Chris Bassitt",
-   "war": 0.7,
-   "picks": {
-    "CHC": [
-     "realistic"
     ],
     "PHI": [
      "allin"
-    ],
-    "SF": [
-     "realistic"
     ]
    },
-   "price": 11.7,
-   "years": 1
-  },
-  "664040": {
-   "name": "Brandon Lowe",
-   "war": 2.0,
-   "picks": {
-    "CIN": [
-     "allin"
-    ],
-    "HOU": [
-     "allin"
-    ],
-    "LAA": [
-     "allin"
-    ],
-    "TEX": [
-     "allin"
-    ]
-   },
-   "price": 27.3,
-   "years": 3
-  },
-  "663616": {
-   "name": "Trevor Larnach",
-   "war": 0.7,
-   "picks": {
-    "CIN": [
-     "allin"
-    ],
-    "COL": [
-     "allin"
-    ],
-    "HOU": [
-     "realistic"
-    ],
-    "TOR": [
-     "realistic"
-    ]
-   },
-   "price": 7.1,
-   "years": 1
-  },
-  "641487": {
-   "name": "J.P. Crawford",
-   "war": 1.2,
-   "picks": {
-    "CWS": [
-     "allin"
-    ],
-    "SEA": [
-     "allin"
-    ],
-    "STL": [
-     "allin"
-    ]
-   },
-   "price": 15.6,
-   "years": 1
-  },
-  "656794": {
-   "name": "Sean Newcomb",
-   "war": 0.6,
-   "picks": {
-    "CWS": [
-     "allin"
-    ],
-    "KC": [
-     "realistic"
-    ],
-    "STL": [
-     "allin"
-    ]
-   },
-   "price": 11.4,
+   "price": 25.9,
    "years": 2
   },
   "628452": {
    "name": "Raisel Iglesias",
    "war": 0.6,
    "picks": {
+    "CLE": [
+     "allin"
+    ],
     "CWS": [
      "allin"
     ],
+    "LAA": [
+     "allin"
+    ],
     "STL": [
-     "allin"
-    ],
-    "TEX": [
-     "allin"
-    ],
-    "WSH": [
      "allin"
     ]
    },
@@ -328,39 +232,104 @@
     "LAA": [
      "realistic"
     ],
-    "NYY": [
+    "SEA": [
      "allin"
     ],
     "SF": [
      "realistic"
     ]
    },
-   "price": 12.4,
+   "price": 12.3,
    "years": 2
   },
-  "641927": {
-   "name": "Bailey Ober",
+  "605135": {
+   "name": "Chris Bassitt",
+   "war": 0.7,
+   "picks": {
+    "DET": [
+     "allin"
+    ],
+    "LAA": [
+     "realistic"
+    ],
+    "NYY": [
+     "realistic"
+    ],
+    "SF": [
+     "realistic",
+     "allin"
+    ]
+   },
+   "price": 11.7,
+   "years": 1
+  },
+  "663616": {
+   "name": "Trevor Larnach",
+   "war": 0.7,
+   "picks": {
+    "HOU": [
+     "realistic"
+    ]
+   },
+   "price": 6.8,
+   "years": 1
+  },
+  "664040": {
+   "name": "Brandon Lowe",
+   "war": 2.0,
+   "picks": {
+    "HOU": [
+     "allin"
+    ],
+    "LAA": [
+     "allin"
+    ],
+    "SF": [
+     "allin"
+    ],
+    "TEX": [
+     "allin"
+    ]
+   },
+   "price": 27.0,
+   "years": 3
+  },
+  "656794": {
+   "name": "Sean Newcomb",
    "war": 0.6,
    "picks": {
     "HOU": [
      "allin"
-    ]
-   },
-   "price": 11.2,
-   "years": 1
-  },
-  "543807": {
-   "name": "George Springer",
-   "war": 0.8,
-   "picks": {
-    "LAA": [
+    ],
+    "KC": [
+     "realistic",
      "allin"
     ],
-    "NYY": [
-     "realistic"
+    "TEX": [
+     "allin"
     ]
    },
-   "price": 8.6,
+   "price": 11.3,
+   "years": 2
+  },
+  "641487": {
+   "name": "J.P. Crawford",
+   "war": 1.2,
+   "picks": {
+    "NYY": [
+     "allin"
+    ],
+    "STL": [
+     "allin"
+    ],
+    "TOR": [
+     "allin"
+    ],
+    "WSH": [
+     "allin"
+    ]
+   },
+   "price": 15.4,
    "years": 1
   },
   "553993": {
@@ -371,7 +340,7 @@
      "realistic"
     ]
    },
-   "price": 5.6,
+   "price": 5.5,
    "years": 1
   },
   "663903": {
@@ -382,7 +351,18 @@
      "allin"
     ]
    },
-   "price": 10.4,
+   "price": 10.3,
+   "years": 1
+  },
+  "607536": {
+   "name": "Kyle Freeland",
+   "war": 0.6,
+   "picks": {
+    "TOR": [
+     "realistic"
+    ]
+   },
+   "price": 10.3,
    "years": 1
   }
  },
@@ -404,13 +384,13 @@
     "ATH": [
      "allin"
     ],
-    "DET": [
-     "allin"
-    ],
     "SEA": [
      "allin"
     ],
-    "STL": [
+    "TB": [
+     "allin"
+    ],
+    "TOR": [
      "allin"
     ]
    },
@@ -421,9 +401,6 @@
    "war": 2.1,
    "picks": {
     "ATH": [
-     "allin"
-    ],
-    "COL": [
      "allin"
     ],
     "HOU": [
@@ -466,9 +443,6 @@
     ],
     "LAD": [
      "allin"
-    ],
-    "TOR": [
-     "allin"
     ]
    },
    "frm": "STL"
@@ -489,80 +463,12 @@
    },
    "frm": "SEA"
   },
-  "680869": {
-   "name": "Zack Gelof",
-   "war": 2.1,
-   "picks": {
-    "BAL": [
-     "realistic",
-     "allin"
-    ],
-    "COL": [
-     "realistic"
-    ],
-    "KC": [
-     "realistic",
-     "allin"
-    ],
-    "PHI": [
-     "realistic"
-    ]
-   },
-   "frm": "ATH"
-  },
-  "683003": {
-   "name": "Jared Jones",
-   "war": 2.3,
-   "picks": {
-    "BAL": [
-     "allin"
-    ],
-    "MIA": [
-     "allin"
-    ],
-    "PHI": [
-     "allin"
-    ],
-    "TOR": [
-     "allin"
-    ]
-   },
-   "frm": "PIT"
-  },
-  "669127": {
-   "name": "Shea Langeliers",
-   "war": 2.8,
-   "picks": {
-    "CHC": [
-     "realistic"
-    ],
-    "CWS": [
-     "realistic"
-    ],
-    "PHI": [
-     "allin"
-    ],
-    "WSH": [
-     "realistic"
-    ]
-   },
-   "frm": "ATH"
-  },
-  "693433": {
-   "name": "Bryan Woo",
-   "war": 2.3,
-   "picks": {
-    "CHC": [
-     "allin"
-    ]
-   },
-   "frm": "SEA"
-  },
   "672282": {
    "name": "Reid Detmers",
    "war": 2.7,
    "picks": {
-    "CIN": [
+    "BAL": [
+     "realistic",
      "allin"
     ],
     "PIT": [
@@ -578,12 +484,86 @@
    },
    "frm": "LAA"
   },
+  "680869": {
+   "name": "Zack Gelof",
+   "war": 2.1,
+   "picks": {
+    "BAL": [
+     "allin"
+    ],
+    "COL": [
+     "realistic"
+    ],
+    "KC": [
+     "realistic"
+    ],
+    "PHI": [
+     "realistic"
+    ]
+   },
+   "frm": "ATH"
+  },
+  "669127": {
+   "name": "Shea Langeliers",
+   "war": 2.8,
+   "picks": {
+    "CHC": [
+     "realistic"
+    ],
+    "CWS": [
+     "realistic"
+    ],
+    "PHI": [
+     "allin"
+    ],
+    "SF": [
+     "allin"
+    ]
+   },
+   "frm": "ATH"
+  },
+  "693433": {
+   "name": "Bryan Woo",
+   "war": 2.3,
+   "picks": {
+    "CHC": [
+     "allin"
+    ],
+    "MIA": [
+     "allin"
+    ],
+    "STL": [
+     "allin"
+    ]
+   },
+   "frm": "SEA"
+  },
+  "669364": {
+   "name": "Xavier Edwards",
+   "war": 2.5,
+   "picks": {
+    "CIN": [
+     "allin"
+    ],
+    "COL": [
+     "allin"
+    ],
+    "KC": [
+     "allin"
+    ],
+    "MIN": [
+     "allin"
+    ]
+   },
+   "frm": "MIA"
+  },
   "694384": {
    "name": "Nolan Schanuel",
    "war": 1.7,
    "picks": {
     "CLE": [
-     "realistic"
+     "realistic",
+     "allin"
     ],
     "MIA": [
      "realistic"
@@ -597,30 +577,49 @@
    },
    "frm": "LAA"
   },
-  "671056": {
-   "name": "Iván Herrera",
-   "war": 2.6,
+  "672515": {
+   "name": "Gabriel Moreno",
+   "war": 3.5,
    "picks": {
     "CLE": [
      "allin"
     ],
-    "LAA": [
+    "CWS": [
      "allin"
     ],
-    "SF": [
+    "PIT": [
      "allin"
     ],
     "WSH": [
      "allin"
     ]
    },
-   "frm": "STL"
+   "frm": "AZ"
+  },
+  "691587": {
+   "name": "Eury Pérez",
+   "war": 1.8,
+   "picks": {
+    "COL": [
+     "allin"
+    ],
+    "DET": [
+     "allin"
+    ],
+    "HOU": [
+     "allin"
+    ],
+    "LAA": [
+     "allin"
+    ]
+   },
+   "frm": "MIA"
   },
   "670623": {
    "name": "Isaac Paredes",
    "war": 2.5,
    "picks": {
-    "CLE": [
+    "CWS": [
      "allin"
     ],
     "MIL": [
@@ -631,60 +630,7 @@
      "allin"
     ],
     "WSH": [
-     "allin"
-    ]
-   },
-   "frm": "HOU"
-  },
-  "669364": {
-   "name": "Xavier Edwards",
-   "war": 2.5,
-   "picks": {
-    "COL": [
-     "allin"
-    ],
-    "MIN": [
-     "allin"
-    ],
-    "SEA": [
-     "allin"
-    ],
-    "TB": [
-     "allin"
-    ]
-   },
-   "frm": "MIA"
-  },
-  "672515": {
-   "name": "Gabriel Moreno",
-   "war": 3.5,
-   "picks": {
-    "CWS": [
-     "allin"
-    ],
-    "PIT": [
-     "allin"
-    ],
-    "TEX": [
-     "allin"
-    ]
-   },
-   "frm": "AZ"
-  },
-  "686613": {
-   "name": "Hunter Brown",
-   "war": 2.0,
-   "picks": {
-    "CWS": [
-     "allin"
-    ],
-    "MIA": [
-     "allin"
-    ],
-    "NYM": [
-     "allin"
-    ],
-    "PIT": [
+     "realistic",
      "allin"
     ]
    },
@@ -709,24 +655,24 @@
    },
    "frm": "KC"
   },
-  "691587": {
-   "name": "Eury Pérez",
-   "war": 1.8,
+  "671056": {
+   "name": "Iván Herrera",
+   "war": 2.6,
    "picks": {
-    "HOU": [
-     "allin"
-    ],
     "LAA": [
      "allin"
     ],
-    "TB": [
+    "MIA": [
+     "allin"
+    ],
+    "NYM": [
      "allin"
     ],
     "TEX": [
      "allin"
     ]
    },
-   "frm": "MIA"
+   "frm": "STL"
   },
   "669022": {
    "name": "MacKenzie Gore",
@@ -753,6 +699,38 @@
     ]
    },
    "frm": "SEA"
+  },
+  "683003": {
+   "name": "Jared Jones",
+   "war": 2.3,
+   "picks": {
+    "PHI": [
+     "allin"
+    ],
+    "SEA": [
+     "allin"
+    ],
+    "TEX": [
+     "allin"
+    ],
+    "TOR": [
+     "allin"
+    ]
+   },
+   "frm": "PIT"
+  },
+  "686613": {
+   "name": "Hunter Brown",
+   "war": 2.0,
+   "picks": {
+    "PIT": [
+     "allin"
+    ],
+    "TB": [
+     "allin"
+    ]
+   },
+   "frm": "HOU"
   }
  },
  "teams": {
