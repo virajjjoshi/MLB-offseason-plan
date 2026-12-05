@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-04T18:36:03+00:00",
- "built": "2026-12-04T18:36:02+00:00",
+ "updated": "2026-12-05T01:25:57+00:00",
+ "built": "2026-12-05T01:25:55+00:00",
  "moves": [
+  {
+   "date": "2026-12-04",
+   "kind": "minor",
+   "name": "Jair Camargo",
+   "frm": null,
+   "to": "CWS",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/white-sox-jair-camargo-agree-to-minor-league-deal.html",
+   "plans": "in",
+   "time": "2026-12-05T01:19:26+00:00"
+  },
   {
    "date": "2026-12-04",
    "kind": "minor",
@@ -80,6 +93,19 @@
   },
   {
    "date": "2026-12-02",
+   "kind": "minor",
+   "name": "Angel Perdomo",
+   "frm": null,
+   "to": "BAL",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/orioles-sign-angel-perdomo-to-minor-league-deal.html",
+   "plans": "in",
+   "time": "2026-12-04T23:45:09+00:00"
+  },
+  {
+   "date": "2026-12-02",
    "kind": "abroad",
    "name": "Kyle Muller",
    "frm": null,
@@ -135,18 +161,6 @@
    "name": "Jackson Miller",
    "frm": null,
    "to": "TOR",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "minor",
-   "name": "Angel Perdomo",
-   "frm": null,
-   "to": "BAL",
    "source": "Official",
    "years": null,
    "total": null,
@@ -1866,18 +1880,6 @@
    "name": "Rowan Wick",
    "frm": null,
    "to": "SF",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "minor",
-   "name": "Leody Taveras",
-   "frm": null,
-   "to": "NYM",
    "source": "Official",
    "years": null,
    "total": null,
