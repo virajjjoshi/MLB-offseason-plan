@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-05T12:36:51+00:00",
- "built": "2026-12-05T12:36:50+00:00",
+ "updated": "2026-12-05T14:33:46-05:00",
+ "built": "2026-12-05T14:33:40-05:00",
  "moves": [
+  {
+   "date": "2026-12-05",
+   "kind": "minor",
+   "name": "Matt Canterino",
+   "frm": null,
+   "to": "NYM",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/mets-sign-dietrich-enns-matt-canterino-to-minor-league-deals.html",
+   "plans": "in",
+   "time": "2026-12-05T18:28:57+00:00"
+  },
   {
    "date": "2026-12-04",
    "kind": "abroad",
@@ -1473,7 +1486,7 @@
    "source": "Reported",
    "years": 5,
    "total": 72.0,
-   "link": "https://www.mlbtraderumors.com/2026/11/twins-taj-bradley-extension.html",
+   "link": "https://www.mlbtraderumors.com/2026/12/twins-taj-bradley-extension.html",
    "plans": "in",
    "time": "2026-11-30T22:05:33+00:00"
   },
@@ -1868,18 +1881,6 @@
    "date": "2026-11-29",
    "kind": "signed",
    "name": "Jazz Chisholm Jr.",
-   "frm": null,
-   "to": "TOR",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "signed",
-   "name": "Adrian Morejon",
    "frm": null,
    "to": "TOR",
    "source": "Official",

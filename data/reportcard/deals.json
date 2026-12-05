@@ -1233,5 +1233,44 @@
   "name": "Nick Garcia",
   "years": null,
   "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/twins-taj-bradley-extension.html",
+  "title": "Twins Sign Taj Bradley To Five-Year Extension",
+  "time": "2026-12-05T13:26:33+00:00",
+  "updated": "2026-12-05T13:26:33+00:00",
+  "noted": "2026-12-05T13:30:33+00:00",
+  "kind": "extended",
+  "team": "MIN",
+  "frm": null,
+  "name": "Taj Bradley",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/mets-sign-dietrich-enns-matt-canterino-to-minor-league-deals.html",
+  "title": "Mets Sign Dietrich Enns, Matt Canterino To Minor League Deals",
+  "time": "2026-12-05T18:28:57+00:00",
+  "updated": "2026-12-05T18:28:57+00:00",
+  "noted": "2026-12-05T18:51:20+00:00",
+  "kind": "minor",
+  "team": "NYM",
+  "frm": null,
+  "name": "Dietrich Enns",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/mets-sign-dietrich-enns-matt-canterino-to-minor-league-deals.html",
+  "title": "Mets Sign Dietrich Enns, Matt Canterino To Minor League Deals",
+  "time": "2026-12-05T18:28:57+00:00",
+  "updated": "2026-12-05T18:28:57+00:00",
+  "noted": "2026-12-05T18:51:20+00:00",
+  "kind": "minor",
+  "team": "NYM",
+  "frm": null,
+  "name": "Matt Canterino",
+  "years": null,
+  "total": null
  }
 ]
