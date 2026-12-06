@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-06T02:53:49+00:00",
- "built": "2026-12-06T02:53:48+00:00",
+ "updated": "2026-12-06T12:34:38+00:00",
+ "built": "2026-12-06T12:34:36+00:00",
  "moves": [
+  {
+   "date": "2026-12-05",
+   "kind": "abroad",
+   "name": "Jesse Scholtens",
+   "frm": null,
+   "to": "OFF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/kbos-hanwha-eagles-sign-jesse-scholtens.html",
+   "plans": "in",
+   "time": "2026-12-06T04:27:59+00:00"
+  },
   {
    "date": "2026-12-05",
    "kind": "minor",
@@ -1877,18 +1890,6 @@
    "link": "https://www.mlbtraderumors.com/2026/12/twins-sign-drew-waters-outfielder.html",
    "plans": "in",
    "time": "2026-12-02T02:03:02+00:00"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "minor",
-   "name": "Joel Payamps",
-   "frm": null,
-   "to": "NYM",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
   }
  ],
  "labor": [

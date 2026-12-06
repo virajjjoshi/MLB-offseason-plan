@@ -1,6 +1,6 @@
 {
- "built": "2026-12-06T02:53:48+00:00",
- "updated": "2026-12-06T02:53:49+00:00",
+ "built": "2026-12-06T12:34:36+00:00",
+ "updated": "2026-12-06T12:34:37+00:00",
  "free_agents": [
   {
    "pid": "656427",
@@ -80,15 +80,15 @@
    "source": null
   },
   {
-   "pid": "608348",
-   "name": "Carson Kelly",
+   "pid": "543807",
+   "name": "George Springer",
    "status": "Available",
    "team": null,
    "source": null
   },
   {
-   "pid": "605135",
-   "name": "Chris Bassitt",
+   "pid": "621111",
+   "name": "Walker Buehler",
    "status": "Available",
    "team": null,
    "source": null
@@ -110,6 +110,20 @@
   {
    "pid": "656794",
    "name": "Sean Newcomb",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "608348",
+   "name": "Carson Kelly",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "605135",
+   "name": "Chris Bassitt",
    "status": "Available",
    "team": null,
    "source": null
@@ -250,6 +264,13 @@
    "source": null
   },
   {
+   "pid": "686613",
+   "name": "Hunter Brown",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
    "pid": "686469",
    "name": "Vinnie Pasquantino",
    "status": "Waiting",
@@ -280,13 +301,6 @@
   {
    "pid": "683003",
    "name": "Jared Jones",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "686613",
-   "name": "Hunter Brown",
    "status": "Waiting",
    "team": null,
    "source": null

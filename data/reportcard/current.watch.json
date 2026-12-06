@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-06-0228",
+ "data_day": "2026-12-06-1213",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-05",
- "built": "2026-12-06T02:53:48+00:00",
+ "built": "2026-12-06T12:34:36+00:00",
  "typical_price": 0,
  "free_agents": {
   "656427": {
@@ -52,11 +52,10 @@
     "CWS": [
      "allin"
     ],
-    "NYY": [
+    "SF": [
      "allin"
     ],
-    "SF": [
-     "realistic",
+    "STL": [
      "allin"
     ]
    },
@@ -158,8 +157,7 @@
      "allin"
     ],
     "SEA": [
-     "realistic",
-     "allin"
+     "realistic"
     ],
     "WSH": [
      "realistic"
@@ -214,53 +212,34 @@
     ],
     "LAA": [
      "allin"
-    ],
-    "STL": [
-     "allin"
     ]
    },
    "price": 10.4,
    "years": 1
   },
-  "608348": {
-   "name": "Carson Kelly",
-   "war": 1.0,
+  "543807": {
+   "name": "George Springer",
+   "war": 0.8,
    "picks": {
     "DET": [
      "allin"
-    ],
-    "LAA": [
-     "realistic"
-    ],
-    "SEA": [
-     "allin"
-    ],
-    "SF": [
-     "realistic"
-    ]
-   },
-   "price": 12.3,
-   "years": 2
-  },
-  "605135": {
-   "name": "Chris Bassitt",
-   "war": 0.7,
-   "picks": {
-    "DET": [
-     "allin"
-    ],
-    "LAA": [
-     "realistic"
     ],
     "NYY": [
-     "realistic"
-    ],
-    "SF": [
-     "realistic",
      "allin"
     ]
    },
-   "price": 11.7,
+   "price": 8.5,
+   "years": 1
+  },
+  "621111": {
+   "name": "Walker Buehler",
+   "war": 0.5,
+   "picks": {
+    "DET": [
+     "allin"
+    ]
+   },
+   "price": 9.6,
    "years": 1
   },
   "663616": {
@@ -285,6 +264,7 @@
      "allin"
     ],
     "SF": [
+     "realistic",
      "allin"
     ],
     "TEX": [
@@ -305,12 +285,47 @@
      "realistic",
      "allin"
     ],
+    "STL": [
+     "allin"
+    ],
     "TEX": [
      "allin"
     ]
    },
    "price": 11.3,
    "years": 2
+  },
+  "608348": {
+   "name": "Carson Kelly",
+   "war": 1.0,
+   "picks": {
+    "LAA": [
+     "realistic"
+    ],
+    "SEA": [
+     "allin"
+    ]
+   },
+   "price": 11.7,
+   "years": 2
+  },
+  "605135": {
+   "name": "Chris Bassitt",
+   "war": 0.7,
+   "picks": {
+    "LAA": [
+     "realistic"
+    ],
+    "NYY": [
+     "realistic",
+     "allin"
+    ],
+    "SF": [
+     "allin"
+    ]
+   },
+   "price": 11.2,
+   "years": 1
   },
   "641487": {
    "name": "J.P. Crawford",
@@ -319,7 +334,7 @@
     "NYY": [
      "allin"
     ],
-    "STL": [
+    "SEA": [
      "allin"
     ],
     "TOR": [
@@ -443,6 +458,9 @@
     ],
     "LAD": [
      "allin"
+    ],
+    "TEX": [
+     "allin"
     ]
    },
    "frm": "STL"
@@ -529,9 +547,6 @@
     "CHC": [
      "allin"
     ],
-    "MIA": [
-     "allin"
-    ],
     "STL": [
      "allin"
     ]
@@ -568,8 +583,8 @@
     "MIA": [
      "realistic"
     ],
-    "NYY": [
-     "allin"
+    "MIL": [
+     "realistic"
     ],
     "STL": [
      "realistic"
@@ -603,13 +618,13 @@
     "COL": [
      "allin"
     ],
-    "DET": [
-     "allin"
-    ],
     "HOU": [
      "allin"
     ],
     "LAA": [
+     "allin"
+    ],
+    "TEX": [
      "allin"
     ]
    },
@@ -623,7 +638,6 @@
      "allin"
     ],
     "MIL": [
-     "realistic",
      "allin"
     ],
     "STL": [
@@ -631,6 +645,25 @@
     ],
     "WSH": [
      "realistic",
+     "allin"
+    ]
+   },
+   "frm": "HOU"
+  },
+  "686613": {
+   "name": "Hunter Brown",
+   "war": 2.0,
+   "picks": {
+    "DET": [
+     "allin"
+    ],
+    "MIA": [
+     "allin"
+    ],
+    "PIT": [
+     "allin"
+    ],
+    "TB": [
      "allin"
     ]
    },
@@ -668,7 +701,7 @@
     "NYM": [
      "allin"
     ],
-    "TEX": [
+    "NYY": [
      "allin"
     ]
    },
@@ -710,27 +743,11 @@
     "SEA": [
      "allin"
     ],
-    "TEX": [
-     "allin"
-    ],
     "TOR": [
      "allin"
     ]
    },
    "frm": "PIT"
-  },
-  "686613": {
-   "name": "Hunter Brown",
-   "war": 2.0,
-   "picks": {
-    "PIT": [
-     "allin"
-    ],
-    "TB": [
-     "allin"
-    ]
-   },
-   "frm": "HOU"
   }
  },
  "teams": {
