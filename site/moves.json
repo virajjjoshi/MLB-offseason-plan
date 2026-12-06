@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T12:34:38+00:00",
- "built": "2026-12-06T12:34:36+00:00",
+ "updated": "2026-12-06T14:27:53-05:00",
+ "built": "2026-12-06T14:27:51-05:00",
  "moves": [
   {
    "date": "2026-12-05",
@@ -218,6 +218,32 @@
    "total": null,
    "link": null,
    "plans": "in"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "minor",
+   "name": "Miles Mastrobuoni",
+   "frm": null,
+   "to": "AZ",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-wyatt-mills-miles-mastrobuoni-to-minor-league-deals.html",
+   "plans": "in",
+   "time": "2026-12-06T18:16:19+00:00"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "minor",
+   "name": "Wyatt Mills",
+   "frm": null,
+   "to": "AZ",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-wyatt-mills-miles-mastrobuoni-to-minor-league-deals.html",
+   "plans": "in",
+   "time": "2026-12-06T18:16:19+00:00"
   },
   {
    "date": "2026-12-01",
@@ -1157,18 +1183,6 @@
   {
    "date": "2026-12-01",
    "kind": "minor",
-   "name": "Miles Mastrobuoni",
-   "frm": null,
-   "to": "AZ",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
    "name": "Carlos Estévez",
    "frm": null,
    "to": "SF",
@@ -1220,18 +1234,6 @@
    "name": "Leo Jiménez",
    "frm": null,
    "to": "SF",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
-   "name": "Wyatt Mills",
-   "frm": null,
-   "to": "AZ",
    "source": "Official",
    "years": null,
    "total": null,
