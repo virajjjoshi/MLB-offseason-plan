@@ -1365,5 +1365,57 @@
   "name": "Trey Cabbage",
   "years": null,
   "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/twins-steven-okert-nearing-deal.html",
+  "title": "Twins Sign Steven Okert",
+  "time": "2026-12-07T14:43:23+00:00",
+  "updated": "2026-12-07T14:43:23+00:00",
+  "noted": "2026-12-07T14:50:24+00:00",
+  "kind": "signed",
+  "team": "MIN",
+  "frm": null,
+  "name": "Steven Okert",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/npbs-chiba-lotte-marines-sign-chris-paddack-joey-lucchesi-andre-jackson.html",
+  "title": "NPB’s Chiba Lotte Marines Sign Chris Paddack, Joey Lucchesi, Andre Jackson",
+  "time": "2026-12-07T19:07:48+00:00",
+  "updated": "2026-12-07T19:07:48+00:00",
+  "noted": "2026-12-07T19:13:01+00:00",
+  "kind": "abroad",
+  "team": "OFF",
+  "frm": null,
+  "name": "Andre Jackson",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/npbs-chiba-lotte-marines-sign-chris-paddack-joey-lucchesi-andre-jackson.html",
+  "title": "NPB’s Chiba Lotte Marines Sign Chris Paddack, Joey Lucchesi, Andre Jackson",
+  "time": "2026-12-07T19:07:48+00:00",
+  "updated": "2026-12-07T19:07:48+00:00",
+  "noted": "2026-12-07T19:13:01+00:00",
+  "kind": "abroad",
+  "team": "OFF",
+  "frm": null,
+  "name": "Chris Paddack",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/npbs-chiba-lotte-marines-sign-chris-paddack-joey-lucchesi-andre-jackson.html",
+  "title": "NPB’s Chiba Lotte Marines Sign Chris Paddack, Joey Lucchesi, Andre Jackson",
+  "time": "2026-12-07T19:07:48+00:00",
+  "updated": "2026-12-07T19:07:48+00:00",
+  "noted": "2026-12-07T19:13:01+00:00",
+  "kind": "abroad",
+  "team": "OFF",
+  "frm": null,
+  "name": "Joey Lucchesi",
+  "years": null,
+  "total": null
  }
 ]

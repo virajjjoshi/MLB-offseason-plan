@@ -1,7 +1,46 @@
 {
- "updated": "2026-12-07T14:21:00+00:00",
- "built": "2026-12-07T14:20:58+00:00",
+ "updated": "2026-12-07T16:19:24-05:00",
+ "built": "2026-12-07T16:19:22-05:00",
  "moves": [
+  {
+   "date": "2026-12-07",
+   "kind": "abroad",
+   "name": "Andre Jackson",
+   "frm": null,
+   "to": "OFF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/npbs-chiba-lotte-marines-sign-chris-paddack-joey-lucchesi-andre-jackson.html",
+   "plans": "in",
+   "time": "2026-12-07T19:07:48+00:00"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "abroad",
+   "name": "Chris Paddack",
+   "frm": null,
+   "to": "OFF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/npbs-chiba-lotte-marines-sign-chris-paddack-joey-lucchesi-andre-jackson.html",
+   "plans": "in",
+   "time": "2026-12-07T19:07:48+00:00"
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "abroad",
+   "name": "Joey Lucchesi",
+   "frm": null,
+   "to": "OFF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/npbs-chiba-lotte-marines-sign-chris-paddack-joey-lucchesi-andre-jackson.html",
+   "plans": "in",
+   "time": "2026-12-07T19:07:48+00:00"
+  },
   {
    "date": "2026-12-06",
    "kind": "abroad",
@@ -160,6 +199,18 @@
   {
    "date": "2026-12-03",
    "kind": "minor",
+   "name": "Jose Atencio",
+   "frm": null,
+   "to": "BOS",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "minor",
    "name": "Nash Walters",
    "frm": null,
    "to": "BOS",
@@ -244,6 +295,19 @@
    "total": null,
    "link": null,
    "plans": "in"
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "signed",
+   "name": "Steven Okert",
+   "frm": null,
+   "to": "MIN",
+   "source": "Official",
+   "years": 1,
+   "total": 7.0,
+   "link": "https://www.mlbtraderumors.com/2026/12/twins-steven-okert-nearing-deal.html",
+   "plans": "in",
+   "time": "2026-12-07T14:43:23+00:00"
   },
   {
    "date": "2026-12-01",
@@ -1041,18 +1105,6 @@
   {
    "date": "2026-12-01",
    "kind": "signed",
-   "name": "Steven Okert",
-   "frm": null,
-   "to": "MIN",
-   "source": "Official",
-   "years": 1,
-   "total": 7.0,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "signed",
    "name": "Frankie Montas",
    "frm": null,
    "to": "CIN",
@@ -1840,54 +1892,6 @@
    "frm": "SEA",
    "to": "NYY",
    "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "traded",
-   "name": "Nathan Taylor",
-   "frm": "SEA",
-   "to": "NYY",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "unknown"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "claimed",
-   "name": "Hayden Harris",
-   "frm": "COL",
-   "to": "TEX",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "claimed",
-   "name": "Philip Abner",
-   "frm": "WSH",
-   "to": "NYY",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-11-30",
-   "kind": "extended",
-   "name": "Javier Sanoja",
-   "frm": null,
-   "to": "MIA",
-   "source": "Reported",
    "years": null,
    "total": null,
    "link": null,
