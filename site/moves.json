@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-06T14:27:53-05:00",
- "built": "2026-12-06T14:27:51-05:00",
+ "updated": "2026-12-07T03:02:45+00:00",
+ "built": "2026-12-07T03:02:44+00:00",
  "moves": [
+  {
+   "date": "2026-12-06",
+   "kind": "abroad",
+   "name": "Bobby Dalbec",
+   "frm": null,
+   "to": "OFF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/npbs-yomiuri-giants-re-sign-bobby-dalbec-trey-cabbage.html",
+   "plans": "in",
+   "time": "2026-12-06T20:55:11+00:00"
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "abroad",
+   "name": "Trey Cabbage",
+   "frm": null,
+   "to": "OFF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/npbs-yomiuri-giants-re-sign-bobby-dalbec-trey-cabbage.html",
+   "plans": "in",
+   "time": "2026-12-06T20:55:11+00:00"
+  },
   {
    "date": "2026-12-05",
    "kind": "abroad",
@@ -198,9 +224,9 @@
   {
    "date": "2026-12-02",
    "kind": "minor",
-   "name": "Heilin Flores",
+   "name": "Jackson Miller",
    "frm": null,
-   "to": "AZ",
+   "to": "TOR",
    "source": "Official",
    "years": null,
    "total": null,
@@ -210,9 +236,9 @@
   {
    "date": "2026-12-02",
    "kind": "minor",
-   "name": "Jackson Miller",
+   "name": "Heilin Flores",
    "frm": null,
-   "to": "TOR",
+   "to": "AZ",
    "source": "Official",
    "years": null,
    "total": null,
@@ -1866,32 +1892,6 @@
    "total": null,
    "link": null,
    "plans": "in"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "minor",
-   "name": "Ricky Vanasco",
-   "frm": null,
-   "to": "MIN",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/twins-sign-ricky-vanasco-to-minor-league-deal.html",
-   "plans": "in",
-   "time": "2026-12-05T23:52:53+00:00"
-  },
-  {
-   "date": "2026-11-29",
-   "kind": "minor",
-   "name": "Drew Waters",
-   "frm": null,
-   "to": "MIN",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/twins-sign-drew-waters-outfielder.html",
-   "plans": "in",
-   "time": "2026-12-02T02:03:02+00:00"
   }
  ],
  "labor": [
