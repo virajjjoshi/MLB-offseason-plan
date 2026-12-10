@@ -1,10 +1,17 @@
 {
- "built": "2026-12-10T10:09:00+00:00",
- "updated": "2026-12-10T10:09:02+00:00",
+ "built": "2026-12-10T16:55:09-05:00",
+ "updated": "2026-12-10T16:55:12-05:00",
  "free_agents": [
   {
    "pid": "656427",
    "name": "Jack Flaherty",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "543807",
+   "name": "George Springer",
    "status": "Available",
    "team": null,
    "source": null
@@ -94,13 +101,6 @@
    "source": null
   },
   {
-   "pid": "543807",
-   "name": "George Springer",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
    "pid": "621111",
    "name": "Walker Buehler",
    "status": "Available",
@@ -108,8 +108,8 @@
    "source": null
   },
   {
-   "pid": "663616",
-   "name": "Trevor Larnach",
+   "pid": "643446",
+   "name": "Jeff McNeil",
    "status": "Available",
    "team": null,
    "source": null
@@ -148,13 +148,6 @@
    "status": "Available",
    "team": null,
    "source": null
-  },
-  {
-   "pid": "607536",
-   "name": "Kyle Freeland",
-   "status": "Available",
-   "team": null,
-   "source": null
   }
  ],
  "trades": [
@@ -175,13 +168,6 @@
   {
    "pid": "670764",
    "name": "Taylor Walls",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "665161",
-   "name": "Jeremy Peña",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -208,8 +194,15 @@
    "source": null
   },
   {
-   "pid": "680869",
-   "name": "Zack Gelof",
+   "pid": "669364",
+   "name": "Xavier Edwards",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "665161",
+   "name": "Jeremy Peña",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -224,13 +217,6 @@
   {
    "pid": "693433",
    "name": "Bryan Woo",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "669364",
-   "name": "Xavier Edwards",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -252,6 +238,13 @@
   {
    "pid": "670623",
    "name": "Isaac Paredes",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "680869",
+   "name": "Zack Gelof",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -285,15 +278,15 @@
    "source": null
   },
   {
-   "pid": "669022",
-   "name": "MacKenzie Gore",
+   "pid": "683003",
+   "name": "Jared Jones",
    "status": "Waiting",
    "team": null,
    "source": null
   },
   {
-   "pid": "683003",
-   "name": "Jared Jones",
+   "pid": "669022",
+   "name": "MacKenzie Gore",
    "status": "Waiting",
    "team": null,
    "source": null
