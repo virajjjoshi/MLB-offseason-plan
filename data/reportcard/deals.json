@@ -1482,5 +1482,44 @@
   "name": "Thomas Pannone",
   "years": null,
   "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/astros-acquire-international-bonus-money-from-guardians.html",
+  "title": "Astros Acquire International Bonus Money From Guardians",
+  "time": "2026-12-09T23:52:36+00:00",
+  "updated": "2026-12-09T23:52:36+00:00",
+  "noted": "2026-12-10T09:51:16+00:00",
+  "kind": "traded",
+  "team": "HOU",
+  "frm": "CLE",
+  "name": "International Bonus Money",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/phillies-re-sign-kirby-snead-to-minor-league-deal.html",
+  "title": "Phillies Re-Sign Kirby Snead To Minor League Deal",
+  "time": "2026-12-10T02:54:08+00:00",
+  "updated": "2026-12-10T02:54:08+00:00",
+  "noted": "2026-12-10T09:51:16+00:00",
+  "kind": "minor",
+  "team": "PHI",
+  "frm": null,
+  "name": "Kirby Snead",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/kbos-samsung-lions-re-sign-jack-oloughlin.html",
+  "title": "KBO’s Samsung Lions Re-Sign Jack O’Loughlin",
+  "time": "2026-12-10T04:00:27+00:00",
+  "updated": "2026-12-10T04:00:27+00:00",
+  "noted": "2026-12-10T09:51:16+00:00",
+  "kind": "abroad",
+  "team": "OFF",
+  "frm": null,
+  "name": "Jack O'Loughlin",
+  "years": null,
+  "total": null
  }
 ]
