@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T16:55:12-05:00",
- "built": "2026-12-10T16:55:09-05:00",
+ "updated": "2026-12-11T06:21:13+00:00",
+ "built": "2026-12-11T06:21:12+00:00",
  "moves": [
   {
    "date": "2026-12-10",
@@ -14,6 +14,19 @@
    "link": "https://www.mlbtraderumors.com/2026/12/rockies-to-sign-cade-marlowe-to-minor-league-deal.html",
    "plans": "in",
    "time": "2026-12-10T18:50:07+00:00"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "minor",
+   "name": "Jyun-Yue Tseng",
+   "frm": null,
+   "to": "NYM",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/mets-to-sign-jyun-yue-tseng-to-minor-league-deal.html",
+   "plans": "in",
+   "time": "2026-12-01T19:22:39+00:00"
   },
   {
    "date": "2026-12-10",
@@ -180,42 +193,6 @@
   {
    "date": "2026-12-08",
    "kind": "minor",
-   "name": "Benito Rodriguez",
-   "frm": null,
-   "to": "HOU",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "minor",
-   "name": "Steven Lugo",
-   "frm": null,
-   "to": "ATL",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "minor",
-   "name": "Ocean Gabonia",
-   "frm": null,
-   "to": "HOU",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-08",
-   "kind": "minor",
    "name": "Diego Meza",
    "frm": null,
    "to": "SF",
@@ -240,6 +217,42 @@
   {
    "date": "2026-12-08",
    "kind": "minor",
+   "name": "Roser Reynoso",
+   "frm": null,
+   "to": "ATL",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "minor",
+   "name": "Ocean Gabonia",
+   "frm": null,
+   "to": "HOU",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "minor",
+   "name": "Benito Rodriguez",
+   "frm": null,
+   "to": "HOU",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "minor",
    "name": "Jens Mejia",
    "frm": null,
    "to": "TB",
@@ -252,7 +265,7 @@
   {
    "date": "2026-12-08",
    "kind": "minor",
-   "name": "Roser Reynoso",
+   "name": "Steven Lugo",
    "frm": null,
    "to": "ATL",
    "source": "Official",
@@ -479,6 +492,19 @@
   {
    "date": "2026-12-03",
    "kind": "minor",
+   "name": "Nash Walters",
+   "frm": null,
+   "to": "BOS",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-nash-walters-to-minor-league-deal.html",
+   "plans": "in",
+   "time": "2026-12-11T02:21:31+00:00"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "minor",
    "name": "Orlando Arcia",
    "frm": null,
    "to": "CIN",
@@ -532,18 +558,6 @@
    "date": "2026-12-03",
    "kind": "minor",
    "name": "Jose Atencio",
-   "frm": null,
-   "to": "BOS",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "minor",
-   "name": "Nash Walters",
    "frm": null,
    "to": "BOS",
    "source": "Official",
@@ -1056,19 +1070,6 @@
    "link": "https://www.mlbtraderumors.com/2026/12/padres-to-sign-seiya-suzuki.html",
    "plans": "in",
    "time": "2026-12-01T19:35:24+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
-   "name": "Jyun-Yue Tseng",
-   "frm": null,
-   "to": "NYM",
-   "source": "Reported",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/mets-to-sign-jyun-yue-tseng-to-minor-league-deal.html",
-   "plans": "in",
-   "time": "2026-12-01T19:22:39+00:00"
   },
   {
    "date": "2026-12-01",
