@@ -1547,5 +1547,57 @@
   "name": "Nash Walters",
   "years": null,
   "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html",
+  "title": "Brewers Sign Simeon Woods Richardson, Sem Robberse To Minors Deals",
+  "time": "2026-12-12T00:30:59+00:00",
+  "updated": "2026-12-12T00:30:59+00:00",
+  "noted": "2026-12-12T00:44:45+00:00",
+  "kind": "minor",
+  "team": "MIL",
+  "frm": null,
+  "name": "Sem Robberse",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html",
+  "title": "Brewers Sign Simeon Woods Richardson, Sem Robberse To Minors Deals",
+  "time": "2026-12-12T00:30:59+00:00",
+  "updated": "2026-12-12T00:30:59+00:00",
+  "noted": "2026-12-12T00:44:45+00:00",
+  "kind": "minor",
+  "team": "MIL",
+  "frm": null,
+  "name": "Simeon Woods Richardson",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/pirates-acquire-zac-leigh-from-cubs-for-javier-rivas.html",
+  "title": "Pirates Acquire Zac Leigh From Cubs For Javier Rivas",
+  "time": "2026-12-12T01:01:48+00:00",
+  "updated": "2026-12-12T01:01:48+00:00",
+  "noted": "2026-12-12T01:03:53+00:00",
+  "kind": "traded",
+  "team": "CHC",
+  "frm": "PIT",
+  "name": "Javier Rivas",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/pirates-acquire-zac-leigh-from-cubs-for-javier-rivas.html",
+  "title": "Pirates Acquire Zac Leigh From Cubs For Javier Rivas",
+  "time": "2026-12-12T01:01:48+00:00",
+  "updated": "2026-12-12T01:01:48+00:00",
+  "noted": "2026-12-12T01:03:53+00:00",
+  "kind": "traded",
+  "team": "PIT",
+  "frm": "CHC",
+  "name": "Zac Leigh",
+  "years": null,
+  "total": null
  }
 ]
