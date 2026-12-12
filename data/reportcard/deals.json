@@ -1625,5 +1625,31 @@
   "name": "Joey Estes",
   "years": null,
   "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/npbs-yokohama-baystars-sign-carlos-hernandez.html",
+  "title": "NPB’s Yokohama BayStars Sign Carlos Hernandez",
+  "time": "2026-12-12T21:10:53+00:00",
+  "updated": "2026-12-12T21:10:53+00:00",
+  "noted": "2026-12-12T21:12:24+00:00",
+  "kind": "abroad",
+  "team": "OFF",
+  "frm": null,
+  "name": "Carlos Hernandez",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/mets-sign-rafael-montero-to-minor-league-contract.html",
+  "title": "Mets Sign Rafael Montero To Minor League Contract",
+  "time": "2026-12-12T22:46:25+00:00",
+  "updated": "2026-12-12T22:46:25+00:00",
+  "noted": "2026-12-12T22:57:55+00:00",
+  "kind": "minor",
+  "team": "NYM",
+  "frm": null,
+  "name": "Rafael Montero",
+  "years": null,
+  "total": null
  }
 ]

@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-12-1024",
+ "data_day": "2026-12-12-1757",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-11",
- "built": "2026-12-12T10:48:35-05:00",
+ "built": "2026-12-12T18:23:40-05:00",
  "typical_price": 0,
  "free_agents": {
   "656427": {
@@ -5081,9 +5081,6 @@
    "FA"
   ],
   "mattstrahm": [
-   "FA"
-  ],
-  "rafaelmontero": [
    "FA"
   ],
   "mattbowman": [
