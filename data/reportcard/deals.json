@@ -1872,5 +1872,20 @@
   "name": "Trei Cruz",
   "years": null,
   "total": null
+ },
+ {
+  "link": "espn:2026-12-14:minor:MIL:codylaweryson",
+  "title": "ESPN: Agreed to terms with RHP Cody Laweryson on a minor league contract.",
+  "time": "2026-12-14T20:32:02+00:00",
+  "updated": "2026-12-14T20:32:02+00:00",
+  "noted": "2026-12-14T20:32:02+00:00",
+  "date": "2026-12-14",
+  "src": "ESPN",
+  "kind": "minor",
+  "team": "MIL",
+  "frm": null,
+  "name": "Cody Laweryson",
+  "years": null,
+  "total": null
  }
 ]

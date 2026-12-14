@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-14-1134",
+ "data_day": "2026-12-14-1532",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-13",
- "built": "2026-12-14T11:59:59-05:00",
+ "built": "2026-12-14T15:51:30-05:00",
  "typical_price": 0,
  "free_agents": {
   "656427": {
@@ -4628,9 +4628,6 @@
    "FA"
   ],
   "ericlauer": [
-   "FA"
-  ],
-  "codylaweryson": [
    "FA"
   ],
   "markleiter": [
