@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-12-2341",
+ "data_day": "2026-12-13-1951",
  "locked_at": "2026-11-01T00:00:00-04:00",
- "lock_date": "2026-12-11",
- "built": "2026-12-12T23:59:52-05:00",
+ "lock_date": "2026-12-12",
+ "built": "2026-12-13T20:33:52-05:00",
  "typical_price": 0,
  "free_agents": {
   "656427": {
@@ -4841,9 +4841,6 @@
    "FA"
   ],
   "bradysinger": [
-   "FA"
-  ],
-  "austinslater": [
    "FA"
   ],
   "dominicsmith": [
