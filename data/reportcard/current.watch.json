@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-14-0012",
+ "data_day": "2026-12-14-1134",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-13",
- "built": "2026-12-14T00:30:09-05:00",
+ "built": "2026-12-14T11:59:59-05:00",
  "typical_price": 0,
  "free_agents": {
   "656427": {
@@ -2305,9 +2305,6 @@
   "calvinfaucher": [
    "MIA"
   ],
-  "cameronweston": [
-   "MIA"
-  ],
   "daxfulton": [
    "MIA"
   ],
@@ -4417,9 +4414,6 @@
   "jpcrawford": [
    "FA"
   ],
-  "treicruz": [
-   "FA"
-  ],
   "fernandocruz": [
    "FA"
   ],
@@ -4935,6 +4929,9 @@
   ],
   "taylorward": [
    "FA"
+  ],
+  "cameronweston": [
+   "MIA"
   ],
   "joeywiemer": [
    "FA"
