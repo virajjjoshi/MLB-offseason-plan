@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T20:33:55-05:00",
- "built": "2026-12-13T20:33:52-05:00",
+ "updated": "2026-12-14T00:30:12-05:00",
+ "built": "2026-12-14T00:30:09-05:00",
  "moves": [
   {
    "date": "2026-12-13",
@@ -131,6 +131,30 @@
    "link": "https://www.mlbtraderumors.com/2026/12/rockies-adam-kloffenstein-agree-to-minor-league-deal.html",
    "plans": "in",
    "time": "2026-12-13T14:40:06+00:00"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "traded",
+   "name": "Jose Trevizo",
+   "frm": "SF",
+   "to": "NYY",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "unknown"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "traded",
+   "name": "Evan Estevez",
+   "frm": "SF",
+   "to": "NYY",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "unknown"
   },
   {
    "date": "2026-12-12",
@@ -353,12 +377,12 @@
    "date": "2026-12-09",
    "kind": "traded",
    "name": "International Bonus Money",
-   "frm": "CLE",
-   "to": "HOU",
+   "frm": "NYY",
+   "to": "SF",
    "source": "Reported",
    "years": null,
    "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/astros-acquire-international-bonus-money-from-guardians.html",
+   "link": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html",
    "plans": "unknown",
    "time": "2026-12-09T23:34:36+00:00"
   },
@@ -1882,30 +1906,6 @@
    "name": "Andrick Nava",
    "frm": null,
    "to": "MIL",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
-   "name": "Leo Jiménez",
-   "frm": null,
-   "to": "SF",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
-   "name": "P.J. Higgins",
-   "frm": null,
-   "to": "CIN",
    "source": "Official",
    "years": null,
    "total": null,

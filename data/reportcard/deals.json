@@ -1760,8 +1760,8 @@
   "link": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html",
   "title": "Red Sox Sign Alexis Diaz To Minor League Contract",
   "time": "2026-12-13T17:59:05+00:00",
-  "updated": "2026-12-13T17:59:05+00:00",
-  "noted": "2026-12-13T18:24:52+00:00",
+  "updated": "2026-12-14T04:59:05+00:00",
+  "noted": "2026-12-14T05:12:50+00:00",
   "kind": "minor",
   "team": "BOS",
   "frm": null,
@@ -1844,6 +1844,19 @@
   "team": "KC",
   "frm": null,
   "name": "Austin Slater",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html",
+  "title": "Giants Acquire International Bonus Money From Yankees",
+  "time": "2026-12-14T02:36:08+00:00",
+  "updated": "2026-12-14T02:36:08+00:00",
+  "noted": "2026-12-14T02:42:07+00:00",
+  "kind": "traded",
+  "team": "SF",
+  "frm": "NYY",
+  "name": "International Bonus Money",
   "years": null,
   "total": null
  }
