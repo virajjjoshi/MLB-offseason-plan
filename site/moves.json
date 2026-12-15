@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-14T15:51:33-05:00",
- "built": "2026-12-14T15:51:30-05:00",
+ "updated": "2026-12-14T20:32:50-05:00",
+ "built": "2026-12-14T20:32:48-05:00",
  "moves": [
+  {
+   "date": "2026-12-14",
+   "kind": "minor",
+   "name": "Parker Mushinski",
+   "frm": null,
+   "to": "ATL",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/braves-sign-luis-peralta-parker-mushinski-to-minor-league-deals.html",
+   "plans": "in",
+   "time": "2026-12-14T23:42:03+00:00"
+  },
   {
    "date": "2026-12-14",
    "kind": "minor",
@@ -11,7 +24,7 @@
    "source": "Official",
    "years": null,
    "total": null,
-   "link": "espn:2026-12-14:minor:MIL:codylaweryson",
+   "link": "https://www.mlbtraderumors.com/2026/12/brewers-to-sign-cody-laweryson.html",
    "plans": "in",
    "time": "2026-12-14T20:32:02+00:00"
   },
@@ -1896,18 +1909,6 @@
    "name": "Jose Salas",
    "frm": null,
    "to": "CLE",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
-   "name": "Brady Cerkownyk",
-   "frm": null,
-   "to": "WSH",
    "source": "Official",
    "years": null,
    "total": null,
