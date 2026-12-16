@@ -1851,7 +1851,7 @@
   "link": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html",
   "title": "Giants Acquire International Bonus Money From Yankees",
   "time": "2026-12-14T02:36:08+00:00",
-  "updated": "2026-12-14T02:36:08+00:00",
+  "updated": "2026-12-15T18:05:08+00:00",
   "noted": "2026-12-14T02:42:07+00:00",
   "kind": "traded",
   "team": "SF",
@@ -1924,6 +1924,19 @@
   "team": "MIL",
   "frm": null,
   "name": "Cody Laweryson",
+  "years": null,
+  "total": null
+ },
+ {
+  "link": "https://www.mlbtraderumors.com/2026/12/nelson-velazquez-signs-npb-japan-yokohama-bay-stars.html",
+  "title": "Nelson Velázquez Signs With NPB’s Yokohama DeNA BayStars",
+  "time": "2026-12-15T16:14:51+00:00",
+  "updated": "2026-12-15T16:14:51+00:00",
+  "noted": "2026-12-15T16:22:56+00:00",
+  "kind": "abroad",
+  "team": "OFF",
+  "frm": null,
+  "name": "Nelson Velázquez",
   "years": null,
   "total": null
  }
