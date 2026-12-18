@@ -1,10 +1,10 @@
 {
- "built": "2026-12-17T06:29:39+00:00",
- "updated": "2026-12-17T06:29:40+00:00",
+ "built": "2026-12-18T01:13:50+00:00",
+ "updated": "2026-12-18T01:13:51+00:00",
  "free_agents": [
   {
-   "pid": "656427",
-   "name": "Jack Flaherty",
+   "pid": "605540",
+   "name": "Brandon Woodruff",
    "status": "Available",
    "team": null,
    "source": null
@@ -17,22 +17,8 @@
    "source": null
   },
   {
-   "pid": "621493",
-   "name": "Taylor Ward",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "605540",
-   "name": "Brandon Woodruff",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "642397",
-   "name": "Gregory Soto",
+   "pid": "656427",
+   "name": "Jack Flaherty",
    "status": "Available",
    "team": null,
    "source": null
@@ -40,6 +26,20 @@
   {
    "pid": "592866",
    "name": "Trevor Williams",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "621493",
+   "name": "Taylor Ward",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "642397",
+   "name": "Gregory Soto",
    "status": "Available",
    "team": null,
    "source": null
@@ -138,6 +138,13 @@
   {
    "pid": "553993",
    "name": "Eugenio Suárez",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "641927",
+   "name": "Bailey Ober",
    "status": "Available",
    "team": null,
    "source": null
