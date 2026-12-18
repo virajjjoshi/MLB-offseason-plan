@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-17-1926",
+ "data_day": "2026-12-17-2048",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-16",
- "built": "2026-12-17T20:17:03-05:00",
+ "built": "2026-12-17T21:09:21-05:00",
  "typical_price": 0,
  "free_agents": {
   "605540": {
@@ -4766,9 +4766,6 @@
    "FA"
   ],
   "sebastianrivero": [
-   "FA"
-  ],
-  "johnathanrodriguez": [
    "FA"
   ],
   "jakerogers": [
