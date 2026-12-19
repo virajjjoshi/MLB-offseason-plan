@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-19-1232",
+ "data_day": "2026-12-19-1115",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-18",
- "built": "2026-12-19T12:54:27+00:00",
+ "built": "2026-12-19T12:39:24-05:00",
  "typical_price": 0,
  "free_agents": {
   "605540": {
@@ -4718,9 +4718,6 @@
    "FA"
   ],
   "jamesoutman": [
-   "FA"
-  ],
-  "cristianpache": [
    "FA"
   ],
   "kyrenparis": [

@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T12:54:29+00:00",
- "built": "2026-12-19T12:54:27+00:00",
+ "updated": "2026-12-19T12:39:27-05:00",
+ "built": "2026-12-19T12:39:24-05:00",
  "moves": [
+  {
+   "date": "2026-12-19",
+   "kind": "minor",
+   "name": "Zach Penrod",
+   "frm": null,
+   "to": "BAL",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/orioles-sign-zach-penrod-to-minor-league-contract.html",
+   "plans": "in",
+   "time": "2026-12-19T14:54:45+00:00"
+  },
   {
    "date": "2026-12-18",
    "kind": "abroad",
@@ -140,6 +153,19 @@
   {
    "date": "2026-12-15",
    "kind": "minor",
+   "name": "Cristian Pache",
+   "frm": null,
+   "to": "NYM",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/mets-re-sign-cristian-pache-to-minor-league-deal.html",
+   "plans": "in",
+   "time": "2026-12-19T16:02:28+00:00"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "minor",
    "name": "Johnathan Rodríguez",
    "frm": null,
    "to": "PHI",
@@ -200,18 +226,6 @@
    "total": null,
    "link": null,
    "plans": "in"
-  },
-  {
-   "date": "2026-12-15",
-   "kind": "minor",
-   "name": "Cristian Pache",
-   "frm": null,
-   "to": "NYM",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "next"
   },
   {
    "date": "2026-12-15",
@@ -1864,19 +1878,6 @@
    "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-ryan-yarbrough.html",
    "plans": "in",
    "time": "2026-12-02T02:35:55+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
-   "name": "Albert Suárez",
-   "frm": null,
-   "to": "TB",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/rays-sign-albert-suarez-pitcher-orioles.html",
-   "plans": "in",
-   "time": "2026-12-02T02:34:05+00:00"
   }
  ],
  "labor": [
