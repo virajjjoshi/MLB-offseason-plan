@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-17-2048",
+ "data_day": "2026-12-18-1916",
  "locked_at": "2026-11-01T00:00:00-04:00",
- "lock_date": "2026-12-16",
- "built": "2026-12-17T21:09:21-05:00",
+ "lock_date": "2026-12-17",
+ "built": "2026-12-18T19:42:41-05:00",
  "typical_price": 0,
  "free_agents": {
   "605540": {
@@ -4925,9 +4925,6 @@
    "FA"
   ],
   "westonwilson": [
-   "FA"
-  ],
-  "brysewilson": [
    "FA"
   ],
   "patrickwisdom": [
