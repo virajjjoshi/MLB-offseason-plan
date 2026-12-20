@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T12:39:27-05:00",
- "built": "2026-12-19T12:39:24-05:00",
+ "updated": "2026-12-20T00:22:59+00:00",
+ "built": "2026-12-20T00:22:58+00:00",
  "moves": [
+  {
+   "date": "2026-12-19",
+   "kind": "minor",
+   "name": "Kazuto Taguchi",
+   "frm": null,
+   "to": "TEX",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/rangers-sign-kazuto-taguchi-to-minors-contract.html",
+   "plans": "in",
+   "time": "2026-12-19T21:03:17+00:00"
+  },
   {
    "date": "2026-12-19",
    "kind": "minor",
@@ -242,6 +255,32 @@
   {
    "date": "2026-12-14",
    "kind": "minor",
+   "name": "Tucker Davidson",
+   "frm": null,
+   "to": "MIA",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/marlins-sign-tucker-davidson-logan-driscoll-to-minor-league-contracts.html",
+   "plans": "in",
+   "time": "2026-12-19T19:35:38+00:00"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "minor",
+   "name": "Logan Driscoll",
+   "frm": null,
+   "to": "MIA",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/marlins-sign-tucker-davidson-logan-driscoll-to-minor-league-contracts.html",
+   "plans": "in",
+   "time": "2026-12-19T19:35:38+00:00"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "minor",
    "name": "Alex Jackson",
    "frm": null,
    "to": "TOR",
@@ -307,18 +346,6 @@
   {
    "date": "2026-12-14",
    "kind": "minor",
-   "name": "Tucker Davidson",
-   "frm": null,
-   "to": "MIA",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "minor",
    "name": "Cody Bolton",
    "frm": null,
    "to": "CHC",
@@ -334,18 +361,6 @@
    "name": "Dayan Frias",
    "frm": null,
    "to": "NYY",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "minor",
-   "name": "Logan Driscoll",
-   "frm": null,
-   "to": "MIA",
    "source": "Official",
    "years": null,
    "total": null,
@@ -1865,19 +1880,6 @@
    "link": "https://www.mlbtraderumors.com/2026/12/rockies-trade-jeff-criswell-to-astros.html",
    "plans": "in",
    "time": "2026-12-02T03:04:18+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "signed",
-   "name": "Ryan Yarbrough",
-   "frm": null,
-   "to": "CHC",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-ryan-yarbrough.html",
-   "plans": "in",
-   "time": "2026-12-02T02:35:55+00:00"
   }
  ],
  "labor": [
