@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-20T13:03:13+00:00",
- "built": "2026-12-20T13:03:12+00:00",
+ "updated": "2026-12-20T11:09:04-05:00",
+ "built": "2026-12-20T11:09:01-05:00",
  "moves": [
+  {
+   "date": "2026-12-20",
+   "kind": "minor",
+   "name": "CD Pelham",
+   "frm": null,
+   "to": "HOU",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/astros-sign-cd-pelham-to-minor-league-deal.html",
+   "plans": "in",
+   "time": "2026-12-20T15:24:37+00:00"
+  },
   {
    "date": "2026-12-19",
    "kind": "minor",
@@ -1868,19 +1881,6 @@
    "link": "https://www.mlbtraderumors.com/2026/12/brewers-trade-garrett-stallings-to-astros.html",
    "plans": "in",
    "time": "2026-12-02T04:59:51+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
-   "name": "Anthony Banda",
-   "frm": null,
-   "to": "AZ",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-anthony-banda-to-minor-league-deal.html",
-   "plans": "in",
-   "time": "2026-12-02T04:23:01+00:00"
   }
  ],
  "labor": [
