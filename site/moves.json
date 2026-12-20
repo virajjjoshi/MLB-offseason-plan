@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-20T00:22:59+00:00",
- "built": "2026-12-20T00:22:58+00:00",
+ "updated": "2026-12-20T05:46:22+00:00",
+ "built": "2026-12-20T05:46:21+00:00",
  "moves": [
+  {
+   "date": "2026-12-19",
+   "kind": "minor",
+   "name": "Cooper Hummel",
+   "frm": null,
+   "to": "CHC",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-cooper-hummel-to-minor-league-deal.html",
+   "plans": "in",
+   "time": "2026-12-20T03:14:38+00:00"
+  },
   {
    "date": "2026-12-19",
    "kind": "minor",
@@ -382,6 +395,19 @@
   {
    "date": "2026-12-13",
    "kind": "minor",
+   "name": "Jack Little",
+   "frm": null,
+   "to": "COL",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/rockies-sign-jack-little-to-minor-league-deal.html",
+   "plans": "in",
+   "time": "2026-12-20T01:53:22+00:00"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "minor",
    "name": "Trei Cruz",
    "frm": null,
    "to": "COL",
@@ -495,18 +521,6 @@
    "link": "https://www.mlbtraderumors.com/2026/12/kbos-kiwoom-heroes-re-sign-keston-hiura-matt-davidson-raul-alcantara.html",
    "plans": "in",
    "time": "2026-12-13T16:00:42+00:00"
-  },
-  {
-   "date": "2026-12-13",
-   "kind": "minor",
-   "name": "Jack Little",
-   "frm": null,
-   "to": "COL",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
   },
   {
    "date": "2026-12-13",
@@ -1867,19 +1881,6 @@
    "link": "https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-anthony-banda-to-minor-league-deal.html",
    "plans": "in",
    "time": "2026-12-02T04:23:01+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "traded",
-   "name": "Jeff Criswell",
-   "frm": "COL",
-   "to": "HOU",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/rockies-trade-jeff-criswell-to-astros.html",
-   "plans": "in",
-   "time": "2026-12-02T03:04:18+00:00"
   }
  ],
  "labor": [
