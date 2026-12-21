@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-21-0916",
+ "data_day": "2026-12-21-1154",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-20",
- "built": "2026-12-21T09:37:44-05:00",
+ "built": "2026-12-21T12:16:44-05:00",
  "typical_price": 0,
  "free_agents": {
   "641487": {
@@ -4350,9 +4350,6 @@
   "keeganakin": [
    "FA"
   ],
-  "jasonalexander": [
-   "FA"
-  ],
   "tyleralexander": [
    "FA"
   ],
@@ -4600,9 +4597,6 @@
    "FA"
   ],
   "piercejohnson": [
-   "FA"
-  ],
-  "edouardjulien": [
    "FA"
   ],
   "coreyjulks": [
