@@ -1,31 +1,10 @@
 {
- "built": "2026-12-20T11:09:01-05:00",
- "updated": "2026-12-20T11:09:04-05:00",
+ "built": "2026-12-21T00:56:03+00:00",
+ "updated": "2026-12-21T00:56:04+00:00",
  "free_agents": [
-  {
-   "pid": "605540",
-   "name": "Brandon Woodruff",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "543807",
-   "name": "George Springer",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
   {
    "pid": "656427",
    "name": "Jack Flaherty",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "592866",
-   "name": "Trevor Williams",
    "status": "Available",
    "team": null,
    "source": null
@@ -38,8 +17,22 @@
    "source": null
   },
   {
+   "pid": "605540",
+   "name": "Brandon Woodruff",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
    "pid": "642397",
    "name": "Gregory Soto",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "592866",
+   "name": "Trevor Williams",
    "status": "Available",
    "team": null,
    "source": null
@@ -80,6 +73,13 @@
    "source": null
   },
   {
+   "pid": "543807",
+   "name": "George Springer",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
    "pid": "641487",
    "name": "J.P. Crawford",
    "status": "Available",
@@ -89,20 +89,6 @@
   {
    "pid": "656794",
    "name": "Sean Newcomb",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "628452",
-   "name": "Raisel Iglesias",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "621111",
-   "name": "Walker Buehler",
    "status": "Available",
    "team": null,
    "source": null
@@ -122,13 +108,6 @@
    "source": null
   },
   {
-   "pid": "608348",
-   "name": "Carson Kelly",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
    "pid": "605135",
    "name": "Chris Bassitt",
    "status": "Available",
@@ -136,8 +115,15 @@
    "source": null
   },
   {
-   "pid": "553993",
-   "name": "Eugenio Suárez",
+   "pid": "608348",
+   "name": "Carson Kelly",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "607536",
+   "name": "Kyle Freeland",
    "status": "Available",
    "team": null,
    "source": null
@@ -150,8 +136,8 @@
    "source": null
   },
   {
-   "pid": "663903",
-   "name": "Brady Singer",
+   "pid": "628452",
+   "name": "Raisel Iglesias",
    "status": "Available",
    "team": null,
    "source": null
@@ -180,6 +166,13 @@
    "source": null
   },
   {
+   "pid": "665161",
+   "name": "Jeremy Peña",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
    "pid": "691023",
    "name": "Jordan Walker",
    "status": "Waiting",
@@ -201,15 +194,8 @@
    "source": null
   },
   {
-   "pid": "669364",
-   "name": "Xavier Edwards",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "665161",
-   "name": "Jeremy Peña",
+   "pid": "680869",
+   "name": "Zack Gelof",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -224,6 +210,13 @@
   {
    "pid": "693433",
    "name": "Bryan Woo",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "669364",
+   "name": "Xavier Edwards",
    "status": "Waiting",
    "team": null,
    "source": null
@@ -250,20 +243,6 @@
    "source": null
   },
   {
-   "pid": "680869",
-   "name": "Zack Gelof",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
-   "pid": "691587",
-   "name": "Eury Pérez",
-   "status": "Waiting",
-   "team": null,
-   "source": null
-  },
-  {
    "pid": "672515",
    "name": "Gabriel Moreno",
    "status": "Waiting",
@@ -278,6 +257,13 @@
    "source": null
   },
   {
+   "pid": "683003",
+   "name": "Jared Jones",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
    "pid": "686469",
    "name": "Vinnie Pasquantino",
    "status": "Waiting",
@@ -285,8 +271,8 @@
    "source": null
   },
   {
-   "pid": "683003",
-   "name": "Jared Jones",
+   "pid": "691587",
+   "name": "Eury Pérez",
    "status": "Waiting",
    "team": null,
    "source": null
