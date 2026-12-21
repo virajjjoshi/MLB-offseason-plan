@@ -1,17 +1,17 @@
 {
- "built": "2026-12-21T11:22:39+00:00",
- "updated": "2026-12-21T11:22:41+00:00",
+ "built": "2026-12-21T09:37:44-05:00",
+ "updated": "2026-12-21T09:37:46-05:00",
  "free_agents": [
   {
-   "pid": "605135",
-   "name": "Chris Bassitt",
+   "pid": "641487",
+   "name": "J.P. Crawford",
    "status": "Available",
    "team": null,
    "source": null
   },
   {
-   "pid": "543807",
-   "name": "George Springer",
+   "pid": "605135",
+   "name": "Chris Bassitt",
    "status": "Available",
    "team": null,
    "source": null
@@ -52,13 +52,6 @@
    "source": null
   },
   {
-   "pid": "663616",
-   "name": "Trevor Larnach",
-   "status": "Available",
-   "team": null,
-   "source": null
-  },
-  {
    "pid": "668227",
    "name": "Randy Arozarena",
    "status": "Available",
@@ -73,8 +66,8 @@
    "source": null
   },
   {
-   "pid": "641927",
-   "name": "Bailey Ober",
+   "pid": "592662",
+   "name": "Robbie Ray",
    "status": "Available",
    "team": null,
    "source": null
@@ -94,15 +87,22 @@
    "source": null
   },
   {
-   "pid": "663757",
-   "name": "Trent Grisham",
+   "pid": "663616",
+   "name": "Trevor Larnach",
    "status": "Available",
    "team": null,
    "source": null
   },
   {
-   "pid": "641487",
-   "name": "J.P. Crawford",
+   "pid": "543807",
+   "name": "George Springer",
+   "status": "Available",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "663757",
+   "name": "Trent Grisham",
    "status": "Available",
    "team": null,
    "source": null
@@ -122,8 +122,8 @@
    "source": null
   },
   {
-   "pid": "592662",
-   "name": "Robbie Ray",
+   "pid": "641927",
+   "name": "Bailey Ober",
    "status": "Available",
    "team": null,
    "source": null
@@ -287,6 +287,13 @@
   {
    "pid": "686469",
    "name": "Vinnie Pasquantino",
+   "status": "Waiting",
+   "team": null,
+   "source": null
+  },
+  {
+   "pid": "665833",
+   "name": "Oneil Cruz",
    "status": "Waiting",
    "team": null,
    "source": null

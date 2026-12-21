@@ -1,16 +1,36 @@
 {
  "name": "current",
- "data_day": "2026-12-21-1054",
+ "data_day": "2026-12-21-0916",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-20",
- "built": "2026-12-21T11:22:39+00:00",
+ "built": "2026-12-21T09:37:44-05:00",
  "typical_price": 0,
  "free_agents": {
+  "641487": {
+   "name": "J.P. Crawford",
+   "war": 1.2,
+   "picks": {
+    "ATH": [
+     "allin"
+    ],
+    "CWS": [
+     "allin"
+    ],
+    "MIA": [
+     "allin"
+    ],
+    "SEA": [
+     "allin"
+    ]
+   },
+   "price": 15.5,
+   "years": 1
+  },
   "605135": {
    "name": "Chris Bassitt",
    "war": 0.7,
    "picks": {
-    "ATH": [
+    "ATL": [
      "allin"
     ],
     "SEA": [
@@ -24,26 +44,6 @@
     ]
    },
    "price": 11.7,
-   "years": 1
-  },
-  "543807": {
-   "name": "George Springer",
-   "war": 0.8,
-   "picks": {
-    "ATL": [
-     "allin"
-    ],
-    "COL": [
-     "allin"
-    ],
-    "NYY": [
-     "realistic"
-    ],
-    "TOR": [
-     "allin"
-    ]
-   },
-   "price": 8.5,
    "years": 1
   },
   "656427": {
@@ -130,20 +130,6 @@
    "price": 10.0,
    "years": 1
   },
-  "663616": {
-   "name": "Trevor Larnach",
-   "war": 0.7,
-   "picks": {
-    "BAL": [
-     "realistic"
-    ],
-    "CIN": [
-     "allin"
-    ]
-   },
-   "price": 6.8,
-   "years": 1
-  },
   "668227": {
    "name": "Randy Arozarena",
    "war": 2.9,
@@ -187,14 +173,17 @@
    "price": 14.2,
    "years": 1
   },
-  "641927": {
-   "name": "Bailey Ober",
+  "592662": {
+   "name": "Robbie Ray",
    "war": 0.6,
    "picks": {
     "BOS": [
      "allin"
     ],
-    "NYM": [
+    "NYY": [
+     "allin"
+    ],
+    "TOR": [
      "allin"
     ]
    },
@@ -242,6 +231,37 @@
    "price": 27.0,
    "years": 3
   },
+  "663616": {
+   "name": "Trevor Larnach",
+   "war": 0.7,
+   "picks": {
+    "CIN": [
+     "allin"
+    ]
+   },
+   "price": 7.1,
+   "years": 1
+  },
+  "543807": {
+   "name": "George Springer",
+   "war": 0.8,
+   "picks": {
+    "COL": [
+     "allin"
+    ],
+    "HOU": [
+     "allin"
+    ],
+    "NYY": [
+     "realistic"
+    ],
+    "TOR": [
+     "allin"
+    ]
+   },
+   "price": 8.5,
+   "years": 1
+  },
   "663757": {
    "name": "Trent Grisham",
    "war": 1.4,
@@ -260,23 +280,6 @@
     ]
    },
    "price": 18.3,
-   "years": 1
-  },
-  "641487": {
-   "name": "J.P. Crawford",
-   "war": 1.2,
-   "picks": {
-    "CWS": [
-     "allin"
-    ],
-    "MIA": [
-     "allin"
-    ],
-    "SEA": [
-     "allin"
-    ]
-   },
-   "price": 15.5,
    "years": 1
   },
   "628452": {
@@ -314,17 +317,14 @@
    "price": 12.3,
    "years": 2
   },
-  "592662": {
-   "name": "Robbie Ray",
+  "641927": {
+   "name": "Bailey Ober",
    "war": 0.6,
    "picks": {
     "DET": [
      "allin"
     ],
-    "NYY": [
-     "allin"
-    ],
-    "TOR": [
+    "NYM": [
      "allin"
     ]
    },
@@ -346,9 +346,6 @@
    "name": "Sean Newcomb",
    "war": 0.6,
    "picks": {
-    "HOU": [
-     "allin"
-    ],
     "LAA": [
      "realistic"
     ],
@@ -428,7 +425,7 @@
     "COL": [
      "allin"
     ],
-    "HOU": [
+    "LAD": [
      "allin"
     ]
    },
@@ -724,6 +721,16 @@
    },
    "frm": "KC"
   },
+  "665833": {
+   "name": "Oneil Cruz",
+   "war": 1.9,
+   "picks": {
+    "HOU": [
+     "allin"
+    ]
+   },
+   "frm": "PIT"
+  },
   "691587": {
    "name": "Eury Pérez",
    "war": 1.8,
@@ -744,9 +751,6 @@
    "name": "Ezequiel Duran",
    "war": 1.8,
    "picks": {
-    "LAD": [
-     "allin"
-    ],
     "MIL": [
      "allin"
     ],
