@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-21T12:16:48-05:00",
- "built": "2026-12-21T12:16:44-05:00",
+ "updated": "2026-12-21T15:35:55-05:00",
+ "built": "2026-12-21T15:35:52-05:00",
  "moves": [
+  {
+   "date": "2026-12-21",
+   "kind": "minor",
+   "name": "Brian Keller",
+   "frm": null,
+   "to": "PHI",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/phillies-brian-keller-agree-to-minor-league-deal.html",
+   "plans": "in",
+   "time": "2026-12-21T20:04:36+00:00"
+  },
   {
    "date": "2026-12-21",
    "kind": "abroad",
@@ -1868,19 +1881,6 @@
    "link": "https://www.mlbtraderumors.com/2026/12/padres-sign-luis-rengifo-tj-friedl-sauryn-lao-to-minor-league-deals.html",
    "plans": "in",
    "time": "2026-12-03T23:20:03+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
-   "name": "George Valera",
-   "frm": null,
-   "to": "ATH",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/athletics-sign-george-valera-to-minor-league-deal.html",
-   "plans": "in",
-   "time": "2026-12-02T23:45:15+00:00"
   }
  ],
  "labor": [
