@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-21T15:35:55-05:00",
- "built": "2026-12-21T15:35:52-05:00",
+ "updated": "2026-12-22T03:12:02+00:00",
+ "built": "2026-12-22T03:12:01+00:00",
  "moves": [
+  {
+   "date": "2026-12-21",
+   "kind": "abroad",
+   "name": "Bryan Mata",
+   "frm": null,
+   "to": "OFF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/bryan-mata-signs-with-kbos-samsung-lions.html",
+   "plans": "in",
+   "time": "2026-12-22T01:36:14+00:00"
+  },
   {
    "date": "2026-12-21",
    "kind": "minor",
@@ -437,18 +450,6 @@
   {
    "date": "2026-12-14",
    "kind": "minor",
-   "name": "Cody Bolton",
-   "frm": null,
-   "to": "CHC",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "next"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "minor",
    "name": "Dayan Frias",
    "frm": null,
    "to": "NYY",
@@ -457,6 +458,18 @@
    "total": null,
    "link": null,
    "plans": "in"
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "minor",
+   "name": "Cody Bolton",
+   "frm": null,
+   "to": "CHC",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "next"
   },
   {
    "date": "2026-12-14",
@@ -627,7 +640,7 @@
   {
    "date": "2026-12-13",
    "kind": "traded",
-   "name": "Jose Trevizo",
+   "name": "Evan Estevez",
    "frm": "SF",
    "to": "NYY",
    "source": "Official",
@@ -639,7 +652,7 @@
   {
    "date": "2026-12-13",
    "kind": "traded",
-   "name": "Evan Estevez",
+   "name": "Jose Trevizo",
    "frm": "SF",
    "to": "NYY",
    "source": "Official",
@@ -1491,9 +1504,9 @@
   {
    "date": "2026-12-07",
    "kind": "minor",
-   "name": "Anier Quinones",
+   "name": "Andrew Magno",
    "frm": null,
-   "to": "CIN",
+   "to": "ATL",
    "source": "Official",
    "years": null,
    "total": null,
@@ -1503,9 +1516,9 @@
   {
    "date": "2026-12-07",
    "kind": "minor",
-   "name": "Andrew Magno",
+   "name": "Anier Quinones",
    "frm": null,
-   "to": "ATL",
+   "to": "CIN",
    "source": "Official",
    "years": null,
    "total": null,
@@ -1860,19 +1873,6 @@
    "date": "2026-12-01",
    "kind": "minor",
    "name": "TJ Friedl",
-   "frm": null,
-   "to": "SD",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/padres-sign-luis-rengifo-tj-friedl-sauryn-lao-to-minor-league-deals.html",
-   "plans": "in",
-   "time": "2026-12-03T23:20:03+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
-   "name": "Luis Rengifo",
    "frm": null,
    "to": "SD",
    "source": "Official",
