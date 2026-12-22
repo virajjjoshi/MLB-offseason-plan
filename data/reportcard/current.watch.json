@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-22-1030",
+ "data_day": "2026-12-22-1042",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-21",
- "built": "2026-12-22T10:57:57+00:00",
+ "built": "2026-12-22T11:05:43-05:00",
  "typical_price": 0,
  "free_agents": {
   "641487": {
@@ -5032,9 +5032,6 @@
    "FA"
   ],
   "colinrea": [
-   "FA"
-  ],
-  "michaellorenzen": [
    "FA"
   ],
   "joseurquidy": [
