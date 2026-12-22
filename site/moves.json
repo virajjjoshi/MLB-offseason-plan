@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-22T11:05:45-05:00",
- "built": "2026-12-22T11:05:43-05:00",
+ "updated": "2026-12-22T13:13:12-05:00",
+ "built": "2026-12-22T13:13:09-05:00",
  "moves": [
+  {
+   "date": "2026-12-22",
+   "kind": "abroad",
+   "name": "Matt Wallner",
+   "frm": null,
+   "to": "OFF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/matt-wallner-twins-signs-npb-japan-hanshin-tigers.html",
+   "plans": "in",
+   "time": "2026-12-22T17:46:15+00:00"
+  },
   {
    "date": "2026-12-22",
    "kind": "abroad",
@@ -1860,19 +1873,6 @@
    "date": "2026-12-01",
    "kind": "minor",
    "name": "Wyatt Mills",
-   "frm": null,
-   "to": "AZ",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-wyatt-mills-miles-mastrobuoni-to-minor-league-deals.html",
-   "plans": "in",
-   "time": "2026-12-06T18:16:19+00:00"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
-   "name": "Miles Mastrobuoni",
    "frm": null,
    "to": "AZ",
    "source": "Official",

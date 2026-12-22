@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-22-1042",
+ "data_day": "2026-12-22-1252",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-21",
- "built": "2026-12-22T11:05:43-05:00",
+ "built": "2026-12-22T13:13:09-05:00",
  "typical_price": 0,
  "free_agents": {
   "641487": {
@@ -4918,9 +4918,6 @@
    "FA"
   ],
   "christianvazquez": [
-   "FA"
-  ],
-  "mattwallner": [
    "FA"
   ],
   "blakewalston": [
