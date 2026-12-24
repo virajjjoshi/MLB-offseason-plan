@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-24T11:10:09+00:00",
- "built": "2026-12-24T11:10:07+00:00",
+ "updated": "2026-12-24T12:24:24-05:00",
+ "built": "2026-12-24T12:24:21-05:00",
  "moves": [
+  {
+   "date": "2026-12-24",
+   "kind": "minor",
+   "name": "James Outman",
+   "frm": null,
+   "to": "STL",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/cardinals-sign-james-outman-to-minors-deal.html",
+   "plans": "in",
+   "time": "2026-12-24T16:55:22+00:00"
+  },
   {
    "date": "2026-12-23",
    "kind": "minor",
@@ -1869,19 +1882,6 @@
    "total": null,
    "link": null,
    "plans": "in"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "minor",
-   "name": "Korey Lee",
-   "frm": null,
-   "to": "SEA",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/mariners-sign-korey-lee-steward-berroa-eiberson-castellano-to-minors-deals.html",
-   "plans": "in",
-   "time": "2026-12-13T21:55:22+00:00"
   }
  ],
  "labor": [
