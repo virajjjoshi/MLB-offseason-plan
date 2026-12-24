@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-24T13:58:35-05:00",
- "built": "2026-12-24T13:58:32-05:00",
+ "updated": "2026-12-24T18:15:29-05:00",
+ "built": "2026-12-24T18:15:26-05:00",
  "moves": [
+  {
+   "date": "2026-12-24",
+   "kind": "minor",
+   "name": "Josh Simpson",
+   "frm": null,
+   "to": "PHI",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/phillies-sign-lou-trivino-josh-simpson-to-minors-contracts.html",
+   "plans": "in",
+   "time": "2026-12-24T22:36:08+00:00"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "minor",
+   "name": "Lou Trivino",
+   "frm": null,
+   "to": "PHI",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/phillies-sign-lou-trivino-josh-simpson-to-minors-contracts.html",
+   "plans": "in",
+   "time": "2026-12-24T22:36:08+00:00"
+  },
   {
    "date": "2026-12-24",
    "kind": "abroad",
@@ -1858,31 +1884,6 @@
    "link": "https://www.mlbtraderumors.com/2026/12/yankees-greg-jones-agree-to-minor-league-deal.html",
    "plans": "in",
    "time": "2026-12-03T01:21:19+00:00"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "abroad",
-   "name": "Rece Hinds",
-   "frm": null,
-   "to": "OFF",
-   "source": "Reported",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/kbos-ssg-landers-sign-rece-hinds.html",
-   "plans": "in",
-   "time": "2026-12-02T18:08:24+00:00"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "minor",
-   "name": "Heilin Flores",
-   "frm": null,
-   "to": "AZ",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
   }
  ],
  "labor": [
