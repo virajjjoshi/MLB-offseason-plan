@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-24-1202",
+ "data_day": "2026-12-24-1340",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-23",
- "built": "2026-12-24T12:24:21-05:00",
+ "built": "2026-12-24T13:58:32-05:00",
  "typical_price": 0,
  "free_agents": {
   "641487": {
@@ -4858,9 +4858,6 @@
    "FA"
   ],
   "garrettstubbs": [
-   "FA"
-  ],
-  "tomoyukisugano": [
    "FA"
   ],
   "eugeniosuarez": [

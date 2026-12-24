@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-24T12:24:24-05:00",
- "built": "2026-12-24T12:24:21-05:00",
+ "updated": "2026-12-24T13:58:35-05:00",
+ "built": "2026-12-24T13:58:32-05:00",
  "moves": [
+  {
+   "date": "2026-12-24",
+   "kind": "abroad",
+   "name": "Tomoyuki Sugano",
+   "frm": null,
+   "to": "OFF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/tomoyuki-sugano-signs-with-npbs-yomiuri-giants.html",
+   "plans": "in",
+   "time": "2026-12-24T18:25:31+00:00"
+  },
   {
    "date": "2026-12-24",
    "kind": "minor",
@@ -1865,18 +1878,6 @@
    "name": "Heilin Flores",
    "frm": null,
    "to": "AZ",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "minor",
-   "name": "Jackson Miller",
-   "frm": null,
-   "to": "TOR",
    "source": "Official",
    "years": null,
    "total": null,
