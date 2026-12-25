@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-24T18:15:29-05:00",
- "built": "2026-12-24T18:15:26-05:00",
+ "updated": "2026-12-24T23:22:42-05:00",
+ "built": "2026-12-24T23:22:39-05:00",
  "moves": [
+  {
+   "date": "2026-12-24",
+   "kind": "abroad",
+   "name": "Stuart Fairchild",
+   "frm": null,
+   "to": "OFF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/kbos-hanwha-eagles-sign-stuart-fairchild.html",
+   "plans": "in",
+   "time": "2026-12-25T03:08:23+00:00"
+  },
   {
    "date": "2026-12-24",
    "kind": "minor",
@@ -1871,19 +1884,6 @@
    "link": "https://www.mlbtraderumors.com/2026/12/npbs-chunichi-dragons-re-sign-kyle-muller.html",
    "plans": "in",
    "time": "2026-12-03T04:02:44+00:00"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "minor",
-   "name": "Greg Jones",
-   "frm": null,
-   "to": "NYY",
-   "source": "Reported",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/yankees-greg-jones-agree-to-minor-league-deal.html",
-   "plans": "in",
-   "time": "2026-12-03T01:21:19+00:00"
   }
  ],
  "labor": [
