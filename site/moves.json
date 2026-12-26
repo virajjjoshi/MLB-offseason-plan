@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-26T18:03:37+00:00",
- "built": "2026-12-26T18:03:36+00:00",
+ "updated": "2026-12-26T17:36:48-05:00",
+ "built": "2026-12-26T17:36:45-05:00",
  "moves": [
+  {
+   "date": "2026-12-26",
+   "kind": "minor",
+   "name": "John Brebbia",
+   "frm": null,
+   "to": "ATH",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/athletics-to-sign-john-brebbia-to-minors-deal.html",
+   "plans": "in",
+   "time": "2026-12-26T22:14:58+00:00"
+  },
   {
    "date": "2026-12-26",
    "kind": "abroad",
@@ -1872,18 +1885,6 @@
    "link": "https://www.mlbtraderumors.com/2026/12/padres-sign-luis-rengifo-tj-friedl-sauryn-lao-to-minor-league-deals.html",
    "plans": "in",
    "time": "2026-12-03T23:20:03+00:00"
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "minor",
-   "name": "Jose Atencio",
-   "frm": null,
-   "to": "BOS",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
   }
  ],
  "labor": [
