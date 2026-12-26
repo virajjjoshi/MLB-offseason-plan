@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-26T10:48:50+00:00",
- "built": "2026-12-26T10:48:49+00:00",
+ "updated": "2026-12-26T13:01:06-05:00",
+ "built": "2026-12-26T13:01:04-05:00",
  "moves": [
+  {
+   "date": "2026-12-26",
+   "kind": "abroad",
+   "name": "Patrick Wisdom",
+   "frm": null,
+   "to": "OFF",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/npbs-hanshin-tigers-sign-patrick-wisdom.html",
+   "plans": "in",
+   "time": "2026-12-26T17:39:57+00:00"
+  },
+  {
+   "date": "2026-12-26",
+   "kind": "minor",
+   "name": "Abraham Toro",
+   "frm": null,
+   "to": "LAD",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/dodgers-sign-abraham-toro-to-minors-contract.html",
+   "plans": "in",
+   "time": "2026-12-26T15:37:21+00:00"
+  },
   {
    "date": "2026-12-24",
    "kind": "abroad",
@@ -1858,32 +1884,6 @@
    "total": null,
    "link": null,
    "plans": "in"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "minor",
-   "name": "Angel Perdomo",
-   "frm": null,
-   "to": "BAL",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/orioles-sign-angel-perdomo-to-minor-league-deal.html",
-   "plans": "in",
-   "time": "2026-12-04T23:45:09+00:00"
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "abroad",
-   "name": "Kyle Muller",
-   "frm": null,
-   "to": "OFF",
-   "source": "Reported",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/npbs-chunichi-dragons-re-sign-kyle-muller.html",
-   "plans": "in",
-   "time": "2026-12-03T04:02:44+00:00"
   }
  ],
  "labor": [
