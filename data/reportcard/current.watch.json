@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-27-1339",
+ "data_day": "2026-12-27-1358",
  "locked_at": "2026-11-01T00:00:00-04:00",
  "lock_date": "2026-12-26",
- "built": "2026-12-27T14:08:57+00:00",
+ "built": "2026-12-27T14:20:33-05:00",
  "typical_price": 0,
  "free_agents": {
   "641487": {
@@ -4353,9 +4353,6 @@
   "tyleralexander": [
    "FA"
   ],
-  "kolbyallard": [
-   "FA"
-  ],
   "josealvarado": [
    "FA"
   ],
@@ -5017,9 +5014,6 @@
    "FA"
   ],
   "dannycoulombe": [
-   "FA"
-  ],
-  "andrewchafin": [
    "FA"
   ],
   "ryanbrasier": [
