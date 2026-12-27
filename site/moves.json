@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T06:28:18+00:00",
- "built": "2026-12-27T06:28:17+00:00",
+ "updated": "2026-12-27T14:08:59+00:00",
+ "built": "2026-12-27T14:08:57+00:00",
  "moves": [
   {
    "date": "2026-12-27",
@@ -1066,6 +1066,18 @@
   {
    "date": "2026-12-12",
    "kind": "minor",
+   "name": "Justin Topa",
+   "frm": null,
+   "to": "KC",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "minor",
    "name": "Yorlan Hechavarria",
    "frm": null,
    "to": "SD",
@@ -1091,18 +1103,6 @@
    "date": "2026-12-12",
    "kind": "minor",
    "name": "Joan Adon",
-   "frm": null,
-   "to": "KC",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-12",
-   "kind": "minor",
-   "name": "Justin Topa",
    "frm": null,
    "to": "KC",
    "source": "Official",
