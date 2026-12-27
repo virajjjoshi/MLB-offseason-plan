@@ -1,9 +1,9 @@
 {
  "name": "current",
- "data_day": "2026-12-26-1718",
+ "data_day": "2026-12-27-0600",
  "locked_at": "2026-11-01T00:00:00-04:00",
- "lock_date": "2026-12-25",
- "built": "2026-12-26T17:36:45-05:00",
+ "lock_date": "2026-12-26",
+ "built": "2026-12-27T06:28:17+00:00",
  "typical_price": 0,
  "free_agents": {
   "641487": {
@@ -4458,9 +4458,6 @@
   "eliasdiaz": [
    "FA"
   ],
-  "jhonathandiaz": [
-   "FA"
-  ],
   "carledwards": [
    "FA"
   ],
@@ -4513,9 +4510,6 @@
    "FA"
   ],
   "lucasgiolito": [
-   "FA"
-  ],
-  "domingogonzalez": [
    "FA"
   ],
   "nolangorman": [
@@ -4573,9 +4567,6 @@
    "FA"
   ],
   "jonathanindia": [
-   "FA"
-  ],
-  "coleirvin": [
    "FA"
   ],
   "kyleisbel": [
@@ -4768,9 +4759,6 @@
    "FA"
   ],
   "trevorrichards": [
-   "FA"
-  ],
-  "sebastianrivero": [
    "FA"
   ],
   "jakerogers": [
