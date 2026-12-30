@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T11:45:55-05:00",
- "built": "2026-12-29T11:29:55-05:00",
+ "updated": "2026-12-30T00:15:03+00:00",
+ "built": "2026-12-30T00:15:01+00:00",
  "moves": [
   {
    "date": "2026-12-27",
@@ -430,6 +430,19 @@
   {
    "date": "2026-12-17",
    "kind": "minor",
+   "name": "Reiss Knehr",
+   "frm": null,
+   "to": "CHC",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-sign-reiss-knehr-to-minors-deal.html",
+   "plans": "in",
+   "time": "2026-12-29T20:32:42+00:00"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "minor",
    "name": "Heston Kjerstad",
    "frm": null,
    "to": "LAD",
@@ -456,9 +469,9 @@
   {
    "date": "2026-12-17",
    "kind": "minor",
-   "name": "Aidan Anderson",
+   "name": "Diego Cruz",
    "frm": null,
-   "to": "CWS",
+   "to": "BAL",
    "source": "Official",
    "years": null,
    "total": null,
@@ -468,9 +481,33 @@
   {
    "date": "2026-12-17",
    "kind": "minor",
-   "name": "Reiss Knehr",
+   "name": "Frandy Almonte",
    "frm": null,
-   "to": "CHC",
+   "to": "CIN",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "minor",
+   "name": "Juandi Nunez",
+   "frm": null,
+   "to": "NYM",
+   "source": "Official",
+   "years": null,
+   "total": null,
+   "link": null,
+   "plans": "in"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "minor",
+   "name": "Domingo Gonzalez",
+   "frm": null,
+   "to": "PHI",
    "source": "Official",
    "years": null,
    "total": null,
@@ -504,45 +541,9 @@
   {
    "date": "2026-12-17",
    "kind": "minor",
-   "name": "Domingo Gonzalez",
+   "name": "Aidan Anderson",
    "frm": null,
-   "to": "PHI",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "minor",
-   "name": "Diego Cruz",
-   "frm": null,
-   "to": "BAL",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "minor",
-   "name": "Frandy Almonte",
-   "frm": null,
-   "to": "CIN",
-   "source": "Official",
-   "years": null,
-   "total": null,
-   "link": null,
-   "plans": "in"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "minor",
-   "name": "Juandi Nunez",
-   "frm": null,
-   "to": "NYM",
+   "to": "CWS",
    "source": "Official",
    "years": null,
    "total": null,
@@ -702,9 +703,9 @@
   {
    "date": "2026-12-15",
    "kind": "minor",
-   "name": "Matt O'Neill",
+   "name": "Casey Lawrence",
    "frm": null,
-   "to": "CHC",
+   "to": "PHI",
    "source": "Official",
    "years": null,
    "total": null,
@@ -714,9 +715,9 @@
   {
    "date": "2026-12-15",
    "kind": "minor",
-   "name": "Casey Lawrence",
+   "name": "Matt O'Neill",
    "frm": null,
-   "to": "PHI",
+   "to": "CHC",
    "source": "Official",
    "years": null,
    "total": null,
@@ -944,6 +945,19 @@
   {
    "date": "2026-12-13",
    "kind": "minor",
+   "name": "Eiberson Castellano",
+   "frm": null,
+   "to": "SEA",
+   "source": "Reported",
+   "years": null,
+   "total": null,
+   "link": "https://www.mlbtraderumors.com/2026/12/mariners-sign-korey-lee-steward-berroa-eiberson-castellano-to-minors-deals.html",
+   "plans": "in",
+   "time": "2026-12-13T21:55:22+00:00"
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "minor",
    "name": "Steward Berroa",
    "frm": null,
    "to": "SEA",
@@ -1046,7 +1060,7 @@
   {
    "date": "2026-12-13",
    "kind": "traded",
-   "name": "Evan Estevez",
+   "name": "Jose Trevizo",
    "frm": "SF",
    "to": "NYY",
    "source": "Official",
@@ -1058,7 +1072,7 @@
   {
    "date": "2026-12-13",
    "kind": "traded",
-   "name": "Jose Trevizo",
+   "name": "Evan Estevez",
    "frm": "SF",
    "to": "NYY",
    "source": "Official",
@@ -1866,19 +1880,6 @@
    "total": null,
    "link": null,
    "plans": "in"
-  },
-  {
-   "date": "2026-12-07",
-   "kind": "abroad",
-   "name": "Lewis Thorpe",
-   "frm": null,
-   "to": "OFF",
-   "source": "Reported",
-   "years": null,
-   "total": null,
-   "link": "https://www.mlbtraderumors.com/2026/12/kbos-kt-wiz-sign-lewis-thorpe.html",
-   "plans": "in",
-   "time": "2026-12-08T04:01:54+00:00"
   }
  ],
  "labor": [
